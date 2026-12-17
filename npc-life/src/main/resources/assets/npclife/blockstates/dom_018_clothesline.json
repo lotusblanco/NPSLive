@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "npclife:block/dom_018_clothesline"
+    },
+    "facing=east": {
+      "model": "npclife:block/dom_018_clothesline",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "npclife:block/dom_018_clothesline",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "npclife:block/dom_018_clothesline",
+      "y": 270
+    }
+  }
+}

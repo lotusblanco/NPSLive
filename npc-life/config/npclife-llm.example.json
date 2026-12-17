@@ -1,0 +1,25 @@
+{
+  "enabled": false,
+  "provider": "groq",
+  "base_url": "https://api.groq.com/openai/v1",
+  "api_key": "PUT_YOUR_API_KEY_HERE_IN_USER_CONFIG_DO_NOT_COMMIT",
+  "model": "llama-3.3-70b-versatile",
+  "temperature": 0.7,
+  "max_tokens": 256,
+  "request_timeout": 15,
+  "max_requests_per_minute": 20,
+  "per_npc_cooldown_seconds": 12,
+  "cache_ttl_seconds": 120,
+  "cache_max_entries": 256,
+  "max_retries": 3,
+  "presets": {
+    "groq": {
+      "base_url": "https://api.groq.com/openai/v1",
+      "default_model": "llama-3.3-70b-versatile"
+    },
+    "openrouter": {
+      "base_url": "https://openrouter.ai/api/v1",
+      "default_model": "meta-llama/llama-3.3-70b-instruct:free"
+    }
+  }
+}

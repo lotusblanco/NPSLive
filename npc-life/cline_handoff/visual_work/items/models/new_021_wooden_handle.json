@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "npclife:item/new_021_wooden_handle"
+  }
+}

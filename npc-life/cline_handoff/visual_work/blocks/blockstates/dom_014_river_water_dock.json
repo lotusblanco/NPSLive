@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "npclife:block/dom_014_river_water_dock"
+    },
+    "facing=east": {
+      "model": "npclife:block/dom_014_river_water_dock",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "npclife:block/dom_014_river_water_dock",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "npclife:block/dom_014_river_water_dock",
+      "y": 270
+    }
+  }
+}

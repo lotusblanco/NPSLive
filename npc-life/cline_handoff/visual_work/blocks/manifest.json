@@ -1,0 +1,873 @@
+{
+  "stage": "Category 4: Remaining Household Blocks & Workstations",
+  "target": "Minecraft Java 1.21.1 / Fabric",
+  "total_blocks": 28,
+  "outside_single_block_bounds": [
+    "DOM-010"
+  ],
+  "needs_cutout_render_layer": [
+    "DOM-009",
+    "DOM-010",
+    "DOM-011",
+    "DOM-016",
+    "DOM-018"
+  ],
+  "non_block_dom_items_excluded": [
+    {
+      "id": "DOM-012",
+      "name": "Водяной кувшин и кружка",
+      "reason": "Переносной настольный сосуд (Item / декор)"
+    },
+    {
+      "id": "DOM-013",
+      "name": "Водоносный жбан / бадья",
+      "reason": "Переносная ёмкость на 4 ведра (Item)"
+    },
+    {
+      "id": "DOM-019",
+      "name": "Щётка для одежды",
+      "reason": "Ручной предмет ухода (Item)"
+    },
+    {
+      "id": "DOM-021",
+      "name": "Пятновыводитель (мыльная паста)",
+      "reason": "Расходник для стирки (Item)"
+    },
+    {
+      "id": "DOM-022",
+      "name": "Метла и совок",
+      "reason": "Ручной инструмент уборки (Item)"
+    },
+    {
+      "id": "DOM-023",
+      "name": "Швабра и ведро для уборки",
+      "reason": "Ручной инструмент уборки (Item)"
+    },
+    {
+      "id": "DOM-024",
+      "name": "Хозяйственная щётка и тряпки",
+      "reason": "Ручной инструмент уборки (Item)"
+    },
+    {
+      "id": "DOM-027",
+      "name": "Тарелки и сервировочные миски",
+      "reason": "Посуда (Item)"
+    },
+    {
+      "id": "DOM-028",
+      "name": "Кружки и чашки",
+      "reason": "Посуда (Item)"
+    },
+    {
+      "id": "DOM-029",
+      "name": "Столовые приборы (ложка и вилка)",
+      "reason": "Посуда (Item)"
+    },
+    {
+      "id": "DOM-030",
+      "name": "Сервировочный поднос",
+      "reason": "Переносной поднос (Item)"
+    },
+    {
+      "id": "DOM-035",
+      "name": "Матрас (обычный и пуховый)",
+      "reason": "Сменный компонент кровати MOD-042 (Item)"
+    },
+    {
+      "id": "DOM-036",
+      "name": "Подушка и одеяло",
+      "reason": "Комплект постели (Item)"
+    },
+    {
+      "id": "DOM-037",
+      "name": "Постельное бельё (простыня)",
+      "reason": "Гигиенический слой кровати (Item)"
+    }
+  ],
+  "blocks": [
+    {
+      "catalog_id": "NEW-045",
+      "temp_id": "new_045_spinning_wheel",
+      "name_ru": "Прялка",
+      "group": "Станции (NEW-045..048)",
+      "has_facing": true,
+      "outside_single_block_bounds": false,
+      "needs_cutout": false,
+      "bounds": [
+        [
+          1.8,
+          0.0,
+          4.0
+        ],
+        [
+          14.2,
+          15.4,
+          11.0
+        ]
+      ],
+      "element_count": 17,
+      "bbmodel_file": "sources/new_045_spinning_wheel.bbmodel",
+      "block_model": "models/block/new_045_spinning_wheel.json",
+      "item_model": "models/item/new_045_spinning_wheel.json",
+      "blockstate": "blockstates/new_045_spinning_wheel.json",
+      "texture": "textures/block/new_045_spinning_wheel_tex_0.png",
+      "note": null
+    },
+    {
+      "catalog_id": "NEW-046",
+      "temp_id": "new_046_sewing_table",
+      "name_ru": "Швейный верстак",
+      "group": "Станции (NEW-045..048)",
+      "has_facing": true,
+      "outside_single_block_bounds": false,
+      "needs_cutout": false,
+      "bounds": [
+        [
+          0.5,
+          0.0,
+          0.5
+        ],
+        [
+          15.5,
+          16.0,
+          15.5
+        ]
+      ],
+      "element_count": 13,
+      "bbmodel_file": "sources/new_046_sewing_table.bbmodel",
+      "block_model": "models/block/new_046_sewing_table.json",
+      "item_model": "models/item/new_046_sewing_table.json",
+      "blockstate": "blockstates/new_046_sewing_table.json",
+      "texture": "textures/block/new_046_sewing_table_tex_0.png",
+      "note": null
+    },
+    {
+      "catalog_id": "NEW-047",
+      "temp_id": "new_047_pottery_wheel",
+      "name_ru": "Гончарный круг",
+      "group": "Станции (NEW-045..048)",
+      "has_facing": true,
+      "outside_single_block_bounds": false,
+      "needs_cutout": false,
+      "bounds": [
+        [
+          1.5,
+          0.0,
+          1.5
+        ],
+        [
+          14.5,
+          15.8,
+          14.5
+        ]
+      ],
+      "element_count": 12,
+      "bbmodel_file": "sources/new_047_pottery_wheel.bbmodel",
+      "block_model": "models/block/new_047_pottery_wheel.json",
+      "item_model": "models/item/new_047_pottery_wheel.json",
+      "blockstate": "blockstates/new_047_pottery_wheel.json",
+      "texture": "textures/block/new_047_pottery_wheel_tex_0.png",
+      "note": null
+    },
+    {
+      "catalog_id": "NEW-048",
+      "temp_id": "new_048_soap_vat",
+      "name_ru": "Мыловаренный чан",
+      "group": "Станции (NEW-045..048)",
+      "has_facing": true,
+      "outside_single_block_bounds": false,
+      "needs_cutout": false,
+      "bounds": [
+        [
+          1.0,
+          0.0,
+          1.0
+        ],
+        [
+          15.0,
+          13.3,
+          15.0
+        ]
+      ],
+      "element_count": 8,
+      "bbmodel_file": "sources/new_048_soap_vat.bbmodel",
+      "block_model": "models/block/new_048_soap_vat.json",
+      "item_model": "models/item/new_048_soap_vat.json",
+      "blockstate": "blockstates/new_048_soap_vat.json",
+      "texture": "textures/block/new_048_soap_vat_tex_0.png",
+      "note": null
+    },
+    {
+      "catalog_id": "LOG-001",
+      "temp_id": "log_001_settlement_board",
+      "name_ru": "Доска заказов поселения",
+      "group": "Логистика (LOG-001)",
+      "has_facing": true,
+      "outside_single_block_bounds": false,
+      "needs_cutout": false,
+      "bounds": [
+        [
+          0.5,
+          0.0,
+          5.5
+        ],
+        [
+          15.5,
+          16.0,
+          10.0
+        ]
+      ],
+      "element_count": 8,
+      "bbmodel_file": "sources/log_001_settlement_board.bbmodel",
+      "block_model": "models/block/log_001_settlement_board.json",
+      "item_model": "models/item/log_001_settlement_board.json",
+      "blockstate": "blockstates/log_001_settlement_board.json",
+      "texture": "textures/block/log_001_settlement_board_tex_0.png",
+      "note": null
+    },
+    {
+      "catalog_id": "DOM-001",
+      "temp_id": "dom_001_dining_table",
+      "name_ru": "Обеденный стол",
+      "group": "Мебель (DOM-001..008)",
+      "has_facing": false,
+      "outside_single_block_bounds": false,
+      "needs_cutout": false,
+      "bounds": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          16.0,
+          13.6,
+          16.0
+        ]
+      ],
+      "element_count": 8,
+      "bbmodel_file": "sources/dom_001_dining_table.bbmodel",
+      "block_model": "models/block/dom_001_dining_table.json",
+      "item_model": "models/item/dom_001_dining_table.json",
+      "blockstate": "blockstates/dom_001_dining_table.json",
+      "texture": "textures/block/dom_001_dining_table_tex_0.png",
+      "note": "Модульный 1x1 блок-стол; при стыковке образует большой обеденный стол"
+    },
+    {
+      "catalog_id": "DOM-002",
+      "temp_id": "dom_002_kitchen_table",
+      "name_ru": "Кухонный стол",
+      "group": "Мебель (DOM-001..008)",
+      "has_facing": true,
+      "outside_single_block_bounds": false,
+      "needs_cutout": false,
+      "bounds": [
+        [
+          0.5,
+          0.0,
+          0.5
+        ],
+        [
+          15.5,
+          13.4,
+          15.5
+        ]
+      ],
+      "element_count": 7,
+      "bbmodel_file": "sources/dom_002_kitchen_table.bbmodel",
+      "block_model": "models/block/dom_002_kitchen_table.json",
+      "item_model": "models/item/dom_002_kitchen_table.json",
+      "blockstate": "blockstates/dom_002_kitchen_table.json",
+      "texture": "textures/block/dom_002_kitchen_table_tex_0.png",
+      "note": null
+    },
+    {
+      "catalog_id": "DOM-003",
+      "temp_id": "dom_003_bench_stool",
+      "name_ru": "Скамейка и табурет",
+      "group": "Мебель (DOM-001..008)",
+      "has_facing": true,
+      "outside_single_block_bounds": false,
+      "needs_cutout": false,
+      "bounds": [
+        [
+          0.5,
+          0.0,
+          3.0
+        ],
+        [
+          15.5,
+          8.0,
+          13.0
+        ]
+      ],
+      "element_count": 6,
+      "bbmodel_file": "sources/dom_003_bench_stool.bbmodel",
+      "block_model": "models/block/dom_003_bench_stool.json",
+      "item_model": "models/item/dom_003_bench_stool.json",
+      "blockstate": "blockstates/dom_003_bench_stool.json",
+      "texture": "textures/block/dom_003_bench_stool_tex_0.png",
+      "note": null
+    },
+    {
+      "catalog_id": "DOM-004",
+      "temp_id": "dom_004_armchair",
+      "name_ru": "Мягкое кресло / диван",
+      "group": "Мебель (DOM-001..008)",
+      "has_facing": true,
+      "outside_single_block_bounds": false,
+      "needs_cutout": false,
+      "bounds": [
+        [
+          1.0,
+          0.0,
+          1.5
+        ],
+        [
+          15.0,
+          15.5,
+          14.5
+        ]
+      ],
+      "element_count": 9,
+      "bbmodel_file": "sources/dom_004_armchair.bbmodel",
+      "block_model": "models/block/dom_004_armchair.json",
+      "item_model": "models/item/dom_004_armchair.json",
+      "blockstate": "blockstates/dom_004_armchair.json",
+      "texture": "textures/block/dom_004_armchair_tex_0.png",
+      "note": "1x1 кресло; при стыковке двух блоков образует диван 1x2"
+    },
+    {
+      "catalog_id": "DOM-005",
+      "temp_id": "dom_005_nightstand",
+      "name_ru": "Прикроватная тумба",
+      "group": "Мебель (DOM-001..008)",
+      "has_facing": true,
+      "outside_single_block_bounds": false,
+      "needs_cutout": false,
+      "bounds": [
+        [
+          1.5,
+          0.0,
+          1.0
+        ],
+        [
+          14.5,
+          12.2,
+          14.5
+        ]
+      ],
+      "element_count": 9,
+      "bbmodel_file": "sources/dom_005_nightstand.bbmodel",
+      "block_model": "models/block/dom_005_nightstand.json",
+      "item_model": "models/item/dom_005_nightstand.json",
+      "blockstate": "blockstates/dom_005_nightstand.json",
+      "texture": "textures/block/dom_005_nightstand_tex_0.png",
+      "note": null
+    },
+    {
+      "catalog_id": "DOM-006",
+      "temp_id": "dom_006_woven_rug",
+      "name_ru": "Тканый коврик и дорожка",
+      "group": "Мебель (DOM-001..008)",
+      "has_facing": false,
+      "outside_single_block_bounds": false,
+      "needs_cutout": false,
+      "bounds": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          16.0,
+          1.2,
+          16.0
+        ]
+      ],
+      "element_count": 3,
+      "bbmodel_file": "sources/dom_006_woven_rug.bbmodel",
+      "block_model": "models/block/dom_006_woven_rug.json",
+      "item_model": "models/item/dom_006_woven_rug.json",
+      "blockstate": "blockstates/dom_006_woven_rug.json",
+      "texture": "textures/block/dom_006_woven_rug_tex_0.png",
+      "note": null
+    },
+    {
+      "catalog_id": "DOM-007",
+      "temp_id": "dom_007_wall_shelf",
+      "name_ru": "Бытовая полка (настенная)",
+      "group": "Мебель (DOM-001..008)",
+      "has_facing": true,
+      "outside_single_block_bounds": false,
+      "needs_cutout": false,
+      "bounds": [
+        [
+          1.0,
+          6.5,
+          10.0
+        ],
+        [
+          15.0,
+          14.2,
+          16.0
+        ]
+      ],
+      "element_count": 6,
+      "bbmodel_file": "sources/dom_007_wall_shelf.bbmodel",
+      "block_model": "models/block/dom_007_wall_shelf.json",
+      "item_model": "models/item/dom_007_wall_shelf.json",
+      "blockstate": "blockstates/dom_007_wall_shelf.json",
+      "texture": "textures/block/dom_007_wall_shelf_tex_0.png",
+      "note": null
+    },
+    {
+      "catalog_id": "DOM-008",
+      "temp_id": "dom_008_home_hearth",
+      "name_ru": "Домашний очаг / печь обогрева",
+      "group": "Мебель (DOM-001..008)",
+      "has_facing": true,
+      "outside_single_block_bounds": false,
+      "needs_cutout": false,
+      "bounds": [
+        [
+          0.5,
+          0.0,
+          0.5
+        ],
+        [
+          15.5,
+          15.5,
+          15.5
+        ]
+      ],
+      "element_count": 8,
+      "bbmodel_file": "sources/dom_008_home_hearth.bbmodel",
+      "block_model": "models/block/dom_008_home_hearth.json",
+      "item_model": "models/item/dom_008_home_hearth.json",
+      "blockstate": "blockstates/dom_008_home_hearth.json",
+      "texture": "textures/block/dom_008_home_hearth_tex_0.png",
+      "note": null
+    },
+    {
+      "catalog_id": "DOM-009",
+      "temp_id": "dom_009_water_barrel",
+      "name_ru": "Накопительная бочка для воды",
+      "group": "Водоснабжение (DOM-009..014)",
+      "has_facing": true,
+      "outside_single_block_bounds": false,
+      "needs_cutout": true,
+      "bounds": [
+        [
+          1.2,
+          0.0,
+          0.0
+        ],
+        [
+          14.8,
+          15.5,
+          14.8
+        ]
+      ],
+      "element_count": 8,
+      "bbmodel_file": "sources/dom_009_water_barrel.bbmodel",
+      "block_model": "models/block/dom_009_water_barrel.json",
+      "item_model": "models/item/dom_009_water_barrel.json",
+      "blockstate": "blockstates/dom_009_water_barrel.json",
+      "texture": "textures/block/dom_009_water_barrel_tex_0.png",
+      "note": null
+    },
+    {
+      "catalog_id": "DOM-010",
+      "temp_id": "dom_010_village_well",
+      "name_ru": "Сельский колодец",
+      "group": "Водоснабжение (DOM-009..014)",
+      "has_facing": true,
+      "outside_single_block_bounds": true,
+      "needs_cutout": true,
+      "bounds": [
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          16.0,
+          25.0,
+          15.0
+        ]
+      ],
+      "element_count": 11,
+      "bbmodel_file": "sources/dom_010_village_well.bbmodel",
+      "block_model": "models/block/dom_010_village_well.json",
+      "item_model": "models/item/dom_010_village_well.json",
+      "blockstate": "blockstates/dom_010_village_well.json",
+      "texture": "textures/block/dom_010_village_well_tex_0.png",
+      "note": "Выходит за 1 блок по высоте (28 ед.); требуется VoxelShape"
+    },
+    {
+      "catalog_id": "DOM-011",
+      "temp_id": "dom_011_washbasin",
+      "name_ru": "Умывальник с раковиной",
+      "group": "Водоснабжение (DOM-009..014)",
+      "has_facing": true,
+      "outside_single_block_bounds": false,
+      "needs_cutout": true,
+      "bounds": [
+        [
+          1.5,
+          0.0,
+          1.5
+        ],
+        [
+          14.5,
+          16.0,
+          14.5
+        ]
+      ],
+      "element_count": 11,
+      "bbmodel_file": "sources/dom_011_washbasin.bbmodel",
+      "block_model": "models/block/dom_011_washbasin.json",
+      "item_model": "models/item/dom_011_washbasin.json",
+      "blockstate": "blockstates/dom_011_washbasin.json",
+      "texture": "textures/block/dom_011_washbasin_tex_0.png",
+      "note": null
+    },
+    {
+      "catalog_id": "DOM-014",
+      "temp_id": "dom_014_river_water_dock",
+      "name_ru": "Водопойная / наполнительная колода у реки",
+      "group": "Водоснабжение (DOM-009..014)",
+      "has_facing": true,
+      "outside_single_block_bounds": false,
+      "needs_cutout": false,
+      "bounds": [
+        [
+          0.5,
+          0.0,
+          1.0
+        ],
+        [
+          15.5,
+          13.0,
+          15.7
+        ]
+      ],
+      "element_count": 9,
+      "bbmodel_file": "sources/dom_014_river_water_dock.bbmodel",
+      "block_model": "models/block/dom_014_river_water_dock.json",
+      "item_model": "models/item/dom_014_river_water_dock.json",
+      "blockstate": "blockstates/dom_014_river_water_dock.json",
+      "texture": "textures/block/dom_014_river_water_dock_tex_0.png",
+      "note": null
+    },
+    {
+      "catalog_id": "DOM-015",
+      "temp_id": "dom_015_laundry_basket",
+      "name_ru": "Корзина для грязной одежды",
+      "group": "Стирка и уход (DOM-015..020)",
+      "has_facing": false,
+      "outside_single_block_bounds": false,
+      "needs_cutout": false,
+      "bounds": [
+        [
+          2.0,
+          0.0,
+          2.0
+        ],
+        [
+          14.0,
+          13.0,
+          14.0
+        ]
+      ],
+      "element_count": 7,
+      "bbmodel_file": "sources/dom_015_laundry_basket.bbmodel",
+      "block_model": "models/block/dom_015_laundry_basket.json",
+      "item_model": "models/item/dom_015_laundry_basket.json",
+      "blockstate": "blockstates/dom_015_laundry_basket.json",
+      "texture": "textures/block/dom_015_laundry_basket_tex_0.png",
+      "note": null
+    },
+    {
+      "catalog_id": "DOM-016",
+      "temp_id": "dom_016_wash_tub",
+      "name_ru": "Стиральное корыто",
+      "group": "Стирка и уход (DOM-015..020)",
+      "has_facing": true,
+      "outside_single_block_bounds": false,
+      "needs_cutout": true,
+      "bounds": [
+        [
+          1.0,
+          0.0,
+          2.0
+        ],
+        [
+          15.0,
+          14.0,
+          14.0
+        ]
+      ],
+      "element_count": 11,
+      "bbmodel_file": "sources/dom_016_wash_tub.bbmodel",
+      "block_model": "models/block/dom_016_wash_tub.json",
+      "item_model": "models/item/dom_016_wash_tub.json",
+      "blockstate": "blockstates/dom_016_wash_tub.json",
+      "texture": "textures/block/dom_016_wash_tub_tex_0.png",
+      "note": null
+    },
+    {
+      "catalog_id": "DOM-017",
+      "temp_id": "dom_017_drying_rack",
+      "name_ru": "Сушильная стойка",
+      "group": "Стирка и уход (DOM-015..020)",
+      "has_facing": true,
+      "outside_single_block_bounds": false,
+      "needs_cutout": false,
+      "bounds": [
+        [
+          2.0,
+          0.0,
+          2.5
+        ],
+        [
+          14.0,
+          14.8,
+          13.5
+        ]
+      ],
+      "element_count": 9,
+      "bbmodel_file": "sources/dom_017_drying_rack.bbmodel",
+      "block_model": "models/block/dom_017_drying_rack.json",
+      "item_model": "models/item/dom_017_drying_rack.json",
+      "blockstate": "blockstates/dom_017_drying_rack.json",
+      "texture": "textures/block/dom_017_drying_rack_tex_0.png",
+      "note": null
+    },
+    {
+      "catalog_id": "DOM-018",
+      "temp_id": "dom_018_clothesline",
+      "name_ru": "Верёвка для сушки одежды",
+      "group": "Стирка и уход (DOM-015..020)",
+      "has_facing": true,
+      "outside_single_block_bounds": false,
+      "needs_cutout": true,
+      "bounds": [
+        [
+          0.5,
+          0.0,
+          7.2
+        ],
+        [
+          15.5,
+          15.5,
+          8.8
+        ]
+      ],
+      "element_count": 5,
+      "bbmodel_file": "sources/dom_018_clothesline.bbmodel",
+      "block_model": "models/block/dom_018_clothesline.json",
+      "item_model": "models/item/dom_018_clothesline.json",
+      "blockstate": "blockstates/dom_018_clothesline.json",
+      "texture": "textures/block/dom_018_clothesline_tex_0.png",
+      "note": null
+    },
+    {
+      "catalog_id": "DOM-020",
+      "temp_id": "dom_020_ironing_board",
+      "name_ru": "Угольный утюг и гладильная доска",
+      "group": "Стирка и уход (DOM-015..020)",
+      "has_facing": true,
+      "outside_single_block_bounds": false,
+      "needs_cutout": false,
+      "bounds": [
+        [
+          1.0,
+          0.0,
+          4.5
+        ],
+        [
+          15.0,
+          14.5,
+          11.5
+        ]
+      ],
+      "element_count": 5,
+      "bbmodel_file": "sources/dom_020_ironing_board.bbmodel",
+      "block_model": "models/block/dom_020_ironing_board.json",
+      "item_model": "models/item/dom_020_ironing_board.json",
+      "blockstate": "blockstates/dom_020_ironing_board.json",
+      "texture": "textures/block/dom_020_ironing_board_tex_0.png",
+      "note": null
+    },
+    {
+      "catalog_id": "DOM-025",
+      "temp_id": "dom_025_trash_bin",
+      "name_ru": "Корзина для мусора и бытовых отходов",
+      "group": "Уборка (DOM-025..026)",
+      "has_facing": false,
+      "outside_single_block_bounds": false,
+      "needs_cutout": false,
+      "bounds": [
+        [
+          2.8,
+          0.0,
+          2.8
+        ],
+        [
+          13.2,
+          11.0,
+          13.2
+        ]
+      ],
+      "element_count": 7,
+      "bbmodel_file": "sources/dom_025_trash_bin.bbmodel",
+      "block_model": "models/block/dom_025_trash_bin.json",
+      "item_model": "models/item/dom_025_trash_bin.json",
+      "blockstate": "blockstates/dom_025_trash_bin.json",
+      "texture": "textures/block/dom_025_trash_bin_tex_0.png",
+      "note": null
+    },
+    {
+      "catalog_id": "DOM-026",
+      "temp_id": "dom_026_outdoor_waste_container",
+      "name_ru": "Уличный контейнер / компостный ящик отходов",
+      "group": "Уборка (DOM-025..026)",
+      "has_facing": true,
+      "outside_single_block_bounds": false,
+      "needs_cutout": false,
+      "bounds": [
+        [
+          1.0,
+          0.0,
+          1.0
+        ],
+        [
+          15.0,
+          14.5,
+          15.0
+        ]
+      ],
+      "element_count": 11,
+      "bbmodel_file": "sources/dom_026_outdoor_waste_container.bbmodel",
+      "block_model": "models/block/dom_026_outdoor_waste_container.json",
+      "item_model": "models/item/dom_026_outdoor_waste_container.json",
+      "blockstate": "blockstates/dom_026_outdoor_waste_container.json",
+      "texture": "textures/block/dom_026_outdoor_waste_container_tex_0.png",
+      "note": null
+    },
+    {
+      "catalog_id": "DOM-031",
+      "temp_id": "dom_031_breadbox",
+      "name_ru": "Хлебница",
+      "group": "Кухня и хранение (DOM-031..034)",
+      "has_facing": true,
+      "outside_single_block_bounds": false,
+      "needs_cutout": false,
+      "bounds": [
+        [
+          2.0,
+          0.0,
+          2.7
+        ],
+        [
+          14.0,
+          10.0,
+          13.0
+        ]
+      ],
+      "element_count": 7,
+      "bbmodel_file": "sources/dom_031_breadbox.bbmodel",
+      "block_model": "models/block/dom_031_breadbox.json",
+      "item_model": "models/item/dom_031_breadbox.json",
+      "blockstate": "blockstates/dom_031_breadbox.json",
+      "texture": "textures/block/dom_031_breadbox_tex_0.png",
+      "note": null
+    },
+    {
+      "catalog_id": "DOM-032",
+      "temp_id": "dom_032_beverage_keg",
+      "name_ru": "Бочонок для напитков (с краном)",
+      "group": "Кухня и хранение (DOM-031..034)",
+      "has_facing": true,
+      "outside_single_block_bounds": false,
+      "needs_cutout": false,
+      "bounds": [
+        [
+          3.0,
+          0.0,
+          0.5
+        ],
+        [
+          13.0,
+          12.8,
+          14.0
+        ]
+      ],
+      "element_count": 7,
+      "bbmodel_file": "sources/dom_032_beverage_keg.bbmodel",
+      "block_model": "models/block/dom_032_beverage_keg.json",
+      "item_model": "models/item/dom_032_beverage_keg.json",
+      "blockstate": "blockstates/dom_032_beverage_keg.json",
+      "texture": "textures/block/dom_032_beverage_keg_tex_0.png",
+      "note": null
+    },
+    {
+      "catalog_id": "DOM-033",
+      "temp_id": "dom_033_icebox",
+      "name_ru": "Холодный ларь (ледник)",
+      "group": "Кухня и хранение (DOM-031..034)",
+      "has_facing": true,
+      "outside_single_block_bounds": false,
+      "needs_cutout": false,
+      "bounds": [
+        [
+          1.0,
+          0.0,
+          0.5
+        ],
+        [
+          15.0,
+          14.5,
+          15.0
+        ]
+      ],
+      "element_count": 10,
+      "bbmodel_file": "sources/dom_033_icebox.bbmodel",
+      "block_model": "models/block/dom_033_icebox.json",
+      "item_model": "models/item/dom_033_icebox.json",
+      "blockstate": "blockstates/dom_033_icebox.json",
+      "texture": "textures/block/dom_033_icebox_tex_0.png",
+      "note": null
+    },
+    {
+      "catalog_id": "DOM-034",
+      "temp_id": "dom_034_ceramic_storage_jar",
+      "name_ru": "Продуктовый контейнер-банка (керамический)",
+      "group": "Кухня и хранение (DOM-031..034)",
+      "has_facing": true,
+      "outside_single_block_bounds": false,
+      "needs_cutout": false,
+      "bounds": [
+        [
+          3.0,
+          0.0,
+          2.8
+        ],
+        [
+          13.0,
+          15.0,
+          13.0
+        ]
+      ],
+      "element_count": 6,
+      "bbmodel_file": "sources/dom_034_ceramic_storage_jar.bbmodel",
+      "block_model": "models/block/dom_034_ceramic_storage_jar.json",
+      "item_model": "models/item/dom_034_ceramic_storage_jar.json",
+      "blockstate": "blockstates/dom_034_ceramic_storage_jar.json",
+      "texture": "textures/block/dom_034_ceramic_storage_jar_tex_0.png",
+      "note": null
+    }
+  ]
+}

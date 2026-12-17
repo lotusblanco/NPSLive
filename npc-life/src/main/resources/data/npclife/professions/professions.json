@@ -1,0 +1,71 @@
+{
+  "professions": [
+    {
+      "id": "BLACKSMITH",
+      "name_ru": "Кузнец",
+      "allowed_operations": ["OP_01_CREATE", "OP_02_PROCESS_RAW", "OP_03_REFINE_MATERIAL", "OP_05_SMELT_FIRE", "OP_06_REPAIR"],
+      "tool_ids": ["NEW-004", "TOOL-001", "TOOL-002", "TOOL-003", "TOOL-004"],
+      "forbidden_categories": ["food", "baking", "textiles", "clothing", "furniture", "soap", "woodworking"]
+    },
+    {
+      "id": "CARPENTER",
+      "name_ru": "Плотник",
+      "allowed_operations": ["OP_01_CREATE", "OP_02_PROCESS_RAW", "OP_03_REFINE_MATERIAL", "OP_05_SMELT_FIRE", "OP_06_REPAIR"],
+      "tool_ids": ["NEW-002", "NEW-004", "NEW-005", "TOOL-005", "TOOL-006", "TOOL-007", "TOOL-008"],
+      "notes": "OP_05 только обжиг древесного угля VAN-007; владеет NEW-052 (Туалет), NEW-053 (Душевая) и MOD-BOWL (Миска).",
+      "forbidden_categories": ["metal_forging", "ore_smelting", "armor", "food", "baking", "sewing", "soap"]
+    },
+    {
+      "id": "BAKER",
+      "name_ru": "Пекарь",
+      "allowed_operations": ["OP_01_CREATE", "OP_02_PROCESS_RAW", "OP_03_REFINE_MATERIAL", "OP_04_COOK_FOOD"],
+      "tool_ids": ["NEW-007", "TOOL-009", "TOOL-010", "TOOL-011", "TOOL-012"],
+      "forbidden_categories": ["meat_fish_cooking", "soups", "tools", "armor", "woodworking", "soap"]
+    },
+    {
+      "id": "COOK",
+      "name_ru": "Повар",
+      "allowed_operations": ["OP_01_CREATE", "OP_02_PROCESS_RAW", "OP_03_REFINE_MATERIAL", "OP_04_COOK_FOOD", "OP_06_REPAIR"],
+      "tool_ids": ["TOOL-013", "TOOL-014", "TOOL-015", "TOOL-016"],
+      "notes": "OP_06 только правка поварского ножа на Точиле MOD-052.",
+      "forbidden_categories": ["bread_baking", "flour_dough", "tools", "armor", "woodworking", "soap"]
+    },
+    {
+      "id": "SPINNER",
+      "name_ru": "Прядильщик",
+      "allowed_operations": ["OP_01_CREATE", "OP_02_PROCESS_RAW", "OP_03_REFINE_MATERIAL", "OP_06_REPAIR"],
+      "tool_ids": ["TOOL-017", "TOOL-018", "TOOL-019"],
+      "forbidden_categories": ["finished_clothing", "leather_armor", "food", "metal", "stone", "soap"]
+    },
+    {
+      "id": "TAILOR",
+      "name_ru": "Портной",
+      "allowed_operations": ["OP_01_CREATE", "OP_02_PROCESS_RAW", "OP_03_REFINE_MATERIAL", "OP_06_REPAIR"],
+      "tool_ids": ["NEW-006", "NEW-005", "MOD-023", "TOOL-020", "TOOL-021", "TOOL-022", "TOOL-023"],
+      "forbidden_categories": ["wool_spinning", "metal_armor", "furniture_frame", "food", "dye_brewing"]
+    },
+    {
+      "id": "MASON_CERAMIST",
+      "name_ru": "Каменщик и керамист",
+      "allowed_operations": ["OP_01_CREATE", "OP_02_PROCESS_RAW", "OP_03_REFINE_MATERIAL", "OP_05_SMELT_FIRE", "OP_06_REPAIR"],
+      "tool_ids": ["TOOL-024", "TOOL-025", "TOOL-026", "TOOL-027"],
+      "notes": "OP_05 только обжиг камня/глины/стекла/керамики (без руд).",
+      "forbidden_categories": ["ore_smelting", "metal_forging", "woodworking", "food", "textiles", "soap"]
+    },
+    {
+      "id": "SOAPMAKER",
+      "name_ru": "Мыловар",
+      "allowed_operations": ["OP_01_CREATE", "OP_02_PROCESS_RAW", "OP_03_REFINE_MATERIAL", "OP_05_SMELT_FIRE"],
+      "tool_ids": ["NEW-007", "TOOL-028", "TOOL-029", "TOOL-030", "TOOL-031"],
+      "notes": "OP_05 только варка в мыловаренном чане NEW-048; Варочная стойка и зелья VAN-024 удалены; владеет VAN-065 (Книга и перо).",
+      "forbidden_categories": ["food", "baking", "tools", "armor", "furniture", "sewing", "potions"]
+    },
+    {
+      "id": "COURIER_ASSISTANT",
+      "name_ru": "Посыльная и помощница (Элизабет)",
+      "allowed_operations": [],
+      "tool_ids": [],
+      "notes": "0 рецептов, нет доступа к Верстаку, максимум 16 предметов за рейс, разрешена бытовая помощь и перенос воды из водоёма."
+    }
+  ]
+}

@@ -1,0 +1,1731 @@
+{
+  "meta": {
+    "format_version": "5.0",
+    "model_format": "java_block",
+    "box_uv": false
+  },
+  "name": "NPC Life - Toilet - Half Full",
+  "parent": "",
+  "java_block_version": "26.3",
+  "ambientocclusion": true,
+  "front_gui_light": false,
+  "visible_box": [
+    1,
+    1,
+    0
+  ],
+  "variable_placeholders": "",
+  "multi_file_ruleset": "",
+  "variable_placeholder_buttons": [],
+  "unhandled_root_fields": {},
+  "resolution": {
+    "width": 16,
+    "height": 16
+  },
+  "elements": [
+    {
+      "name": "cube",
+      "box_uv": false,
+      "render_order": "default",
+      "rescale": false,
+      "locked": false,
+      "shade_direction_override": "",
+      "light_emission": 0,
+      "export": true,
+      "scope": 0,
+      "allow_mirror_modeling": true,
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        16,
+        15,
+        16
+      ],
+      "autouv": 0,
+      "color": 2,
+      "origin": [
+        0,
+        3,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 1
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 5
+        }
+      },
+      "type": "cube",
+      "uuid": "5f8a94d1-720e-2a99-bfa9-61fb674d1bd1"
+    },
+    {
+      "name": "cube",
+      "box_uv": false,
+      "render_order": "default",
+      "rescale": false,
+      "locked": false,
+      "shade_direction_override": "",
+      "light_emission": 0,
+      "export": true,
+      "scope": 0,
+      "allow_mirror_modeling": true,
+      "from": [
+        2,
+        0,
+        2
+      ],
+      "to": [
+        14,
+        2,
+        14
+      ],
+      "autouv": 1,
+      "color": 0,
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            1,
+            0,
+            13,
+            2
+          ]
+        },
+        "east": {
+          "uv": [
+            4,
+            0,
+            16,
+            2
+          ]
+        },
+        "south": {
+          "uv": [
+            2,
+            0,
+            14,
+            2
+          ]
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            12,
+            2
+          ]
+        },
+        "up": {
+          "uv": [
+            2,
+            0,
+            14,
+            12
+          ]
+        },
+        "down": {
+          "uv": [
+            2,
+            4,
+            14,
+            16
+          ]
+        }
+      },
+      "type": "cube",
+      "uuid": "f7ae4c5c-af8d-0e5b-07a3-847d98d78fbc"
+    },
+    {
+      "name": "cube",
+      "box_uv": false,
+      "render_order": "default",
+      "rescale": false,
+      "locked": false,
+      "shade_direction_override": "",
+      "light_emission": 0,
+      "export": true,
+      "scope": 0,
+      "allow_mirror_modeling": true,
+      "from": [
+        1,
+        0,
+        1
+      ],
+      "to": [
+        15,
+        14,
+        2
+      ],
+      "autouv": 1,
+      "color": 9,
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            14,
+            14
+          ],
+          "texture": 6
+        },
+        "east": {
+          "uv": [
+            1,
+            0,
+            2,
+            14
+          ],
+          "texture": 6
+        },
+        "south": {
+          "uv": [
+            1,
+            0,
+            15,
+            14
+          ],
+          "texture": 6
+        },
+        "west": {
+          "uv": [
+            1,
+            0,
+            2,
+            14
+          ],
+          "texture": 6
+        },
+        "up": {
+          "uv": [
+            1,
+            1,
+            15,
+            2
+          ],
+          "texture": 6
+        },
+        "down": {
+          "uv": [
+            1,
+            1,
+            15,
+            2
+          ],
+          "texture": 6
+        }
+      },
+      "type": "cube",
+      "uuid": "a65adc30-e887-bbeb-f870-8f8473954481"
+    },
+    {
+      "name": "cube",
+      "box_uv": false,
+      "render_order": "default",
+      "rescale": false,
+      "locked": false,
+      "shade_direction_override": "",
+      "light_emission": 0,
+      "export": true,
+      "scope": 0,
+      "allow_mirror_modeling": true,
+      "from": [
+        1,
+        0,
+        2
+      ],
+      "to": [
+        2,
+        14,
+        15
+      ],
+      "autouv": 1,
+      "color": 9,
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            13,
+            0,
+            14,
+            14
+          ],
+          "texture": 6
+        },
+        "east": {
+          "uv": [
+            1,
+            0,
+            14,
+            14
+          ],
+          "texture": 6
+        },
+        "south": {
+          "uv": [
+            1,
+            0,
+            2,
+            14
+          ],
+          "texture": 6
+        },
+        "west": {
+          "uv": [
+            2,
+            0,
+            15,
+            14
+          ],
+          "texture": 6
+        },
+        "up": {
+          "uv": [
+            1,
+            2,
+            2,
+            15
+          ],
+          "texture": 6
+        },
+        "down": {
+          "uv": [
+            1,
+            1,
+            2,
+            14
+          ],
+          "texture": 6
+        }
+      },
+      "type": "cube",
+      "uuid": "0529686b-882f-03ba-306c-52066cda82b2"
+    },
+    {
+      "name": "cube",
+      "box_uv": false,
+      "render_order": "default",
+      "rescale": false,
+      "locked": false,
+      "shade_direction_override": "",
+      "light_emission": 0,
+      "export": true,
+      "scope": 0,
+      "allow_mirror_modeling": true,
+      "from": [
+        2,
+        0,
+        14
+      ],
+      "to": [
+        15,
+        14,
+        15
+      ],
+      "autouv": 1,
+      "color": 9,
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            13,
+            14
+          ],
+          "texture": 6
+        },
+        "east": {
+          "uv": [
+            1,
+            0,
+            2,
+            14
+          ],
+          "texture": 6
+        },
+        "south": {
+          "uv": [
+            2,
+            0,
+            15,
+            14
+          ],
+          "texture": 6
+        },
+        "west": {
+          "uv": [
+            14,
+            0,
+            15,
+            14
+          ],
+          "texture": 6
+        },
+        "up": {
+          "uv": [
+            2,
+            14,
+            15,
+            15
+          ],
+          "texture": 6
+        },
+        "down": {
+          "uv": [
+            2,
+            1,
+            15,
+            2
+          ],
+          "texture": 6
+        }
+      },
+      "type": "cube",
+      "uuid": "37f7bede-27e2-c3ac-0ac9-ef57afa3bd0e"
+    },
+    {
+      "name": "cube",
+      "box_uv": false,
+      "render_order": "default",
+      "rescale": false,
+      "locked": false,
+      "shade_direction_override": "",
+      "light_emission": 0,
+      "export": true,
+      "scope": 0,
+      "allow_mirror_modeling": true,
+      "from": [
+        14,
+        0,
+        2
+      ],
+      "to": [
+        15,
+        14,
+        14
+      ],
+      "autouv": 1,
+      "color": 9,
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            14
+          ],
+          "texture": 6
+        },
+        "east": {
+          "uv": [
+            2,
+            0,
+            14,
+            14
+          ],
+          "texture": 6
+        },
+        "south": {
+          "uv": [
+            14,
+            0,
+            15,
+            14
+          ],
+          "texture": 6
+        },
+        "west": {
+          "uv": [
+            2,
+            0,
+            14,
+            14
+          ],
+          "texture": 6
+        },
+        "up": {
+          "uv": [
+            14,
+            2,
+            15,
+            14
+          ],
+          "texture": 6
+        },
+        "down": {
+          "uv": [
+            14,
+            2,
+            15,
+            14
+          ],
+          "texture": 6
+        }
+      },
+      "type": "cube",
+      "uuid": "571e66eb-bbfc-8ba3-0029-57ba13ae8a5a"
+    },
+    {
+      "name": "toilet_half_full_surface_row_03_1",
+      "box_uv": false,
+      "render_order": "default",
+      "rescale": false,
+      "locked": false,
+      "shade_direction_override": "",
+      "light_emission": 0,
+      "export": true,
+      "scope": 0,
+      "allow_mirror_modeling": true,
+      "from": [
+        7.0,
+        7.45,
+        3.0
+      ],
+      "to": [
+        9.0,
+        7.5,
+        4.0
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8,
+        7.5,
+        8
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            7,
+            3,
+            9,
+            4
+          ],
+          "texture": null
+        },
+        "east": {
+          "uv": [
+            7,
+            3,
+            9,
+            4
+          ],
+          "texture": null
+        },
+        "south": {
+          "uv": [
+            7,
+            3,
+            9,
+            4
+          ],
+          "texture": null
+        },
+        "west": {
+          "uv": [
+            7,
+            3,
+            9,
+            4
+          ],
+          "texture": null
+        },
+        "up": {
+          "uv": [
+            7,
+            3,
+            9,
+            4
+          ],
+          "texture": 7
+        },
+        "down": {
+          "uv": [
+            7,
+            3,
+            9,
+            4
+          ],
+          "texture": null
+        }
+      },
+      "type": "cube",
+      "uuid": "5ee5ed46-f4ae-4977-a1e9-922850748af8"
+    },
+    {
+      "name": "toilet_half_full_surface_row_04_1",
+      "box_uv": false,
+      "render_order": "default",
+      "rescale": false,
+      "locked": false,
+      "shade_direction_override": "",
+      "light_emission": 0,
+      "export": true,
+      "scope": 0,
+      "allow_mirror_modeling": true,
+      "from": [
+        4.0,
+        7.45,
+        4.0
+      ],
+      "to": [
+        11.0,
+        7.5,
+        5.0
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8,
+        7.5,
+        8
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            4,
+            4,
+            11,
+            5
+          ],
+          "texture": null
+        },
+        "east": {
+          "uv": [
+            4,
+            4,
+            11,
+            5
+          ],
+          "texture": null
+        },
+        "south": {
+          "uv": [
+            4,
+            4,
+            11,
+            5
+          ],
+          "texture": null
+        },
+        "west": {
+          "uv": [
+            4,
+            4,
+            11,
+            5
+          ],
+          "texture": null
+        },
+        "up": {
+          "uv": [
+            4,
+            4,
+            11,
+            5
+          ],
+          "texture": 7
+        },
+        "down": {
+          "uv": [
+            4,
+            4,
+            11,
+            5
+          ],
+          "texture": null
+        }
+      },
+      "type": "cube",
+      "uuid": "e6c8346f-e7cc-44db-bf5a-aaad883cb701"
+    },
+    {
+      "name": "toilet_half_full_surface_row_05_1",
+      "box_uv": false,
+      "render_order": "default",
+      "rescale": false,
+      "locked": false,
+      "shade_direction_override": "",
+      "light_emission": 0,
+      "export": true,
+      "scope": 0,
+      "allow_mirror_modeling": true,
+      "from": [
+        2.0,
+        7.45,
+        5.0
+      ],
+      "to": [
+        12.0,
+        7.5,
+        6.0
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8,
+        7.5,
+        8
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            2,
+            5,
+            12,
+            6
+          ],
+          "texture": null
+        },
+        "east": {
+          "uv": [
+            2,
+            5,
+            12,
+            6
+          ],
+          "texture": null
+        },
+        "south": {
+          "uv": [
+            2,
+            5,
+            12,
+            6
+          ],
+          "texture": null
+        },
+        "west": {
+          "uv": [
+            2,
+            5,
+            12,
+            6
+          ],
+          "texture": null
+        },
+        "up": {
+          "uv": [
+            2,
+            5,
+            12,
+            6
+          ],
+          "texture": 7
+        },
+        "down": {
+          "uv": [
+            2,
+            5,
+            12,
+            6
+          ],
+          "texture": null
+        }
+      },
+      "type": "cube",
+      "uuid": "b39be028-dca5-496b-8108-4d341a389db0"
+    },
+    {
+      "name": "toilet_half_full_surface_row_06_1",
+      "box_uv": false,
+      "render_order": "default",
+      "rescale": false,
+      "locked": false,
+      "shade_direction_override": "",
+      "light_emission": 0,
+      "export": true,
+      "scope": 0,
+      "allow_mirror_modeling": true,
+      "from": [
+        2.0,
+        7.45,
+        6.0
+      ],
+      "to": [
+        12.0,
+        7.5,
+        7.0
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8,
+        7.5,
+        8
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            2,
+            6,
+            12,
+            7
+          ],
+          "texture": null
+        },
+        "east": {
+          "uv": [
+            2,
+            6,
+            12,
+            7
+          ],
+          "texture": null
+        },
+        "south": {
+          "uv": [
+            2,
+            6,
+            12,
+            7
+          ],
+          "texture": null
+        },
+        "west": {
+          "uv": [
+            2,
+            6,
+            12,
+            7
+          ],
+          "texture": null
+        },
+        "up": {
+          "uv": [
+            2,
+            6,
+            12,
+            7
+          ],
+          "texture": 7
+        },
+        "down": {
+          "uv": [
+            2,
+            6,
+            12,
+            7
+          ],
+          "texture": null
+        }
+      },
+      "type": "cube",
+      "uuid": "f905c1b4-680b-4659-af3b-d3fe0a13262b"
+    },
+    {
+      "name": "toilet_half_full_surface_row_07_1",
+      "box_uv": false,
+      "render_order": "default",
+      "rescale": false,
+      "locked": false,
+      "shade_direction_override": "",
+      "light_emission": 0,
+      "export": true,
+      "scope": 0,
+      "allow_mirror_modeling": true,
+      "from": [
+        1.0,
+        7.45,
+        7.0
+      ],
+      "to": [
+        13.0,
+        7.5,
+        8.0
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8,
+        7.5,
+        8
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            1,
+            7,
+            13,
+            8
+          ],
+          "texture": null
+        },
+        "east": {
+          "uv": [
+            1,
+            7,
+            13,
+            8
+          ],
+          "texture": null
+        },
+        "south": {
+          "uv": [
+            1,
+            7,
+            13,
+            8
+          ],
+          "texture": null
+        },
+        "west": {
+          "uv": [
+            1,
+            7,
+            13,
+            8
+          ],
+          "texture": null
+        },
+        "up": {
+          "uv": [
+            1,
+            7,
+            13,
+            8
+          ],
+          "texture": 7
+        },
+        "down": {
+          "uv": [
+            1,
+            7,
+            13,
+            8
+          ],
+          "texture": null
+        }
+      },
+      "type": "cube",
+      "uuid": "82902de8-c34a-48dc-9b05-938aff3a6958"
+    },
+    {
+      "name": "toilet_half_full_surface_row_08_1",
+      "box_uv": false,
+      "render_order": "default",
+      "rescale": false,
+      "locked": false,
+      "shade_direction_override": "",
+      "light_emission": 0,
+      "export": true,
+      "scope": 0,
+      "allow_mirror_modeling": true,
+      "from": [
+        1.0,
+        7.45,
+        8.0
+      ],
+      "to": [
+        13.0,
+        7.5,
+        9.0
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8,
+        7.5,
+        8
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            1,
+            8,
+            13,
+            9
+          ],
+          "texture": null
+        },
+        "east": {
+          "uv": [
+            1,
+            8,
+            13,
+            9
+          ],
+          "texture": null
+        },
+        "south": {
+          "uv": [
+            1,
+            8,
+            13,
+            9
+          ],
+          "texture": null
+        },
+        "west": {
+          "uv": [
+            1,
+            8,
+            13,
+            9
+          ],
+          "texture": null
+        },
+        "up": {
+          "uv": [
+            1,
+            8,
+            13,
+            9
+          ],
+          "texture": 7
+        },
+        "down": {
+          "uv": [
+            1,
+            8,
+            13,
+            9
+          ],
+          "texture": null
+        }
+      },
+      "type": "cube",
+      "uuid": "80a8e849-5a78-498e-98fe-1df136798bc5"
+    },
+    {
+      "name": "toilet_half_full_surface_row_09_1",
+      "box_uv": false,
+      "render_order": "default",
+      "rescale": false,
+      "locked": false,
+      "shade_direction_override": "",
+      "light_emission": 0,
+      "export": true,
+      "scope": 0,
+      "allow_mirror_modeling": true,
+      "from": [
+        2.0,
+        7.45,
+        9.0
+      ],
+      "to": [
+        12.0,
+        7.5,
+        10.0
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8,
+        7.5,
+        8
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            2,
+            9,
+            12,
+            10
+          ],
+          "texture": null
+        },
+        "east": {
+          "uv": [
+            2,
+            9,
+            12,
+            10
+          ],
+          "texture": null
+        },
+        "south": {
+          "uv": [
+            2,
+            9,
+            12,
+            10
+          ],
+          "texture": null
+        },
+        "west": {
+          "uv": [
+            2,
+            9,
+            12,
+            10
+          ],
+          "texture": null
+        },
+        "up": {
+          "uv": [
+            2,
+            9,
+            12,
+            10
+          ],
+          "texture": 7
+        },
+        "down": {
+          "uv": [
+            2,
+            9,
+            12,
+            10
+          ],
+          "texture": null
+        }
+      },
+      "type": "cube",
+      "uuid": "ea0d1ea6-f3a7-4c7b-ae56-e05beffba47b"
+    },
+    {
+      "name": "toilet_half_full_surface_row_10_1",
+      "box_uv": false,
+      "render_order": "default",
+      "rescale": false,
+      "locked": false,
+      "shade_direction_override": "",
+      "light_emission": 0,
+      "export": true,
+      "scope": 0,
+      "allow_mirror_modeling": true,
+      "from": [
+        2.0,
+        7.45,
+        10.0
+      ],
+      "to": [
+        12.0,
+        7.5,
+        11.0
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8,
+        7.5,
+        8
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            2,
+            10,
+            12,
+            11
+          ],
+          "texture": null
+        },
+        "east": {
+          "uv": [
+            2,
+            10,
+            12,
+            11
+          ],
+          "texture": null
+        },
+        "south": {
+          "uv": [
+            2,
+            10,
+            12,
+            11
+          ],
+          "texture": null
+        },
+        "west": {
+          "uv": [
+            2,
+            10,
+            12,
+            11
+          ],
+          "texture": null
+        },
+        "up": {
+          "uv": [
+            2,
+            10,
+            12,
+            11
+          ],
+          "texture": 7
+        },
+        "down": {
+          "uv": [
+            2,
+            10,
+            12,
+            11
+          ],
+          "texture": null
+        }
+      },
+      "type": "cube",
+      "uuid": "1c993cf1-373c-4f17-b883-a9c5a47adec8"
+    },
+    {
+      "name": "toilet_half_full_surface_row_11_1",
+      "box_uv": false,
+      "render_order": "default",
+      "rescale": false,
+      "locked": false,
+      "shade_direction_override": "",
+      "light_emission": 0,
+      "export": true,
+      "scope": 0,
+      "allow_mirror_modeling": true,
+      "from": [
+        4.0,
+        7.45,
+        11.0
+      ],
+      "to": [
+        11.0,
+        7.5,
+        12.0
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8,
+        7.5,
+        8
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            4,
+            11,
+            11,
+            12
+          ],
+          "texture": null
+        },
+        "east": {
+          "uv": [
+            4,
+            11,
+            11,
+            12
+          ],
+          "texture": null
+        },
+        "south": {
+          "uv": [
+            4,
+            11,
+            11,
+            12
+          ],
+          "texture": null
+        },
+        "west": {
+          "uv": [
+            4,
+            11,
+            11,
+            12
+          ],
+          "texture": null
+        },
+        "up": {
+          "uv": [
+            4,
+            11,
+            11,
+            12
+          ],
+          "texture": 7
+        },
+        "down": {
+          "uv": [
+            4,
+            11,
+            11,
+            12
+          ],
+          "texture": null
+        }
+      },
+      "type": "cube",
+      "uuid": "f38b0d48-f3f0-4b74-9935-e38d28422860"
+    },
+    {
+      "name": "toilet_half_full_surface_row_12_1",
+      "box_uv": false,
+      "render_order": "default",
+      "rescale": false,
+      "locked": false,
+      "shade_direction_override": "",
+      "light_emission": 0,
+      "export": true,
+      "scope": 0,
+      "allow_mirror_modeling": true,
+      "from": [
+        7.0,
+        7.45,
+        12.0
+      ],
+      "to": [
+        9.0,
+        7.5,
+        13.0
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8,
+        7.5,
+        8
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            7,
+            12,
+            9,
+            13
+          ],
+          "texture": null
+        },
+        "east": {
+          "uv": [
+            7,
+            12,
+            9,
+            13
+          ],
+          "texture": null
+        },
+        "south": {
+          "uv": [
+            7,
+            12,
+            9,
+            13
+          ],
+          "texture": null
+        },
+        "west": {
+          "uv": [
+            7,
+            12,
+            9,
+            13
+          ],
+          "texture": null
+        },
+        "up": {
+          "uv": [
+            7,
+            12,
+            9,
+            13
+          ],
+          "texture": 7
+        },
+        "down": {
+          "uv": [
+            7,
+            12,
+            9,
+            13
+          ],
+          "texture": null
+        }
+      },
+      "type": "cube",
+      "uuid": "89bae6a5-b08a-4c19-9ab1-405c7a7601b5"
+    }
+  ],
+  "groups": [],
+  "outliner": [
+    "5f8a94d1-720e-2a99-bfa9-61fb674d1bd1",
+    "f7ae4c5c-af8d-0e5b-07a3-847d98d78fbc",
+    "a65adc30-e887-bbeb-f870-8f8473954481",
+    "0529686b-882f-03ba-306c-52066cda82b2",
+    "37f7bede-27e2-c3ac-0ac9-ef57afa3bd0e",
+    "571e66eb-bbfc-8ba3-0029-57ba13ae8a5a",
+    "5ee5ed46-f4ae-4977-a1e9-922850748af8",
+    "e6c8346f-e7cc-44db-bf5a-aaad883cb701",
+    "b39be028-dca5-496b-8108-4d341a389db0",
+    "f905c1b4-680b-4659-af3b-d3fe0a13262b",
+    "82902de8-c34a-48dc-9b05-938aff3a6958",
+    "80a8e849-5a78-498e-98fe-1df136798bc5",
+    "ea0d1ea6-f3a7-4c7b-ae56-e05beffba47b",
+    "1c993cf1-373c-4f17-b883-a9c5a47adec8",
+    "f38b0d48-f3f0-4b74-9935-e38d28422860",
+    "89bae6a5-b08a-4c19-9ab1-405c7a7601b5"
+  ],
+  "textures": [
+    {
+      "name": "barrel_side.png",
+      "path": "barrel_side.png",
+      "folder": "",
+      "namespace": "",
+      "id": "0",
+      "group": "",
+      "scope": 0,
+      "width": 16,
+      "height": 16,
+      "uv_width": 16,
+      "uv_height": 16,
+      "particle": true,
+      "use_as_default": false,
+      "layers_enabled": false,
+      "sync_to_project": "",
+      "file_format": "png",
+      "render_mode": "default",
+      "render_sides": "auto",
+      "wrap_mode": "limited",
+      "pbr_channel": "color",
+      "fps": 7,
+      "force_translucent": false,
+      "frame_time": 1,
+      "frame_order_type": "loop",
+      "frame_order": "",
+      "frame_interpolate": false,
+      "visible": true,
+      "internal": true,
+      "saved": false,
+      "uuid": "077983af-b5f9-2c1a-5eee-bbe07f2c22cf",
+      "source": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAHlBMVEWZcUCLZzyAXjZ4WDZrUzJmTShFPztVOh8wLCkoIhzvqI70AAAAaklEQVR42l3MSw7DIBADUJuk6noiRqwDRXOCqjdCnATNFbht89nFT5a8MogblDckGistoLfWfIyOOX2egZXf4VugYvKS945I5bqtOzREfkISpCXSrlFM0qICH613H/74OaBuyrOwXLNly397kBjiKVRVMQAAAABJRU5ErkJggg=="
+    },
+    {
+      "name": "barrel_top_open.png",
+      "path": "barrel_top_open.png",
+      "folder": "",
+      "namespace": "",
+      "id": "1",
+      "group": "",
+      "scope": 0,
+      "width": 16,
+      "height": 16,
+      "uv_width": 16,
+      "uv_height": 16,
+      "particle": false,
+      "use_as_default": false,
+      "layers_enabled": false,
+      "sync_to_project": "",
+      "file_format": "png",
+      "render_mode": "default",
+      "render_sides": "auto",
+      "wrap_mode": "limited",
+      "pbr_channel": "color",
+      "fps": 7,
+      "force_translucent": false,
+      "frame_time": 1,
+      "frame_order_type": "loop",
+      "frame_order": "",
+      "frame_interpolate": false,
+      "visible": true,
+      "internal": true,
+      "saved": false,
+      "uuid": "e5535f80-25ea-a8e4-dd15-040ab9298d81",
+      "source": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAABCklEQVQ4T2NsiDP7z83JxsDHxcIAA5++/SGK//ztNwbGmYUO/8/eecHAysYFV/D71zcGKUE+htdf/2AVA7FBwFhFAmLApUefoMogCh88eQXnIwMFGTEUixREuBgYu9Nt/j94AzERWfOnr78YTtz6wghiW6jx/OfjZgOLIxuiJ8eHcAFM867z78CasAGYQTBDUAyYuvYcTo3IwM1Q6D+IBhkCDwNQIM7afIMoA2CusNJVYQDFHjgMSmceIUozDIBcoaqkgPBCev8BygwgJQyQA5KsMIAFIkoYfP3+i+HZ+0+URSMIUJSQYICUpAw2AOSF28/ewCVgGQU544DYIC+CALI6VSkRBkZKszMA2TfPxb2ZiAUAAAAQZGVCR0EzNkUzQkZBRjU4NEIzRjjQI3FoAAAAAElFTkSuQmCC"
+    },
+    {
+      "name": "texture",
+      "path": "",
+      "folder": "block",
+      "namespace": "",
+      "id": "3",
+      "group": "",
+      "scope": 0,
+      "width": 16,
+      "height": 16,
+      "uv_width": 16,
+      "uv_height": 16,
+      "particle": false,
+      "use_as_default": false,
+      "layers_enabled": false,
+      "sync_to_project": "",
+      "file_format": "png",
+      "render_mode": "default",
+      "render_sides": "auto",
+      "wrap_mode": "limited",
+      "pbr_channel": "color",
+      "fps": 7,
+      "force_translucent": false,
+      "frame_time": 1,
+      "frame_order_type": "loop",
+      "frame_order": "",
+      "frame_interpolate": false,
+      "visible": true,
+      "internal": true,
+      "saved": false,
+      "uuid": "be836c36-6f78-c258-9e16-baeab85de510",
+      "source": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAJklEQVQ4T2P8////fwY0wMjIyAjnEABEK8QFRg0YDYPRdDBY8gIAXTgEEW5NucgAAAAQZGVCRzdDN0U1MkI0Rjk0MjhBQzaTXTuXAAAAAElFTkSuQmCC"
+    },
+    {
+      "name": "barrel_top.png",
+      "path": "barrel_top.png",
+      "folder": "",
+      "namespace": "",
+      "id": "4",
+      "group": "",
+      "scope": 0,
+      "width": 16,
+      "height": 16,
+      "uv_width": 16,
+      "uv_height": 16,
+      "particle": false,
+      "use_as_default": false,
+      "layers_enabled": false,
+      "sync_to_project": "",
+      "file_format": "png",
+      "render_mode": "default",
+      "render_sides": "auto",
+      "wrap_mode": "limited",
+      "pbr_channel": "color",
+      "fps": 7,
+      "force_translucent": false,
+      "frame_time": 1,
+      "frame_order_type": "loop",
+      "frame_order": "",
+      "frame_interpolate": false,
+      "visible": true,
+      "internal": true,
+      "saved": false,
+      "uuid": "7227afbc-addd-3a30-aa42-1cdddd432554",
+      "source": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAG0lEQVQ4T2NkoBAwwllkglEDRsNgNB0MlrwAACaYABFn/KZbAAAAEGRlQkdDQ0FDMTMyNzlGN0YzNTA4pcvpJQAAAABJRU5ErkJggg=="
+    },
+    {
+      "name": "barrel_bottom.png",
+      "path": "barrel_bottom.png",
+      "folder": "",
+      "namespace": "",
+      "id": "5",
+      "group": "",
+      "scope": 0,
+      "width": 16,
+      "height": 16,
+      "uv_width": 16,
+      "uv_height": 16,
+      "particle": false,
+      "use_as_default": false,
+      "layers_enabled": false,
+      "sync_to_project": "",
+      "file_format": "png",
+      "render_mode": "default",
+      "render_sides": "auto",
+      "wrap_mode": "limited",
+      "pbr_channel": "color",
+      "fps": 7,
+      "force_translucent": false,
+      "frame_time": 1,
+      "frame_order_type": "loop",
+      "frame_order": "",
+      "frame_interpolate": false,
+      "visible": true,
+      "internal": true,
+      "saved": false,
+      "uuid": "5e61cf5f-b3ab-62d2-007a-cacc990793fa",
+      "source": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAABeUlEQVQ4T4WTsUrEQBCGJ2CSIwkGlZPzbDxQLIRrtNHaJ7C8zsLe2tJCfJJ7Ch9BSwvRwsbzQFQil3DJCZF/138zafRrdndmM5n5Z8e7GB3UoliOfbcHX/nCrLTjrO9412eH9d39RJKV1Bhmn5n4kS9hGEka/t4Skay0K20v00z29/o2wMMkl8F6YhzzspJOGLg9KeaVRB1rB69ZJRtp0GTAv4KyLGRR2NRhBzhjr+3DQbfJAKn11mLjJNP3vGWrvj2XFTLY7cfiQUSkt5omxslUsaJuBGbqLA18ZDNjdwFwwAVd99X41sN6eXpkOkUf7gMX4PH5zdUKHaDB+ObJfExGx9uu3biDbpkuIADr0TXy7wRauYPSx4iIAzTQIBCDnJ8Ma+qi9XFtRAAKxfoI7UT7jQb/vQNAH+yAvp2tbqMBXmKwZMuEFgCt0u+AdcNPXysAgAOwVkB9oAtb3XpIaONmzw4TgUhoFYdMDxbAMLkS9HhyfDV/+X8AAnT5cSWkpW8AAAAQZGVCRzY0NzNGQTBDNkFGQzUyMUFuKdvwAAAAAElFTkSuQmCC"
+    },
+    {
+      "name": "barrel_bottom.png",
+      "path": "barrel_bottom.png",
+      "folder": "",
+      "namespace": "",
+      "id": "6",
+      "group": "",
+      "scope": 0,
+      "width": 16,
+      "height": 16,
+      "uv_width": 16,
+      "uv_height": 16,
+      "particle": false,
+      "use_as_default": false,
+      "layers_enabled": false,
+      "sync_to_project": "",
+      "file_format": "png",
+      "render_mode": "default",
+      "render_sides": "auto",
+      "wrap_mode": "limited",
+      "pbr_channel": "color",
+      "fps": 7,
+      "force_translucent": false,
+      "frame_time": 1,
+      "frame_order_type": "loop",
+      "frame_order": "",
+      "frame_interpolate": false,
+      "visible": true,
+      "internal": true,
+      "saved": false,
+      "uuid": "b5cafd3e-60d7-024d-943b-8c818f836014",
+      "source": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAABeUlEQVQ4T4WTv0rDcBDHL9AkJSkNKpW2LnYQB8FFF/EpXB0F30EcnMXJJ/AVfALfQMHFQVxcrAX/EWlCkxYq31/8Xi+Lfpbc7+7H5e57v/NOD3fnYmjHvtrgO5u6L/042zve+fHe/O5hKK2lxDnGX6n4kS9hGEkS/t4SkbSovvS9jFLZ2epXCR6HmQxWWy4wKUpphoHaJJ+UEjUrP3hNS+klwaIC/hUURS7TvCodfoAzbOvfHnQWFaC07krsgmT0kdV85czTqlDBZj8WDyKivOWk5YIsFV/0jcQsna2Bz3Ts/JoAB1ywfZ/tv6t9cdvXGO4DTfD0/Ka9QgdocHUwc2dydN1QG3cwLTcFJGA/tkf7d3B531MbUB8nIg7QwIJETHJy01ZdrD46RiSgUOyP0E9s3Gnw3zsAjMEPGNtY7yw0wEsMGtVaQAuAUdl3wL4RZ6yWACAA2CugPtCFo649JIxxrVstE4FIGBWXzC4WwDJpC3Y9ub6Wv+I/8m31cf3ew+gAAAAQZGVCR0JDQjRCRjVEMjgwOUUyRjYVaoRbAAAAAElFTkSuQmCC"
+    },
+    {
+      "name": "barrel_inside.png",
+      "path": "barrel_inside.png",
+      "folder": "",
+      "namespace": "",
+      "id": "7",
+      "group": "",
+      "scope": 0,
+      "width": 16,
+      "height": 16,
+      "uv_width": 16,
+      "uv_height": 16,
+      "particle": false,
+      "use_as_default": false,
+      "layers_enabled": false,
+      "sync_to_project": "",
+      "file_format": "png",
+      "render_mode": "default",
+      "render_sides": "auto",
+      "wrap_mode": "limited",
+      "pbr_channel": "color",
+      "fps": 7,
+      "force_translucent": false,
+      "frame_time": 1,
+      "frame_order_type": "loop",
+      "frame_order": "",
+      "frame_interpolate": false,
+      "visible": true,
+      "internal": true,
+      "saved": false,
+      "uuid": "3495e8e8-d051-4e87-bc1f-f32e72deff4c",
+      "source": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAABR0lEQVR4nMVSwU6EMBQcCNvYEjFss5olnowHzXowXjXRi//gb/g5fpIf4En34kECWDbBtJBKsh6w3YJosifnxHRep7w3z3u4v1lXqkXEAhhsw/1KtXh+e7fCttwHgJWorbus9Q/uwtVlreHdXl+uC1FixqcYQyFK+z3jU7i1hSjhnRwdrt0LO2wXANCoj1HDIYK7qwRPLxkWxwdovv92+ZphcZH0uaOXskISR2g0EISUIOYUISUI6aZnwyMWoJS0x5ePGZI4At8j3RAnhNlYjKEb24Sw3kD359xqPgB8atUrMBcAIBWdZgwr1SJPBUJKNgYmlqafmEWeil+H6A9fkrVGngpUqrUtGZgHYk7tmXd+dmpjHO6CydzdBVNnzv5nD1wemJ66XjVCSlByijlnqFQLWes/9QDoUpCxtkN0hzqmr0SNNO70L3EU45sbyKlaAAAAAElFTkSuQmCC"
+    },
+    {
+      "name": "toilet_fill_surface.png",
+      "path": "toilet_fill_surface.png",
+      "folder": "",
+      "namespace": "",
+      "id": "8",
+      "group": "",
+      "scope": 0,
+      "width": 16,
+      "height": 16,
+      "uv_width": 16,
+      "uv_height": 16,
+      "particle": true,
+      "use_as_default": false,
+      "layers_enabled": false,
+      "sync_to_project": "",
+      "file_format": "png",
+      "render_mode": "default",
+      "render_sides": "auto",
+      "wrap_mode": "limited",
+      "pbr_channel": "color",
+      "fps": 7,
+      "force_translucent": false,
+      "frame_time": 1,
+      "frame_order_type": "loop",
+      "frame_order": "",
+      "frame_interpolate": false,
+      "visible": true,
+      "internal": true,
+      "saved": false,
+      "uuid": "c2f0bca6-456c-417c-a709-46209553527c",
+      "source": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAABjElEQVR4nI2TQYucQBCFP6Xd2DEaxpHMYTzIQBAC3gJhcsj/P+S2kEsgEbKTZVlRZsS0RGFyGKq3zbLLvlN38ape9esqr9xtzkWmOZkZgHaYqPKYfpwXsac43r7Kz+0wAdggYMkCl3PoRhvz9lV+5glI0v9Io8Ce/UQrEq3YrkLaYaIdJnsXFJlmX67t3eWrOFRc3/SkUcCXDxnHcebX3WCVEq2oGwNAmSfcd4a6MaRRQBoFeOVucxYiQN0YPr1P+f67XyhKEbf97SpESbKYVmSau87Y96dR8MhQST50I76oilIcXoq5SolWVHlsY4lW9ieUtC5dnMxsz0Wm+XY7kDvKrkiiFX7dmMUb4TID21XIz/s/vA58643g+qZnuwo5mRk/jQLrqvvv/TizfnNFkenF27PkijQKOHTjpQMxqh0m0ijg3dtXC1MFVR4D8PXH0cbqxjx4ANghOpl5Mf+3x7+4PPEBwJeDdCKefC7XttDHInnEkZ3xyt3mLC2+ZJFkSyX27DK5++BCZgDgHyr644prPQ5nAAAAAElFTkSuQmCC"
+    },
+    {
+      "name": "toilet_fill_edge.png",
+      "path": "toilet_fill_edge.png",
+      "folder": "",
+      "namespace": "",
+      "id": "9",
+      "group": "",
+      "scope": 0,
+      "width": 16,
+      "height": 16,
+      "uv_width": 16,
+      "uv_height": 16,
+      "particle": true,
+      "use_as_default": false,
+      "layers_enabled": false,
+      "sync_to_project": "",
+      "file_format": "png",
+      "render_mode": "default",
+      "render_sides": "auto",
+      "wrap_mode": "limited",
+      "pbr_channel": "color",
+      "fps": 7,
+      "force_translucent": false,
+      "frame_time": 1,
+      "frame_order_type": "loop",
+      "frame_order": "",
+      "frame_interpolate": false,
+      "visible": true,
+      "internal": true,
+      "saved": false,
+      "uuid": "50d51a4e-b0f5-499b-a3b8-cd0971abfa5a",
+      "source": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAhklEQVR4nKWS0Q3EIAxDDfIkt8HtcPsPVBLnPqpWVFQVpPl8SrBlU37fT0hCP7VWzDJuzQZoC4yuuMBmPiw+MZorpXwMzZU+BgAGyrLtnvHNcTMHvatmh6PtJ3a2kGkAACjFHs7N4gwjSoH5zeIkY1b5YFRcf+KqG6oLMeOGikgpnw+8DfEPPzK1greEvpkAAAAASUVORK5CYII="
+    }
+  ]
+}

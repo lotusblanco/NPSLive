@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "npclife:block/dom_003_bench_stool"
+    },
+    "facing=east": {
+      "model": "npclife:block/dom_003_bench_stool",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "npclife:block/dom_003_bench_stool",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "npclife:block/dom_003_bench_stool",
+      "y": 270
+    }
+  }
+}

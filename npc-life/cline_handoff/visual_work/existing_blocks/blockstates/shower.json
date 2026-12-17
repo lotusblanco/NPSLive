@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "filled=false": {
+      "model": "npclife:block/shower_empty"
+    },
+    "filled=true": {
+      "model": "npclife:block/shower_filled"
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "npclife",
+  "version": "${version}",
+  "name": "NPC Life",
+  "description": "Autonomous 9-NPC society simulation with specialized crafting economy, 8+5 wardrobe system, 4-layer hidden psychology, secrets, spatial chat, and OpenAI-compatible cloud AI.",
+  "authors": [
+    "NPC Life Team"
+  ],
+  "license": "ARR",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.npclife.NpcLifeMod"
+    ],
+    "client": [
+      "com.npclife.client.NpcLifeClient"
+    ]
+  },
+  "mixins": [
+    "npclife.mixins.json"
+  ],
+  "depends": {
+    "java": ">=21",
+    "minecraft": "~1.21.1",
+    "fabricloader": ">=0.16.0",
+    "fabric-api": "*"
+  }
+}

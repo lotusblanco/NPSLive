@@ -1,0 +1,21 @@
+{
+  "water_policy": {
+    "well_dom_010_removed": true,
+    "allow_river_lake_water_collection": true,
+    "allow_toilet_bucket_empty_at_water": true
+  },
+  "rooms": [
+    { "id": "ROOM-001", "name": "Личная спальня", "strict_privacy": false },
+    { "id": "ROOM-002", "name": "Общая спальня", "strict_privacy": false },
+    { "id": "ROOM-003", "name": "Кухня", "strict_privacy": false },
+    { "id": "ROOM-004", "name": "Столовая", "strict_privacy": false },
+    { "id": "ROOM-005", "name": "Кладовая", "strict_privacy": false },
+    { "id": "ROOM-006", "name": "Прачечная", "strict_privacy": false },
+    { "id": "ROOM-007", "name": "Ванная", "strict_privacy": false },
+    { "id": "ROOM-008", "name": "Туалет", "strict_privacy": true },
+    { "id": "ROOM-009", "name": "Душевая", "strict_privacy": true },
+    { "id": "ROOM-010", "name": "Мастерская", "strict_privacy": false },
+    { "id": "ROOM-011", "name": "Склад", "strict_privacy": false },
+    { "id": "ROOM-012", "name": "Комната отдыха", "strict_privacy": false }
+  ]
+}

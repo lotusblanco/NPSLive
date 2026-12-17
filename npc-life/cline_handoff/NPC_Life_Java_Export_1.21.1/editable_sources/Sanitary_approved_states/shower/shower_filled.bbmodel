@@ -1,0 +1,1352 @@
+{
+  "meta": {
+    "format_version": "5.0",
+    "model_format": "java_block",
+    "box_uv": false
+  },
+  "name": "NPC Life - Shower - Filled",
+  "parent": "",
+  "java_block_version": "26.3",
+  "ambientocclusion": true,
+  "front_gui_light": false,
+  "visible_box": [
+    1,
+    1,
+    0
+  ],
+  "variable_placeholders": "",
+  "multi_file_ruleset": "",
+  "variable_placeholder_buttons": [],
+  "unhandled_root_fields": {},
+  "resolution": {
+    "width": 16,
+    "height": 16
+  },
+  "elements": [
+    {
+      "name": "cube",
+      "box_uv": false,
+      "render_order": "default",
+      "rescale": false,
+      "locked": false,
+      "shade_direction_override": "",
+      "light_emission": 0,
+      "export": true,
+      "scope": 0,
+      "allow_mirror_modeling": true,
+      "from": [
+        0,
+        4,
+        0
+      ],
+      "to": [
+        16,
+        19,
+        16
+      ],
+      "autouv": 0,
+      "color": 2,
+      "origin": [
+        0,
+        3,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 1
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 5
+        }
+      },
+      "type": "cube",
+      "uuid": "5f8a94d1-720e-2a99-bfa9-61fb674d1bd1"
+    },
+    {
+      "name": "wooden_outlet_pipe",
+      "box_uv": false,
+      "render_order": "default",
+      "rescale": false,
+      "locked": false,
+      "shade_direction_override": "",
+      "light_emission": 0,
+      "export": true,
+      "scope": 0,
+      "allow_mirror_modeling": true,
+      "from": [
+        6,
+        0,
+        6
+      ],
+      "to": [
+        10,
+        4,
+        10
+      ],
+      "autouv": 0,
+      "color": 8,
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            6,
+            5,
+            10,
+            9
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            6,
+            5,
+            10,
+            9
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            6,
+            5,
+            10,
+            9
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            6,
+            5,
+            10,
+            9
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            6,
+            5,
+            10,
+            9
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            4,
+            4
+          ],
+          "texture": 6
+        }
+      },
+      "type": "cube",
+      "uuid": "bd32d963-020e-4d0f-a84f-67dea7d14bd9"
+    },
+    {
+      "name": "shower_water_surface_row_03_1",
+      "box_uv": false,
+      "render_order": "default",
+      "rescale": false,
+      "locked": false,
+      "shade_direction_override": "",
+      "light_emission": 0,
+      "export": true,
+      "scope": 0,
+      "allow_mirror_modeling": true,
+      "from": [
+        7.0,
+        16.66,
+        3.0
+      ],
+      "to": [
+        9.0,
+        16.7,
+        4.0
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8,
+        16.7,
+        8
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            7,
+            3,
+            9,
+            4
+          ],
+          "texture": null
+        },
+        "east": {
+          "uv": [
+            7,
+            3,
+            9,
+            4
+          ],
+          "texture": null
+        },
+        "south": {
+          "uv": [
+            7,
+            3,
+            9,
+            4
+          ],
+          "texture": null
+        },
+        "west": {
+          "uv": [
+            7,
+            3,
+            9,
+            4
+          ],
+          "texture": null
+        },
+        "up": {
+          "uv": [
+            7,
+            3,
+            9,
+            4
+          ],
+          "texture": 7
+        },
+        "down": {
+          "uv": [
+            7,
+            3,
+            9,
+            4
+          ],
+          "texture": null
+        }
+      },
+      "type": "cube",
+      "uuid": "361067b4-0b11-4763-9720-35eb0fca806b"
+    },
+    {
+      "name": "shower_water_surface_row_04_1",
+      "box_uv": false,
+      "render_order": "default",
+      "rescale": false,
+      "locked": false,
+      "shade_direction_override": "",
+      "light_emission": 0,
+      "export": true,
+      "scope": 0,
+      "allow_mirror_modeling": true,
+      "from": [
+        5.0,
+        16.66,
+        4.0
+      ],
+      "to": [
+        11.0,
+        16.7,
+        5.0
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8,
+        16.7,
+        8
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            5,
+            4,
+            11,
+            5
+          ],
+          "texture": null
+        },
+        "east": {
+          "uv": [
+            5,
+            4,
+            11,
+            5
+          ],
+          "texture": null
+        },
+        "south": {
+          "uv": [
+            5,
+            4,
+            11,
+            5
+          ],
+          "texture": null
+        },
+        "west": {
+          "uv": [
+            5,
+            4,
+            11,
+            5
+          ],
+          "texture": null
+        },
+        "up": {
+          "uv": [
+            5,
+            4,
+            11,
+            5
+          ],
+          "texture": 7
+        },
+        "down": {
+          "uv": [
+            5,
+            4,
+            11,
+            5
+          ],
+          "texture": null
+        }
+      },
+      "type": "cube",
+      "uuid": "cebde73a-0f84-4c8d-80e6-1b1ceda603e9"
+    },
+    {
+      "name": "shower_water_surface_row_05_1",
+      "box_uv": false,
+      "render_order": "default",
+      "rescale": false,
+      "locked": false,
+      "shade_direction_override": "",
+      "light_emission": 0,
+      "export": true,
+      "scope": 0,
+      "allow_mirror_modeling": true,
+      "from": [
+        4.0,
+        16.66,
+        5.0
+      ],
+      "to": [
+        12.0,
+        16.7,
+        6.0
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8,
+        16.7,
+        8
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            4,
+            5,
+            12,
+            6
+          ],
+          "texture": null
+        },
+        "east": {
+          "uv": [
+            4,
+            5,
+            12,
+            6
+          ],
+          "texture": null
+        },
+        "south": {
+          "uv": [
+            4,
+            5,
+            12,
+            6
+          ],
+          "texture": null
+        },
+        "west": {
+          "uv": [
+            4,
+            5,
+            12,
+            6
+          ],
+          "texture": null
+        },
+        "up": {
+          "uv": [
+            4,
+            5,
+            12,
+            6
+          ],
+          "texture": 7
+        },
+        "down": {
+          "uv": [
+            4,
+            5,
+            12,
+            6
+          ],
+          "texture": null
+        }
+      },
+      "type": "cube",
+      "uuid": "5057c9ec-18fb-43b3-9c56-3542a724570c"
+    },
+    {
+      "name": "shower_water_surface_row_06_1",
+      "box_uv": false,
+      "render_order": "default",
+      "rescale": false,
+      "locked": false,
+      "shade_direction_override": "",
+      "light_emission": 0,
+      "export": true,
+      "scope": 0,
+      "allow_mirror_modeling": true,
+      "from": [
+        4.0,
+        16.66,
+        6.0
+      ],
+      "to": [
+        12.0,
+        16.7,
+        7.0
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8,
+        16.7,
+        8
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            4,
+            6,
+            12,
+            7
+          ],
+          "texture": null
+        },
+        "east": {
+          "uv": [
+            4,
+            6,
+            12,
+            7
+          ],
+          "texture": null
+        },
+        "south": {
+          "uv": [
+            4,
+            6,
+            12,
+            7
+          ],
+          "texture": null
+        },
+        "west": {
+          "uv": [
+            4,
+            6,
+            12,
+            7
+          ],
+          "texture": null
+        },
+        "up": {
+          "uv": [
+            4,
+            6,
+            12,
+            7
+          ],
+          "texture": 7
+        },
+        "down": {
+          "uv": [
+            4,
+            6,
+            12,
+            7
+          ],
+          "texture": null
+        }
+      },
+      "type": "cube",
+      "uuid": "14fe9672-e1f4-41d0-a940-ccddf031da6c"
+    },
+    {
+      "name": "shower_water_surface_row_07_1",
+      "box_uv": false,
+      "render_order": "default",
+      "rescale": false,
+      "locked": false,
+      "shade_direction_override": "",
+      "light_emission": 0,
+      "export": true,
+      "scope": 0,
+      "allow_mirror_modeling": true,
+      "from": [
+        3.0,
+        16.66,
+        7.0
+      ],
+      "to": [
+        13.0,
+        16.7,
+        8.0
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8,
+        16.7,
+        8
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            3,
+            7,
+            13,
+            8
+          ],
+          "texture": null
+        },
+        "east": {
+          "uv": [
+            3,
+            7,
+            13,
+            8
+          ],
+          "texture": null
+        },
+        "south": {
+          "uv": [
+            3,
+            7,
+            13,
+            8
+          ],
+          "texture": null
+        },
+        "west": {
+          "uv": [
+            3,
+            7,
+            13,
+            8
+          ],
+          "texture": null
+        },
+        "up": {
+          "uv": [
+            3,
+            7,
+            13,
+            8
+          ],
+          "texture": 7
+        },
+        "down": {
+          "uv": [
+            3,
+            7,
+            13,
+            8
+          ],
+          "texture": null
+        }
+      },
+      "type": "cube",
+      "uuid": "6fc4f6bf-3b1c-4be6-beb3-1dd57827e159"
+    },
+    {
+      "name": "shower_water_surface_row_08_1",
+      "box_uv": false,
+      "render_order": "default",
+      "rescale": false,
+      "locked": false,
+      "shade_direction_override": "",
+      "light_emission": 0,
+      "export": true,
+      "scope": 0,
+      "allow_mirror_modeling": true,
+      "from": [
+        3.0,
+        16.66,
+        8.0
+      ],
+      "to": [
+        13.0,
+        16.7,
+        9.0
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8,
+        16.7,
+        8
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            3,
+            8,
+            13,
+            9
+          ],
+          "texture": null
+        },
+        "east": {
+          "uv": [
+            3,
+            8,
+            13,
+            9
+          ],
+          "texture": null
+        },
+        "south": {
+          "uv": [
+            3,
+            8,
+            13,
+            9
+          ],
+          "texture": null
+        },
+        "west": {
+          "uv": [
+            3,
+            8,
+            13,
+            9
+          ],
+          "texture": null
+        },
+        "up": {
+          "uv": [
+            3,
+            8,
+            13,
+            9
+          ],
+          "texture": 7
+        },
+        "down": {
+          "uv": [
+            3,
+            8,
+            13,
+            9
+          ],
+          "texture": null
+        }
+      },
+      "type": "cube",
+      "uuid": "5c7e174d-0d4c-4f25-b431-a422cdd5fd50"
+    },
+    {
+      "name": "shower_water_surface_row_09_1",
+      "box_uv": false,
+      "render_order": "default",
+      "rescale": false,
+      "locked": false,
+      "shade_direction_override": "",
+      "light_emission": 0,
+      "export": true,
+      "scope": 0,
+      "allow_mirror_modeling": true,
+      "from": [
+        4.0,
+        16.66,
+        9.0
+      ],
+      "to": [
+        12.0,
+        16.7,
+        10.0
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8,
+        16.7,
+        8
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            4,
+            9,
+            12,
+            10
+          ],
+          "texture": null
+        },
+        "east": {
+          "uv": [
+            4,
+            9,
+            12,
+            10
+          ],
+          "texture": null
+        },
+        "south": {
+          "uv": [
+            4,
+            9,
+            12,
+            10
+          ],
+          "texture": null
+        },
+        "west": {
+          "uv": [
+            4,
+            9,
+            12,
+            10
+          ],
+          "texture": null
+        },
+        "up": {
+          "uv": [
+            4,
+            9,
+            12,
+            10
+          ],
+          "texture": 7
+        },
+        "down": {
+          "uv": [
+            4,
+            9,
+            12,
+            10
+          ],
+          "texture": null
+        }
+      },
+      "type": "cube",
+      "uuid": "22be4aca-bb5f-4967-8ee3-d24bf30af207"
+    },
+    {
+      "name": "shower_water_surface_row_10_1",
+      "box_uv": false,
+      "render_order": "default",
+      "rescale": false,
+      "locked": false,
+      "shade_direction_override": "",
+      "light_emission": 0,
+      "export": true,
+      "scope": 0,
+      "allow_mirror_modeling": true,
+      "from": [
+        4.0,
+        16.66,
+        10.0
+      ],
+      "to": [
+        12.0,
+        16.7,
+        11.0
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8,
+        16.7,
+        8
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            4,
+            10,
+            12,
+            11
+          ],
+          "texture": null
+        },
+        "east": {
+          "uv": [
+            4,
+            10,
+            12,
+            11
+          ],
+          "texture": null
+        },
+        "south": {
+          "uv": [
+            4,
+            10,
+            12,
+            11
+          ],
+          "texture": null
+        },
+        "west": {
+          "uv": [
+            4,
+            10,
+            12,
+            11
+          ],
+          "texture": null
+        },
+        "up": {
+          "uv": [
+            4,
+            10,
+            12,
+            11
+          ],
+          "texture": 7
+        },
+        "down": {
+          "uv": [
+            4,
+            10,
+            12,
+            11
+          ],
+          "texture": null
+        }
+      },
+      "type": "cube",
+      "uuid": "4dd18ea2-5628-4928-bcff-2c1242d2ef5e"
+    },
+    {
+      "name": "shower_water_surface_row_11_1",
+      "box_uv": false,
+      "render_order": "default",
+      "rescale": false,
+      "locked": false,
+      "shade_direction_override": "",
+      "light_emission": 0,
+      "export": true,
+      "scope": 0,
+      "allow_mirror_modeling": true,
+      "from": [
+        5.0,
+        16.66,
+        11.0
+      ],
+      "to": [
+        11.0,
+        16.7,
+        12.0
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8,
+        16.7,
+        8
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            5,
+            11,
+            11,
+            12
+          ],
+          "texture": null
+        },
+        "east": {
+          "uv": [
+            5,
+            11,
+            11,
+            12
+          ],
+          "texture": null
+        },
+        "south": {
+          "uv": [
+            5,
+            11,
+            11,
+            12
+          ],
+          "texture": null
+        },
+        "west": {
+          "uv": [
+            5,
+            11,
+            11,
+            12
+          ],
+          "texture": null
+        },
+        "up": {
+          "uv": [
+            5,
+            11,
+            11,
+            12
+          ],
+          "texture": 7
+        },
+        "down": {
+          "uv": [
+            5,
+            11,
+            11,
+            12
+          ],
+          "texture": null
+        }
+      },
+      "type": "cube",
+      "uuid": "aee1c9c2-f171-4275-97a6-6d97e9d87854"
+    },
+    {
+      "name": "shower_water_surface_row_12_1",
+      "box_uv": false,
+      "render_order": "default",
+      "rescale": false,
+      "locked": false,
+      "shade_direction_override": "",
+      "light_emission": 0,
+      "export": true,
+      "scope": 0,
+      "allow_mirror_modeling": true,
+      "from": [
+        7.0,
+        16.66,
+        12.0
+      ],
+      "to": [
+        9.0,
+        16.7,
+        13.0
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8,
+        16.7,
+        8
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            7,
+            12,
+            9,
+            13
+          ],
+          "texture": null
+        },
+        "east": {
+          "uv": [
+            7,
+            12,
+            9,
+            13
+          ],
+          "texture": null
+        },
+        "south": {
+          "uv": [
+            7,
+            12,
+            9,
+            13
+          ],
+          "texture": null
+        },
+        "west": {
+          "uv": [
+            7,
+            12,
+            9,
+            13
+          ],
+          "texture": null
+        },
+        "up": {
+          "uv": [
+            7,
+            12,
+            9,
+            13
+          ],
+          "texture": 7
+        },
+        "down": {
+          "uv": [
+            7,
+            12,
+            9,
+            13
+          ],
+          "texture": null
+        }
+      },
+      "type": "cube",
+      "uuid": "a1c8c772-c706-4adc-9578-f884ff4a7d8f"
+    }
+  ],
+  "groups": [],
+  "outliner": [
+    "5f8a94d1-720e-2a99-bfa9-61fb674d1bd1",
+    "bd32d963-020e-4d0f-a84f-67dea7d14bd9",
+    "361067b4-0b11-4763-9720-35eb0fca806b",
+    "cebde73a-0f84-4c8d-80e6-1b1ceda603e9",
+    "5057c9ec-18fb-43b3-9c56-3542a724570c",
+    "14fe9672-e1f4-41d0-a940-ccddf031da6c",
+    "6fc4f6bf-3b1c-4be6-beb3-1dd57827e159",
+    "5c7e174d-0d4c-4f25-b431-a422cdd5fd50",
+    "22be4aca-bb5f-4967-8ee3-d24bf30af207",
+    "4dd18ea2-5628-4928-bcff-2c1242d2ef5e",
+    "aee1c9c2-f171-4275-97a6-6d97e9d87854",
+    "a1c8c772-c706-4adc-9578-f884ff4a7d8f"
+  ],
+  "textures": [
+    {
+      "name": "barrel_side.png",
+      "path": "barrel_side.png",
+      "folder": "",
+      "namespace": "",
+      "id": "0",
+      "group": "",
+      "scope": 0,
+      "width": 16,
+      "height": 16,
+      "uv_width": 16,
+      "uv_height": 16,
+      "particle": true,
+      "use_as_default": false,
+      "layers_enabled": false,
+      "sync_to_project": "",
+      "file_format": "png",
+      "render_mode": "default",
+      "render_sides": "auto",
+      "wrap_mode": "limited",
+      "pbr_channel": "color",
+      "fps": 7,
+      "force_translucent": false,
+      "frame_time": 1,
+      "frame_order_type": "loop",
+      "frame_order": "",
+      "frame_interpolate": false,
+      "visible": true,
+      "internal": true,
+      "saved": true,
+      "uuid": "077983af-b5f9-2c1a-5eee-bbe07f2c22cf",
+      "source": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAHlBMVEWZcUCLZzyAXjZ4WDZrUzJmTShFPztVOh8wLCkoIhzvqI70AAAAaklEQVR42l3MSw7DIBADUJuk6noiRqwDRXOCqjdCnATNFbht89nFT5a8MogblDckGistoLfWfIyOOX2egZXf4VugYvKS945I5bqtOzREfkISpCXSrlFM0qICH613H/74OaBuyrOwXLNly397kBjiKVRVMQAAAABJRU5ErkJggg=="
+    },
+    {
+      "name": "barrel_top_open.png",
+      "path": "barrel_top_open.png",
+      "folder": "",
+      "namespace": "",
+      "id": "1",
+      "group": "",
+      "scope": 0,
+      "width": 16,
+      "height": 16,
+      "uv_width": 16,
+      "uv_height": 16,
+      "particle": false,
+      "use_as_default": false,
+      "layers_enabled": false,
+      "sync_to_project": "",
+      "file_format": "png",
+      "render_mode": "default",
+      "render_sides": "auto",
+      "wrap_mode": "limited",
+      "pbr_channel": "color",
+      "fps": 7,
+      "force_translucent": false,
+      "frame_time": 1,
+      "frame_order_type": "loop",
+      "frame_order": "",
+      "frame_interpolate": false,
+      "visible": true,
+      "internal": true,
+      "saved": false,
+      "uuid": "e5535f80-25ea-a8e4-dd15-040ab9298d81",
+      "source": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAABC0lEQVQ4T2NsiDP7z83JxsDHxcIAA5++/SGK//ztNwbGmYUO/8/eecHAysYFV/D71zcGKUE+htdf/2AVA7FBwFhFAmLApUefoMogCh88eQXnIwMFGTEUixREuBgYu9Nt/j94AzERWfOnr78YTtz6wghiW6jx/OfjZgOLIxuiJ8eHcAFMM7JGdAAzCGYIigG37z0AK9p1/h1WzTDgZij0H0SDDIGHASgQCdkOAzBXWOmqMIBiDxwGX7//Yjh2+Q5B22EA5ApVJQVML1BsAClewBoGIEDIFbBAxAiDZ+8/EQxIvNEIAhQlJBggJSmDDQB54fazN3AJWEZBzjggNsiLIICsTlVKhIGR0uwMAG9D88V3PuAXAAAAEGRlQkdCQTcxQkRBMjc0NjhCNjk1JXF31gAAAABJRU5ErkJggg=="
+    },
+    {
+      "name": "barrel_top.png",
+      "path": "barrel_top.png",
+      "folder": "",
+      "namespace": "",
+      "id": "2",
+      "group": "",
+      "scope": 0,
+      "width": 16,
+      "height": 16,
+      "uv_width": 16,
+      "uv_height": 16,
+      "particle": false,
+      "use_as_default": false,
+      "layers_enabled": false,
+      "sync_to_project": "",
+      "file_format": "png",
+      "render_mode": "default",
+      "render_sides": "auto",
+      "wrap_mode": "limited",
+      "pbr_channel": "color",
+      "fps": 7,
+      "force_translucent": false,
+      "frame_time": 1,
+      "frame_order_type": "loop",
+      "frame_order": "",
+      "frame_interpolate": false,
+      "visible": true,
+      "internal": true,
+      "saved": false,
+      "uuid": "541c69ef-edf7-af31-f8b0-32085538bb9a",
+      "source": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAABOElEQVQ4T6VTPWsCQRR8S5KDnHAQVFCLkELbNAGrEPJLbK0t7O39Bbb5HZZWARtbU+SCGCEGQfACKlyYO+fy7lyD4jT7NW923tu3ptOoh7lrRzz3UohlsD1q/fkdiOm1nsPh20yuHDchbNaBVG48+VptrXuYAw/VUiww+ljuaCLFXHwTXGmsftbRqEXvCq6YbvMxfJ/HighGIMg2gXLejWxT5P7W+3OAYBCQnwZzZ94YIQaRlADsaALFKICb9R7qltQAi1qlcJCsHRDgIM2oBrac272B4RyXZAXgei+FRf5JfN+X2sVYOi+vKQG6Ig4KAM6k/68A3Iyn83QNsAAJ0J0JMqH3mHZSA4CB2eIRPLM+I8BeyNoF+LQ4szYScUorRwJIAQXhZ+JH0R8H8+kivkTz0Dvm3O/8C2DsG9SUzH76AAAAEGRlQkc1MThDNEQ3QUE2NEQxOUZDm91pcAAAAABJRU5ErkJggg=="
+    },
+    {
+      "name": "texture",
+      "path": "",
+      "folder": "block",
+      "namespace": "",
+      "id": "3",
+      "group": "",
+      "scope": 0,
+      "width": 16,
+      "height": 16,
+      "uv_width": 16,
+      "uv_height": 16,
+      "particle": false,
+      "use_as_default": false,
+      "layers_enabled": false,
+      "sync_to_project": "",
+      "file_format": "png",
+      "render_mode": "default",
+      "render_sides": "auto",
+      "wrap_mode": "limited",
+      "pbr_channel": "color",
+      "fps": 7,
+      "force_translucent": false,
+      "frame_time": 1,
+      "frame_order_type": "loop",
+      "frame_order": "",
+      "frame_interpolate": false,
+      "visible": true,
+      "internal": true,
+      "saved": false,
+      "uuid": "be836c36-6f78-c258-9e16-baeab85de510",
+      "source": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAJklEQVQ4T2P8////fwY0wMjIyAjnEABEK8QFRg0YDYPRdDBY8gIAXTgEEW5NucgAAAAQZGVCRzdDN0U1MkI0Rjk0MjhBQzaTXTuXAAAAAElFTkSuQmCC"
+    },
+    {
+      "name": "barrel_top.png",
+      "path": "barrel_top.png",
+      "folder": "",
+      "namespace": "",
+      "id": "4",
+      "group": "",
+      "scope": 0,
+      "width": 16,
+      "height": 16,
+      "uv_width": 16,
+      "uv_height": 16,
+      "particle": false,
+      "use_as_default": false,
+      "layers_enabled": false,
+      "sync_to_project": "",
+      "file_format": "png",
+      "render_mode": "default",
+      "render_sides": "auto",
+      "wrap_mode": "limited",
+      "pbr_channel": "color",
+      "fps": 7,
+      "force_translucent": false,
+      "frame_time": 1,
+      "frame_order_type": "loop",
+      "frame_order": "",
+      "frame_interpolate": false,
+      "visible": true,
+      "internal": true,
+      "saved": false,
+      "uuid": "7227afbc-addd-3a30-aa42-1cdddd432554",
+      "source": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAG0lEQVQ4T2NkoBAwwllkglEDRsNgNB0MlrwAACaYABFn/KZbAAAAEGRlQkdDQ0FDMTMyNzlGN0YzNTA4pcvpJQAAAABJRU5ErkJggg=="
+    },
+    {
+      "name": "barrel_bottom.png",
+      "path": "barrel_bottom.png",
+      "folder": "",
+      "namespace": "",
+      "id": "5",
+      "group": "",
+      "scope": 0,
+      "width": 16,
+      "height": 16,
+      "uv_width": 16,
+      "uv_height": 16,
+      "particle": false,
+      "use_as_default": false,
+      "layers_enabled": false,
+      "sync_to_project": "",
+      "file_format": "png",
+      "render_mode": "default",
+      "render_sides": "auto",
+      "wrap_mode": "limited",
+      "pbr_channel": "color",
+      "fps": 7,
+      "force_translucent": false,
+      "frame_time": 1,
+      "frame_order_type": "loop",
+      "frame_order": "",
+      "frame_interpolate": false,
+      "visible": true,
+      "internal": true,
+      "saved": false,
+      "uuid": "5e61cf5f-b3ab-62d2-007a-cacc990793fa",
+      "source": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAABeUlEQVQ4T4WTsUrEQBCGJ2CSIwkGlZPzbDxQLIRrtNHaJ7C8zsLe2tJCfJJ7Ch9BSwvRwsbzQFQil3DJCZF/138zafRrdndmM5n5Z8e7GB3UoliOfbcHX/nCrLTjrO9412eH9d39RJKV1Bhmn5n4kS9hGEka/t4Skay0K20v00z29/o2wMMkl8F6YhzzspJOGLg9KeaVRB1rB69ZJRtp0GTAv4KyLGRR2NRhBzhjr+3DQbfJAKn11mLjJNP3vGWrvj2XFTLY7cfiQUSkt5omxslUsaJuBGbqLA18ZDNjdwFwwAVd99X41sN6eXpkOkUf7gMX4PH5zdUKHaDB+ObJfExGx9uu3biDbpkuIADr0TXy7wRauYPSx4iIAzTQIBCDnJ8Ma+qi9XFtRAAKxfoI7UT7jQb/vQNAH+yAvp2tbqMBXmKwZMuEFgCt0u+AdcNPXysAgAOwVkB9oAtb3XpIaONmzw4TgUhoFYdMDxbAMLkS9HhyfDV/+X8AAnT5cSWkpW8AAAAQZGVCRzY0NzNGQTBDNkFGQzUyMUFuKdvwAAAAAElFTkSuQmCC"
+    },
+    {
+      "name": "wood_pipe_open_end.png",
+      "path": "wood_pipe_open_end.png",
+      "folder": "",
+      "namespace": "",
+      "id": "6",
+      "group": "",
+      "scope": 0,
+      "width": 16,
+      "height": 16,
+      "uv_width": 16,
+      "uv_height": 16,
+      "particle": true,
+      "use_as_default": false,
+      "layers_enabled": false,
+      "sync_to_project": "",
+      "file_format": "png",
+      "render_mode": "default",
+      "render_sides": "auto",
+      "wrap_mode": "limited",
+      "pbr_channel": "color",
+      "fps": 7,
+      "force_translucent": false,
+      "frame_time": 1,
+      "frame_order_type": "loop",
+      "frame_order": "",
+      "frame_interpolate": false,
+      "visible": true,
+      "internal": true,
+      "saved": false,
+      "uuid": "077983af-b5f9-2c1a-5eee-bbe07f2c22cf",
+      "source": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAR0lEQVR42mN00pb8ry7Nx8DAwMBw8+knhn1XnzMykACY1KX5GFafeMSw+sQjBphBJBnAQCFgufn0E0OohRzcC6NgFIwC8gAA/GcSX89ak5YAAAAASUVORK5CYII="
+    },
+    {
+      "name": "shower_water_surface.png",
+      "path": "shower_water_surface.png",
+      "folder": "",
+      "namespace": "",
+      "id": "7",
+      "group": "",
+      "scope": 0,
+      "width": 16,
+      "height": 16,
+      "uv_width": 16,
+      "uv_height": 16,
+      "particle": false,
+      "use_as_default": false,
+      "layers_enabled": false,
+      "sync_to_project": "",
+      "file_format": "png",
+      "render_mode": "default",
+      "render_sides": "auto",
+      "wrap_mode": "limited",
+      "pbr_channel": "color",
+      "fps": 7,
+      "force_translucent": false,
+      "frame_time": 1,
+      "frame_order_type": "loop",
+      "frame_order": "",
+      "frame_interpolate": false,
+      "visible": true,
+      "internal": true,
+      "saved": false,
+      "uuid": "72bcf3fa-d539-4409-9615-5c16d002b0a5",
+      "source": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAA/0lEQVR4nGNUDGv9z4AH8CvK45NmYCFVA4YBxGoQlBRgYGBgYBCV4MXvAnRN6BpOrzuC3wA/X32Gu68+MPz+9Q+rBnQXs8CcBgOLJ23CqsHBXZvh7oM3DI9vvkQ1AN2JD3DYdmDnVQYGBkxvsRByIkwTAwMkAE+vO4JiCUoYoGsOCDZiuP7kPcP/X3/gGjHCAJ+N1+69RglEdLWCkgKYsaBmKMvAwMCA00b09MCCLKGhKsLw6MlHhmt7z+C0ET0cWJBNfPv5J8O1vWdQNKLbKC/Bx/DV1YTh6Z3XEANgEjC/otuKbuMtNMNZcAUSsnPxybGga0aPc3QXqRnKorgIABwdYWGaF5LWAAAAAElFTkSuQmCC"
+    }
+  ]
+}

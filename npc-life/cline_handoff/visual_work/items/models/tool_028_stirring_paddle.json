@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "npclife:item/tool_028_stirring_paddle"
+  }
+}

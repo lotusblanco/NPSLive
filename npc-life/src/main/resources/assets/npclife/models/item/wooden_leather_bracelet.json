@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "npclife:item/acc_008_wood_leather_bracelet"
+  }
+}

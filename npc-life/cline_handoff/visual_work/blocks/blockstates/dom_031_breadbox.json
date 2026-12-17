@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "npclife:block/dom_031_breadbox"
+    },
+    "facing=east": {
+      "model": "npclife:block/dom_031_breadbox",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "npclife:block/dom_031_breadbox",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "npclife:block/dom_031_breadbox",
+      "y": 270
+    }
+  }
+}

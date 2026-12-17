@@ -1,0 +1,322 @@
+{
+  "meta": {
+    "format_version": "4.10",
+    "model_format": "java_block",
+    "box_uv": false
+  },
+  "name": "dom_006_woven_rug",
+  "model_identifier": "",
+  "ambientocclusion": true,
+  "front_gui_light": false,
+  "visible_box": [
+    1,
+    1,
+    0
+  ],
+  "variable_placeholders": "",
+  "variable_placeholder_buttons": [],
+  "timeline_setups": [],
+  "unhandled_root_fields": {},
+  "resolution": {
+    "width": 32,
+    "height": 32
+  },
+  "elements": [
+    {
+      "name": "rug_base",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "to": [
+        16.0,
+        0.8,
+        16.0
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8.0,
+        0.4,
+        8.0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            16,
+            1
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            16,
+            1
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            16,
+            1
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            16,
+            1
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "0a98f831-b057-4d36-9a98-3baabde70134"
+    },
+    {
+      "name": "rug_border",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        2.0,
+        0.8,
+        2.0
+      ],
+      "to": [
+        14.0,
+        1.0,
+        14.0
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8.0,
+        0.9,
+        8.0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            16,
+            0,
+            28,
+            1
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            16,
+            0,
+            28,
+            1
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            16,
+            0,
+            28,
+            1
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            16,
+            0,
+            28,
+            1
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            16,
+            0,
+            28,
+            12
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            16,
+            0,
+            28,
+            12
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "2ffc7296-37bd-46fe-9404-5b9b82963954"
+    },
+    {
+      "name": "rug_center",
+      "box_uv": false,
+      "rescale": false,
+      "locked": false,
+      "from": [
+        4.0,
+        1.0,
+        4.0
+      ],
+      "to": [
+        12.0,
+        1.2,
+        12.0
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8.0,
+        1.1,
+        8.0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            16,
+            8,
+            17
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            0,
+            16,
+            8,
+            17
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            0,
+            16,
+            8,
+            17
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            0,
+            16,
+            8,
+            17
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            0,
+            16,
+            8,
+            24
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            16,
+            8,
+            24
+          ],
+          "texture": 0
+        }
+      },
+      "type": "cube",
+      "uuid": "e38999ca-497a-4cd8-93e3-b5ddb7aaa412"
+    }
+  ],
+  "outliner": [
+    {
+      "name": "rug",
+      "origin": [
+        8,
+        8,
+        8
+      ],
+      "color": 0,
+      "uuid": "bc298331-10c5-4c9d-ad6a-dbb80f1d7027",
+      "export": true,
+      "mirror_uv": false,
+      "isOpen": true,
+      "locked": false,
+      "visibility": true,
+      "autouv": 0,
+      "children": [
+        "0a98f831-b057-4d36-9a98-3baabde70134",
+        "2ffc7296-37bd-46fe-9404-5b9b82963954",
+        "e38999ca-497a-4cd8-93e3-b5ddb7aaa412"
+      ]
+    }
+  ],
+  "textures": [
+    {
+      "path": "textures/dom_006_woven_rug_tex_0.png",
+      "name": "dom_006_woven_rug_tex_0.png",
+      "folder": "",
+      "namespace": "npclife",
+      "id": "0",
+      "group": "",
+      "width": 32,
+      "height": 32,
+      "uv_width": 32,
+      "uv_height": 32,
+      "particle": true,
+      "use_as_default": true,
+      "layers_enabled": false,
+      "sync_to_project": "",
+      "render_mode": "default",
+      "render_sides": "auto",
+      "frame_time": 1,
+      "frame_order_type": "loop",
+      "frame_order": "",
+      "frame_interpolated": false,
+      "visible": true,
+      "internal": true,
+      "saved": true,
+      "uuid": "1113658f-0d53-4eb5-874b-47b0a455b256",
+      "relative_path": "textures/dom_006_woven_rug_tex_0.png",
+      "source": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAErklEQVR4nMVWT0vrWBT/WVyUEEoIl7QECRJ8ocQiUroYHyIu5eHzUzzeyt3AfIZh1rOcT9EnD5ellOemiIgGKRKklKAhhFBC6W5mkZzjSeuuizkgSW6uOb9/9+jWpd36FxvU6Z9/bPLr2AYAu15Hz1K8GOX52kZb1xHlOaLFkvf2pzMAgGUpKGUhSWK+eu0O0iQGgMpzEATwfR+msjAaDlADAFurYxwn/AMA0WIJABinGaLFkptHy+WHAE1l8b3X7mDy9LC2TmCTJGZwNWaoFSpIJWxdR880EC2XvOfC2VlTidh57Q4A8MfpXikLaRIjKdeVAMUAiDExtbU6b7pwdgr2i+WaQgAwGg6QJDFGwwGCIEAQBNxkVZk4TmCWNjEAW9fZBmJKzch7W6uzSuM0qwD0fR9euwPLUrAsheOTU24wGg5gKgumsjB5eoDv+6wKUIaQqhJEoYKt67w+jhP0TKNYSzMAKINVtYPCeHxyijSJ17JAALdJdm4s7sdphgtdR386g12vswqkCpUlgE+eHjiExDIR/iciH2wBsYzyvLiW7O16oUDPNCrKrJ4CGao4TjAaDuC1O8xaKQtxnPA+pSy+fw8hNc9ztqJnqeJophmvUT5kCCUz3/fh+z4fQ5LfshRMZcFrdxAEAYOryY9wwvMc49JfoBhUxJrWZQhp0JDviTh6Znml57TMRcUCyYbYkfwAEC2XHMSeabAKslLR+KMihQjQaDhYV4CY0XGj43fh7GAcJ5XpKE/MR01J5snTA8zSc/lMwa2GsGRq63pl4MhcAIUl9F4W+RvHCY5PTis5kONXgmYA/emMmfanM5aZvCY1aAjJDMjyy4GQirFritSrUgWqrf/9z3HfutjoA59+/bUZALpRThfJ9BbK6WIxf4XWaFWuiyyCcrpomDbmaYSGaSO8uwIAfLv8jJvrexydHQAA37+FU4STjJs9Pue8l55rAKAZNhqmDffwHAC4KQA0TBtaowXldAEAry+3/E6W6xm4ub7HWzhlIOEkg+sZ/H5/T6+8B1aO4TyNuOkii7DIokpDAqM1WrwXADM9OjtAOMnwz9+/AICfV4sUYACt3W7lg+HdFdzD84oitN4wbQbD+8vmN9f3eHzO8fXLDgMjBZquA9cz8OPnDEdnB6xCjZgv5q/8UffwHK8vtwjvrrh5w7TZho/qLZzi8TnH/p7OrMNJhqbr4PE5Z5W+XX7m/UAZQskGKHzWGi20drt4fbl9t6W0YjUDxPLrlx00XWcNGClCOZHWsALy2totTsI8LXJAQFq73Yol0gJqTEGU8lPRHhnEmmRHVwKSTG8rOZDrq6q9hVNuQOyaroMfP2eVPVQURJ4D1IBYUlE+ZFApI1R05klmak7yE6CjswNef3zO3xWgIvbUlKQmC2QOpA2SfdN10HQdZkjpJ5A31/doug6HcRt4D50sqcQ8jSpgViucZHwUCYwcNqsgpRWsgPSUWM7TiJkTUFqX+13P4ISvNqA1GlAysAxAa7R4rtOHpff0ToKVGZAfpOCR3OQ7AOzv6XA9o6LGh3OAVKBgaobNz/I4SnnlyKXgyT9O8kjKvVvO4feN/h/4/bf+Jr+O/wDdf0SDjiCD5wAAAABJRU5ErkJggg=="
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "npclife:block/dom_020_ironing_board"
+    },
+    "facing=east": {
+      "model": "npclife:block/dom_020_ironing_board",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "npclife:block/dom_020_ironing_board",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "npclife:block/dom_020_ironing_board",
+      "y": 270
+    }
+  }
+}

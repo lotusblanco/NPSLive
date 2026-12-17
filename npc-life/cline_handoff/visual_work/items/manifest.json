@@ -1,0 +1,976 @@
+{
+  "stage": "Category 1: Tools, Components, Materials, Dyes & Material Byproducts",
+  "note": "Intermediate artistic assets using catalog IDs as temporary identifiers. Not wired to Java Registry IDs yet.",
+  "total_textures": 95,
+  "total_models": 95,
+  "excluded_non_items": [
+    {
+      "catalog_id": "NEW-001",
+      "reason": "Кремень из гравия — ванильный minecraft:flint"
+    },
+    {
+      "catalog_id": "NEW-003",
+      "reason": "Ремонт пилы — рецепт ремонта, а не отдельный предмет"
+    },
+    {
+      "catalog_id": "MOD-073",
+      "reason": "16 стандартных красителей — ванильные красители Minecraft"
+    },
+    {
+      "catalog_id": "DYE-TPL-01..04",
+      "reason": "Универсальные шаблоны процессов окрашивания, не предметы"
+    }
+  ],
+  "items": [
+    {
+      "catalog_id": "NEW-002",
+      "temp_id": "new_002_saw",
+      "name_ru": "Пила",
+      "group": "Инструменты (базовые)",
+      "parent_model": "minecraft:item/handheld",
+      "texture_file": "textures/new_002_saw.png",
+      "model_file": "models/new_002_saw.json",
+      "ambiguous_note": null
+    },
+    {
+      "catalog_id": "NEW-004",
+      "temp_id": "new_004_hammer",
+      "name_ru": "Молоток",
+      "group": "Инструменты (базовые)",
+      "parent_model": "minecraft:item/handheld",
+      "texture_file": "textures/new_004_hammer.png",
+      "model_file": "models/new_004_hammer.json",
+      "ambiguous_note": null
+    },
+    {
+      "catalog_id": "NEW-005",
+      "temp_id": "new_005_knife",
+      "name_ru": "Нож",
+      "group": "Инструменты (базовые)",
+      "parent_model": "minecraft:item/handheld",
+      "texture_file": "textures/new_005_knife.png",
+      "model_file": "models/new_005_knife.json",
+      "ambiguous_note": null
+    },
+    {
+      "catalog_id": "NEW-006",
+      "temp_id": "new_006_needle",
+      "name_ru": "Игла",
+      "group": "Инструменты (базовые)",
+      "parent_model": "minecraft:item/handheld",
+      "texture_file": "textures/new_006_needle.png",
+      "model_file": "models/new_006_needle.json",
+      "ambiguous_note": null
+    },
+    {
+      "catalog_id": "NEW-007",
+      "temp_id": "new_007_mortar_and_pestle",
+      "name_ru": "Ступка и пестик",
+      "group": "Инструменты (базовые)",
+      "parent_model": "minecraft:item/generated",
+      "texture_file": "textures/new_007_mortar_and_pestle.png",
+      "model_file": "models/new_007_mortar_and_pestle.json",
+      "ambiguous_note": null
+    },
+    {
+      "catalog_id": "TOOL-001",
+      "temp_id": "tool_001_blacksmith_tongs",
+      "name_ru": "Кузнечные клещи",
+      "group": "Инструменты (Кузнец)",
+      "parent_model": "minecraft:item/handheld",
+      "texture_file": "textures/tool_001_blacksmith_tongs.png",
+      "model_file": "models/tool_001_blacksmith_tongs.json",
+      "ambiguous_note": null
+    },
+    {
+      "catalog_id": "TOOL-002",
+      "temp_id": "tool_002_heavy_smithing_hammer",
+      "name_ru": "Кузнечный молот (тяжёлый)",
+      "group": "Инструменты (Кузнец)",
+      "parent_model": "minecraft:item/handheld",
+      "texture_file": "textures/tool_002_heavy_smithing_hammer.png",
+      "model_file": "models/tool_002_heavy_smithing_hammer.json",
+      "ambiguous_note": null
+    },
+    {
+      "catalog_id": "TOOL-003",
+      "temp_id": "tool_003_metal_file",
+      "name_ru": "Напильник по металлу",
+      "group": "Инструменты (Кузнец)",
+      "parent_model": "minecraft:item/handheld",
+      "texture_file": "textures/tool_003_metal_file.png",
+      "model_file": "models/tool_003_metal_file.json",
+      "ambiguous_note": null
+    },
+    {
+      "catalog_id": "TOOL-004",
+      "temp_id": "tool_004_punch_and_chisel",
+      "name_ru": "Пробойник и кузнечное зубило",
+      "group": "Инструменты (Кузнец)",
+      "parent_model": "minecraft:item/handheld",
+      "texture_file": "textures/tool_004_punch_and_chisel.png",
+      "model_file": "models/tool_004_punch_and_chisel.json",
+      "ambiguous_note": "Составное название: уточнить 1 предмет-набор или 2 отдельных"
+    },
+    {
+      "catalog_id": "TOOL-005",
+      "temp_id": "tool_005_hand_plane",
+      "name_ru": "Ручной рубанок",
+      "group": "Инструменты (Плотник)",
+      "parent_model": "minecraft:item/generated",
+      "texture_file": "textures/tool_005_hand_plane.png",
+      "model_file": "models/tool_005_hand_plane.json",
+      "ambiguous_note": null
+    },
+    {
+      "catalog_id": "TOOL-006",
+      "temp_id": "tool_006_wood_chisel",
+      "name_ru": "Стамеска",
+      "group": "Инструменты (Плотник)",
+      "parent_model": "minecraft:item/handheld",
+      "texture_file": "textures/tool_006_wood_chisel.png",
+      "model_file": "models/tool_006_wood_chisel.json",
+      "ambiguous_note": null
+    },
+    {
+      "catalog_id": "TOOL-007",
+      "temp_id": "tool_007_wooden_mallet",
+      "name_ru": "Деревянная киянка",
+      "group": "Инструменты (Плотник)",
+      "parent_model": "minecraft:item/handheld",
+      "texture_file": "textures/tool_007_wooden_mallet.png",
+      "model_file": "models/tool_007_wooden_mallet.json",
+      "ambiguous_note": null
+    },
+    {
+      "catalog_id": "TOOL-008",
+      "temp_id": "tool_008_carpenter_square",
+      "name_ru": "Столярный угольник",
+      "group": "Инструменты (Плотник)",
+      "parent_model": "minecraft:item/handheld",
+      "texture_file": "textures/tool_008_carpenter_square.png",
+      "model_file": "models/tool_008_carpenter_square.json",
+      "ambiguous_note": null
+    },
+    {
+      "catalog_id": "TOOL-009",
+      "temp_id": "tool_009_rolling_pin",
+      "name_ru": "Скалка",
+      "group": "Инструменты (Пекарь)",
+      "parent_model": "minecraft:item/handheld",
+      "texture_file": "textures/tool_009_rolling_pin.png",
+      "model_file": "models/tool_009_rolling_pin.json",
+      "ambiguous_note": null
+    },
+    {
+      "catalog_id": "TOOL-010",
+      "temp_id": "tool_010_flour_sieve",
+      "name_ru": "Мучное сито",
+      "group": "Инструменты (Пекарь)",
+      "parent_model": "minecraft:item/generated",
+      "texture_file": "textures/tool_010_flour_sieve.png",
+      "model_file": "models/tool_010_flour_sieve.json",
+      "ambiguous_note": null
+    },
+    {
+      "catalog_id": "TOOL-011",
+      "temp_id": "tool_011_baking_pan",
+      "name_ru": "Форма для выпечки и противень",
+      "group": "Инструменты (Пекарь)",
+      "parent_model": "minecraft:item/generated",
+      "texture_file": "textures/tool_011_baking_pan.png",
+      "model_file": "models/tool_011_baking_pan.json",
+      "ambiguous_note": "Составное название: уточнить 1 предмет или 2"
+    },
+    {
+      "catalog_id": "TOOL-012",
+      "temp_id": "tool_012_bread_peel",
+      "name_ru": "Хлебная лопата",
+      "group": "Инструменты (Пекарь)",
+      "parent_model": "minecraft:item/handheld",
+      "texture_file": "textures/tool_012_bread_peel.png",
+      "model_file": "models/tool_012_bread_peel.json",
+      "ambiguous_note": null
+    },
+    {
+      "catalog_id": "TOOL-013",
+      "temp_id": "tool_013_chef_knife",
+      "name_ru": "Кухонный нож (поварской)",
+      "group": "Инструменты (Повар)",
+      "parent_model": "minecraft:item/handheld",
+      "texture_file": "textures/tool_013_chef_knife.png",
+      "model_file": "models/tool_013_chef_knife.json",
+      "ambiguous_note": null
+    },
+    {
+      "catalog_id": "TOOL-014",
+      "temp_id": "tool_014_cutting_board",
+      "name_ru": "Разделочная доска",
+      "group": "Инструменты (Повар)",
+      "parent_model": "minecraft:item/generated",
+      "texture_file": "textures/tool_014_cutting_board.png",
+      "model_file": "models/tool_014_cutting_board.json",
+      "ambiguous_note": null
+    },
+    {
+      "catalog_id": "TOOL-015",
+      "temp_id": "tool_015_frying_pan",
+      "name_ru": "Сковорода",
+      "group": "Инструменты (Повар)",
+      "parent_model": "minecraft:item/handheld",
+      "texture_file": "textures/tool_015_frying_pan.png",
+      "model_file": "models/tool_015_frying_pan.json",
+      "ambiguous_note": null
+    },
+    {
+      "catalog_id": "TOOL-016",
+      "temp_id": "tool_016_pot_and_ladle",
+      "name_ru": "Кухонная кастрюля и половник",
+      "group": "Инструменты (Повар)",
+      "parent_model": "minecraft:item/generated",
+      "texture_file": "textures/tool_016_pot_and_ladle.png",
+      "model_file": "models/tool_016_pot_and_ladle.json",
+      "ambiguous_note": "Составное название: уточнить 1 предмет-набор или 2"
+    },
+    {
+      "catalog_id": "TOOL-017",
+      "temp_id": "tool_017_carding_combs",
+      "name_ru": "Чесальные гребни",
+      "group": "Инструменты (Прядильщик)",
+      "parent_model": "minecraft:item/generated",
+      "texture_file": "textures/tool_017_carding_combs.png",
+      "model_file": "models/tool_017_carding_combs.json",
+      "ambiguous_note": null
+    },
+    {
+      "catalog_id": "TOOL-018",
+      "temp_id": "tool_018_hand_spindle",
+      "name_ru": "Ручное веретено",
+      "group": "Инструменты (Прядильщик)",
+      "parent_model": "minecraft:item/handheld",
+      "texture_file": "textures/tool_018_hand_spindle.png",
+      "model_file": "models/tool_018_hand_spindle.json",
+      "ambiguous_note": null
+    },
+    {
+      "catalog_id": "TOOL-019",
+      "temp_id": "tool_019_weaving_shuttle",
+      "name_ru": "Ткацкий челнок",
+      "group": "Инструменты (Прядильщик)",
+      "parent_model": "minecraft:item/generated",
+      "texture_file": "textures/tool_019_weaving_shuttle.png",
+      "model_file": "models/tool_019_weaving_shuttle.json",
+      "ambiguous_note": null
+    },
+    {
+      "catalog_id": "TOOL-020",
+      "temp_id": "tool_020_tailor_shears",
+      "name_ru": "Портновские ножницы",
+      "group": "Инструменты (Портной)",
+      "parent_model": "minecraft:item/handheld",
+      "texture_file": "textures/tool_020_tailor_shears.png",
+      "model_file": "models/tool_020_tailor_shears.json",
+      "ambiguous_note": null
+    },
+    {
+      "catalog_id": "TOOL-021",
+      "temp_id": "tool_021_thimble",
+      "name_ru": "Напёрсток",
+      "group": "Инструменты (Портной)",
+      "parent_model": "minecraft:item/generated",
+      "texture_file": "textures/tool_021_thimble.png",
+      "model_file": "models/tool_021_thimble.json",
+      "ambiguous_note": null
+    },
+    {
+      "catalog_id": "TOOL-022",
+      "temp_id": "tool_022_leather_awl",
+      "name_ru": "Шило (кожевенное)",
+      "group": "Инструменты (Портной)",
+      "parent_model": "minecraft:item/handheld",
+      "texture_file": "textures/tool_022_leather_awl.png",
+      "model_file": "models/tool_022_leather_awl.json",
+      "ambiguous_note": null
+    },
+    {
+      "catalog_id": "TOOL-023",
+      "temp_id": "tool_023_measuring_tape_chalk",
+      "name_ru": "Измерительная лента и мел",
+      "group": "Инструменты (Портной)",
+      "parent_model": "minecraft:item/generated",
+      "texture_file": "textures/tool_023_measuring_tape_chalk.png",
+      "model_file": "models/tool_023_measuring_tape_chalk.json",
+      "ambiguous_note": "Составное название: уточнить 1 предмет-набор или 2"
+    },
+    {
+      "catalog_id": "TOOL-024",
+      "temp_id": "tool_024_stone_chisel_mallet",
+      "name_ru": "Каменное зубило и киянка",
+      "group": "Инструменты (Каменщик)",
+      "parent_model": "minecraft:item/handheld",
+      "texture_file": "textures/tool_024_stone_chisel_mallet.png",
+      "model_file": "models/tool_024_stone_chisel_mallet.json",
+      "ambiguous_note": "Составное название: уточнить 1 предмет-набор или 2"
+    },
+    {
+      "catalog_id": "TOOL-025",
+      "temp_id": "tool_025_trowel",
+      "name_ru": "Мастерок (кельма)",
+      "group": "Инструменты (Каменщик)",
+      "parent_model": "minecraft:item/handheld",
+      "texture_file": "textures/tool_025_trowel.png",
+      "model_file": "models/tool_025_trowel.json",
+      "ambiguous_note": null
+    },
+    {
+      "catalog_id": "TOOL-026",
+      "temp_id": "tool_026_brick_mold",
+      "name_ru": "Форма для кирпичей и черепицы",
+      "group": "Инструменты (Каменщик)",
+      "parent_model": "minecraft:item/generated",
+      "texture_file": "textures/tool_026_brick_mold.png",
+      "model_file": "models/tool_026_brick_mold.json",
+      "ambiguous_note": null
+    },
+    {
+      "catalog_id": "TOOL-027",
+      "temp_id": "tool_027_glass_cutter_scraper",
+      "name_ru": "Стеклорез и скребок керамиста",
+      "group": "Инструменты (Каменщик)",
+      "parent_model": "minecraft:item/handheld",
+      "texture_file": "textures/tool_027_glass_cutter_scraper.png",
+      "model_file": "models/tool_027_glass_cutter_scraper.json",
+      "ambiguous_note": "Составное название: уточнить 1 предмет-набор или 2"
+    },
+    {
+      "catalog_id": "TOOL-028",
+      "temp_id": "tool_028_stirring_paddle",
+      "name_ru": "Деревянная мешалка (весло)",
+      "group": "Инструменты (Мыловар)",
+      "parent_model": "minecraft:item/handheld",
+      "texture_file": "textures/tool_028_stirring_paddle.png",
+      "model_file": "models/tool_028_stirring_paddle.json",
+      "ambiguous_note": null
+    },
+    {
+      "catalog_id": "TOOL-029",
+      "temp_id": "tool_029_soap_candle_mold",
+      "name_ru": "Форма для мыла и свечей",
+      "group": "Инструменты (Мыловар)",
+      "parent_model": "minecraft:item/generated",
+      "texture_file": "textures/tool_029_soap_candle_mold.png",
+      "model_file": "models/tool_029_soap_candle_mold.json",
+      "ambiguous_note": null
+    },
+    {
+      "catalog_id": "TOOL-030",
+      "temp_id": "tool_030_soap_wire_cutter",
+      "name_ru": "Струнный резак для мыла",
+      "group": "Инструменты (Мыловар)",
+      "parent_model": "minecraft:item/generated",
+      "texture_file": "textures/tool_030_soap_wire_cutter.png",
+      "model_file": "models/tool_030_soap_wire_cutter.json",
+      "ambiguous_note": null
+    },
+    {
+      "catalog_id": "TOOL-031",
+      "temp_id": "tool_031_filter_measuring_cup",
+      "name_ru": "Фильтр и мерная ёмкость",
+      "group": "Инструменты (Мыловар)",
+      "parent_model": "minecraft:item/generated",
+      "texture_file": "textures/tool_031_filter_measuring_cup.png",
+      "model_file": "models/tool_031_filter_measuring_cup.json",
+      "ambiguous_note": "Составное название: уточнить 1 предмет-набор или 2"
+    },
+    {
+      "catalog_id": "NEW-008",
+      "temp_id": "new_008_iron_plate",
+      "name_ru": "Железная пластина",
+      "group": "Компоненты (Металл)",
+      "parent_model": "minecraft:item/generated",
+      "texture_file": "textures/new_008_iron_plate.png",
+      "model_file": "models/new_008_iron_plate.json",
+      "ambiguous_note": null
+    },
+    {
+      "catalog_id": "NEW-009",
+      "temp_id": "new_009_gold_plate",
+      "name_ru": "Золотая пластина",
+      "group": "Компоненты (Металл)",
+      "parent_model": "minecraft:item/generated",
+      "texture_file": "textures/new_009_gold_plate.png",
+      "model_file": "models/new_009_gold_plate.json",
+      "ambiguous_note": null
+    },
+    {
+      "catalog_id": "NEW-010",
+      "temp_id": "new_010_copper_plate",
+      "name_ru": "Медная пластина",
+      "group": "Компоненты (Металл)",
+      "parent_model": "minecraft:item/generated",
+      "texture_file": "textures/new_010_copper_plate.png",
+      "model_file": "models/new_010_copper_plate.json",
+      "ambiguous_note": null
+    },
+    {
+      "catalog_id": "NEW-011",
+      "temp_id": "new_011_nails",
+      "name_ru": "Гвозди",
+      "group": "Компоненты (Металл)",
+      "parent_model": "minecraft:item/generated",
+      "texture_file": "textures/new_011_nails.png",
+      "model_file": "models/new_011_nails.json",
+      "ambiguous_note": null
+    },
+    {
+      "catalog_id": "NEW-012",
+      "temp_id": "new_012_staples_brackets",
+      "name_ru": "Скобы",
+      "group": "Компоненты (Металл)",
+      "parent_model": "minecraft:item/generated",
+      "texture_file": "textures/new_012_staples_brackets.png",
+      "model_file": "models/new_012_staples_brackets.json",
+      "ambiguous_note": null
+    },
+    {
+      "catalog_id": "NEW-013",
+      "temp_id": "new_013_hinges",
+      "name_ru": "Петли",
+      "group": "Компоненты (Металл)",
+      "parent_model": "minecraft:item/generated",
+      "texture_file": "textures/new_013_hinges.png",
+      "model_file": "models/new_013_hinges.json",
+      "ambiguous_note": null
+    },
+    {
+      "catalog_id": "NEW-014",
+      "temp_id": "new_014_rivets",
+      "name_ru": "Заклёпки",
+      "group": "Компоненты (Металл)",
+      "parent_model": "minecraft:item/generated",
+      "texture_file": "textures/new_014_rivets.png",
+      "model_file": "models/new_014_rivets.json",
+      "ambiguous_note": null
+    },
+    {
+      "catalog_id": "NEW-015",
+      "temp_id": "new_015_metal_fasteners",
+      "name_ru": "Металлические крепления",
+      "group": "Компоненты (Металл)",
+      "parent_model": "minecraft:item/generated",
+      "texture_file": "textures/new_015_metal_fasteners.png",
+      "model_file": "models/new_015_metal_fasteners.json",
+      "ambiguous_note": null
+    },
+    {
+      "catalog_id": "NEW-016",
+      "temp_id": "new_016_metal_handle",
+      "name_ru": "Металлическая рукоять",
+      "group": "Компоненты (Металл)",
+      "parent_model": "minecraft:item/handheld",
+      "texture_file": "textures/new_016_metal_handle.png",
+      "model_file": "models/new_016_metal_handle.json",
+      "ambiguous_note": null
+    },
+    {
+      "catalog_id": "NEW-017",
+      "temp_id": "new_017_iron_pickaxe_head",
+      "name_ru": "Наконечник кирки (железный)",
+      "group": "Компоненты (Металл)",
+      "parent_model": "minecraft:item/generated",
+      "texture_file": "textures/new_017_iron_pickaxe_head.png",
+      "model_file": "models/new_017_iron_pickaxe_head.json",
+      "ambiguous_note": null
+    },
+    {
+      "catalog_id": "NEW-018",
+      "temp_id": "new_018_iron_blade",
+      "name_ru": "Железный клинок",
+      "group": "Компоненты (Металл)",
+      "parent_model": "minecraft:item/generated",
+      "texture_file": "textures/new_018_iron_blade.png",
+      "model_file": "models/new_018_iron_blade.json",
+      "ambiguous_note": null
+    },
+    {
+      "catalog_id": "NEW-019",
+      "temp_id": "new_019_arrowhead",
+      "name_ru": "Наконечник стрелы",
+      "group": "Компоненты (Металл)",
+      "parent_model": "minecraft:item/generated",
+      "texture_file": "textures/new_019_arrowhead.png",
+      "model_file": "models/new_019_arrowhead.json",
+      "ambiguous_note": null
+    },
+    {
+      "catalog_id": "NEW-020",
+      "temp_id": "new_020_wooden_dowels",
+      "name_ru": "Штифты (деревянные)",
+      "group": "Компоненты (Дерево)",
+      "parent_model": "minecraft:item/generated",
+      "texture_file": "textures/new_020_wooden_dowels.png",
+      "model_file": "models/new_020_wooden_dowels.json",
+      "ambiguous_note": null
+    },
+    {
+      "catalog_id": "NEW-021",
+      "temp_id": "new_021_wooden_handle",
+      "name_ru": "Рукоять (деревянная)",
+      "group": "Компоненты (Дерево)",
+      "parent_model": "minecraft:item/handheld",
+      "texture_file": "textures/new_021_wooden_handle.png",
+      "model_file": "models/new_021_wooden_handle.json",
+      "ambiguous_note": null
+    },
+    {
+      "catalog_id": "NEW-022",
+      "temp_id": "new_022_thin_planks",
+      "name_ru": "Тонкие доски",
+      "group": "Компоненты (Дерево)",
+      "parent_model": "minecraft:item/generated",
+      "texture_file": "textures/new_022_thin_planks.png",
+      "model_file": "models/new_022_thin_planks.json",
+      "ambiguous_note": null
+    },
+    {
+      "catalog_id": "NEW-023",
+      "temp_id": "new_023_wooden_frame",
+      "name_ru": "Рама (деревянная)",
+      "group": "Компоненты (Дерево)",
+      "parent_model": "minecraft:item/generated",
+      "texture_file": "textures/new_023_wooden_frame.png",
+      "model_file": "models/new_023_wooden_frame.json",
+      "ambiguous_note": null
+    },
+    {
+      "catalog_id": "NEW-024",
+      "temp_id": "new_024_furniture_legs",
+      "name_ru": "Ножки мебели",
+      "group": "Компоненты (Дерево)",
+      "parent_model": "minecraft:item/generated",
+      "texture_file": "textures/new_024_furniture_legs.png",
+      "model_file": "models/new_024_furniture_legs.json",
+      "ambiguous_note": null
+    },
+    {
+      "catalog_id": "NEW-025",
+      "temp_id": "new_025_wooden_blank",
+      "name_ru": "Деревянная заготовка",
+      "group": "Компоненты (Дерево)",
+      "parent_model": "minecraft:item/generated",
+      "texture_file": "textures/new_025_wooden_blank.png",
+      "model_file": "models/new_025_wooden_blank.json",
+      "ambiguous_note": null
+    },
+    {
+      "catalog_id": "NEW-026",
+      "temp_id": "new_026_wooden_fasteners",
+      "name_ru": "Деревянные крепления",
+      "group": "Компоненты (Дерево)",
+      "parent_model": "minecraft:item/generated",
+      "texture_file": "textures/new_026_wooden_fasteners.png",
+      "model_file": "models/new_026_wooden_fasteners.json",
+      "ambiguous_note": null
+    },
+    {
+      "catalog_id": "NEW-027",
+      "temp_id": "new_027_yarn",
+      "name_ru": "Пряжа",
+      "group": "Материалы (Текстиль и кожа)",
+      "parent_model": "minecraft:item/generated",
+      "texture_file": "textures/new_027_yarn.png",
+      "model_file": "models/new_027_yarn.json",
+      "ambiguous_note": null
+    },
+    {
+      "catalog_id": "NEW-028",
+      "temp_id": "new_028_thread",
+      "name_ru": "Нить (крафт из пряжи)",
+      "group": "Материалы (Текстиль и кожа)",
+      "parent_model": "minecraft:item/generated",
+      "texture_file": "textures/new_028_thread.png",
+      "model_file": "models/new_028_thread.json",
+      "ambiguous_note": "Проверить: отдельный предмет или рецепт ванильной minecraft:string"
+    },
+    {
+      "catalog_id": "NEW-029",
+      "temp_id": "new_029_rope",
+      "name_ru": "Верёвка",
+      "group": "Материалы (Текстиль и кожа)",
+      "parent_model": "minecraft:item/generated",
+      "texture_file": "textures/new_029_rope.png",
+      "model_file": "models/new_029_rope.json",
+      "ambiguous_note": null
+    },
+    {
+      "catalog_id": "NEW-030",
+      "temp_id": "new_030_fabric",
+      "name_ru": "Ткань",
+      "group": "Материалы (Текстиль и кожа)",
+      "parent_model": "minecraft:item/generated",
+      "texture_file": "textures/new_030_fabric.png",
+      "model_file": "models/new_030_fabric.json",
+      "ambiguous_note": null
+    },
+    {
+      "catalog_id": "NEW-031",
+      "temp_id": "new_031_heavy_fabric",
+      "name_ru": "Плотная ткань",
+      "group": "Материалы (Текстиль и кожа)",
+      "parent_model": "minecraft:item/generated",
+      "texture_file": "textures/new_031_heavy_fabric.png",
+      "model_file": "models/new_031_heavy_fabric.json",
+      "ambiguous_note": null
+    },
+    {
+      "catalog_id": "NEW-032",
+      "temp_id": "new_032_leather_straps",
+      "name_ru": "Кожаные ремешки",
+      "group": "Материалы (Текстиль и кожа)",
+      "parent_model": "minecraft:item/generated",
+      "texture_file": "textures/new_032_leather_straps.png",
+      "model_file": "models/new_032_leather_straps.json",
+      "ambiguous_note": null
+    },
+    {
+      "catalog_id": "NEW-033",
+      "temp_id": "new_033_textile_pattern",
+      "name_ru": "Текстильная заготовка",
+      "group": "Материалы (Текстиль и кожа)",
+      "parent_model": "minecraft:item/generated",
+      "texture_file": "textures/new_033_textile_pattern.png",
+      "model_file": "models/new_033_textile_pattern.json",
+      "ambiguous_note": null
+    },
+    {
+      "catalog_id": "NEW-034",
+      "temp_id": "new_034_flour",
+      "name_ru": "Мука",
+      "group": "Материалы (Пищевые)",
+      "parent_model": "minecraft:item/generated",
+      "texture_file": "textures/new_034_flour.png",
+      "model_file": "models/new_034_flour.json",
+      "ambiguous_note": null
+    },
+    {
+      "catalog_id": "NEW-035",
+      "temp_id": "new_035_starter",
+      "name_ru": "Закваска",
+      "group": "Материалы (Пищевые)",
+      "parent_model": "minecraft:item/generated",
+      "texture_file": "textures/new_035_starter.png",
+      "model_file": "models/new_035_starter.json",
+      "ambiguous_note": null
+    },
+    {
+      "catalog_id": "NEW-036",
+      "temp_id": "new_036_dough",
+      "name_ru": "Тесто",
+      "group": "Материалы (Пищевые)",
+      "parent_model": "minecraft:item/generated",
+      "texture_file": "textures/new_036_dough.png",
+      "model_file": "models/new_036_dough.json",
+      "ambiguous_note": null
+    },
+    {
+      "catalog_id": "NEW-037",
+      "temp_id": "new_037_sweet_dough",
+      "name_ru": "Сладкое тесто",
+      "group": "Материалы (Пищевые)",
+      "parent_model": "minecraft:item/generated",
+      "texture_file": "textures/new_037_sweet_dough.png",
+      "model_file": "models/new_037_sweet_dough.json",
+      "ambiguous_note": null
+    },
+    {
+      "catalog_id": "NEW-038",
+      "temp_id": "new_038_butter",
+      "name_ru": "Сливочное масло",
+      "group": "Материалы (Пищевые)",
+      "parent_model": "minecraft:item/generated",
+      "texture_file": "textures/new_038_butter.png",
+      "model_file": "models/new_038_butter.json",
+      "ambiguous_note": null
+    },
+    {
+      "catalog_id": "NEW-039",
+      "temp_id": "new_039_lye",
+      "name_ru": "Щёлок",
+      "group": "Материалы (Мыловарение и химия)",
+      "parent_model": "minecraft:item/generated",
+      "texture_file": "textures/new_039_lye.png",
+      "model_file": "models/new_039_lye.json",
+      "ambiguous_note": null
+    },
+    {
+      "catalog_id": "NEW-040",
+      "temp_id": "new_040_fat_base",
+      "name_ru": "Жировая основа",
+      "group": "Материалы (Мыловарение и химия)",
+      "parent_model": "minecraft:item/generated",
+      "texture_file": "textures/new_040_fat_base.png",
+      "model_file": "models/new_040_fat_base.json",
+      "ambiguous_note": null
+    },
+    {
+      "catalog_id": "NEW-041",
+      "temp_id": "new_041_soap",
+      "name_ru": "Мыло",
+      "group": "Материалы (Мыловарение и химия)",
+      "parent_model": "minecraft:item/generated",
+      "texture_file": "textures/new_041_soap.png",
+      "model_file": "models/new_041_soap.json",
+      "ambiguous_note": null
+    },
+    {
+      "catalog_id": "NEW-042",
+      "temp_id": "new_042_hygiene_kit",
+      "name_ru": "Средство гигиены",
+      "group": "Материалы (Мыловарение и химия)",
+      "parent_model": "minecraft:item/generated",
+      "texture_file": "textures/new_042_hygiene_kit.png",
+      "model_file": "models/new_042_hygiene_kit.json",
+      "ambiguous_note": null
+    },
+    {
+      "catalog_id": "NEW-043",
+      "temp_id": "new_043_cleaning_agent",
+      "name_ru": "Средство для уборки",
+      "group": "Материалы (Мыловарение и химия)",
+      "parent_model": "minecraft:item/generated",
+      "texture_file": "textures/new_043_cleaning_agent.png",
+      "model_file": "models/new_043_cleaning_agent.json",
+      "ambiguous_note": null
+    },
+    {
+      "catalog_id": "NEW-044",
+      "temp_id": "new_044_household_solution",
+      "name_ru": "Хозяйственный раствор",
+      "group": "Материалы (Мыловарение и химия)",
+      "parent_model": "minecraft:item/generated",
+      "texture_file": "textures/new_044_household_solution.png",
+      "model_file": "models/new_044_household_solution.json",
+      "ambiguous_note": null
+    },
+    {
+      "catalog_id": "NEW-054",
+      "temp_id": "new_054_shoe_sole",
+      "name_ru": "Подошва",
+      "group": "Компоненты (Одежда и аксессуары)",
+      "parent_model": "minecraft:item/generated",
+      "texture_file": "textures/new_054_shoe_sole.png",
+      "model_file": "models/new_054_shoe_sole.json",
+      "ambiguous_note": null
+    },
+    {
+      "catalog_id": "NEW-055",
+      "temp_id": "new_055_metal_buckle",
+      "name_ru": "Пряжка / Металлическая застёжка",
+      "group": "Компоненты (Одежда и аксессуары)",
+      "parent_model": "minecraft:item/generated",
+      "texture_file": "textures/new_055_metal_buckle.png",
+      "model_file": "models/new_055_metal_buckle.json",
+      "ambiguous_note": null
+    },
+    {
+      "catalog_id": "NEW-056",
+      "temp_id": "new_056_lace_trim",
+      "name_ru": "Кружевная тесьма",
+      "group": "Компоненты (Одежда и аксессуары)",
+      "parent_model": "minecraft:item/generated",
+      "texture_file": "textures/new_056_lace_trim.png",
+      "model_file": "models/new_056_lace_trim.json",
+      "ambiguous_note": null
+    },
+    {
+      "catalog_id": "NEW-057",
+      "temp_id": "new_057_jewelry_chain",
+      "name_ru": "Ювелирная цепочка",
+      "group": "Компоненты (Одежда и аксессуары)",
+      "parent_model": "minecraft:item/generated",
+      "texture_file": "textures/new_057_jewelry_chain.png",
+      "model_file": "models/new_057_jewelry_chain.json",
+      "ambiguous_note": null
+    },
+    {
+      "catalog_id": "NEW-058",
+      "temp_id": "new_058_ceramic_beads",
+      "name_ru": "Керамические бусины",
+      "group": "Компоненты (Одежда и аксессуары)",
+      "parent_model": "minecraft:item/generated",
+      "texture_file": "textures/new_058_ceramic_beads.png",
+      "model_file": "models/new_058_ceramic_beads.json",
+      "ambiguous_note": null
+    },
+    {
+      "catalog_id": "NEW-059",
+      "temp_id": "new_059_glass_lens",
+      "name_ru": "Стеклянная линза",
+      "group": "Компоненты (Одежда и аксессуары)",
+      "parent_model": "minecraft:item/generated",
+      "texture_file": "textures/new_059_glass_lens.png",
+      "model_file": "models/new_059_glass_lens.json",
+      "ambiguous_note": null
+    },
+    {
+      "catalog_id": "NEW-060",
+      "temp_id": "new_060_wooden_frame_blank",
+      "name_ru": "Деревянная оправа / заготовка",
+      "group": "Компоненты (Одежда и аксессуары)",
+      "parent_model": "minecraft:item/generated",
+      "texture_file": "textures/new_060_wooden_frame_blank.png",
+      "model_file": "models/new_060_wooden_frame_blank.json",
+      "ambiguous_note": null
+    },
+    {
+      "catalog_id": "DYE-001",
+      "temp_id": "dye_001_cream_dye",
+      "name_ru": "Кремовый краситель",
+      "group": "Красители",
+      "parent_model": "minecraft:item/generated",
+      "texture_file": "textures/dye_001_cream_dye.png",
+      "model_file": "models/dye_001_cream_dye.json",
+      "ambiguous_note": null
+    },
+    {
+      "catalog_id": "DYE-002",
+      "temp_id": "dye_002_linen_dye",
+      "name_ru": "Льняной краситель",
+      "group": "Красители",
+      "parent_model": "minecraft:item/generated",
+      "texture_file": "textures/dye_002_linen_dye.png",
+      "model_file": "models/dye_002_linen_dye.json",
+      "ambiguous_note": null
+    },
+    {
+      "catalog_id": "DYE-003",
+      "temp_id": "dye_003_beige_dye",
+      "name_ru": "Бежевый краситель",
+      "group": "Красители",
+      "parent_model": "minecraft:item/generated",
+      "texture_file": "textures/dye_003_beige_dye.png",
+      "model_file": "models/dye_003_beige_dye.json",
+      "ambiguous_note": null
+    },
+    {
+      "catalog_id": "DYE-004",
+      "temp_id": "dye_004_dark_brown_dye",
+      "name_ru": "Тёмно-коричневый краситель",
+      "group": "Красители",
+      "parent_model": "minecraft:item/generated",
+      "texture_file": "textures/dye_004_dark_brown_dye.png",
+      "model_file": "models/dye_004_dark_brown_dye.json",
+      "ambiguous_note": null
+    },
+    {
+      "catalog_id": "DYE-005",
+      "temp_id": "dye_005_light_brown_dye",
+      "name_ru": "Светло-коричневый краситель",
+      "group": "Красители",
+      "parent_model": "minecraft:item/generated",
+      "texture_file": "textures/dye_005_light_brown_dye.png",
+      "model_file": "models/dye_005_light_brown_dye.json",
+      "ambiguous_note": null
+    },
+    {
+      "catalog_id": "DYE-006",
+      "temp_id": "dye_006_sand_dye",
+      "name_ru": "Песочный краситель",
+      "group": "Красители",
+      "parent_model": "minecraft:item/generated",
+      "texture_file": "textures/dye_006_sand_dye.png",
+      "model_file": "models/dye_006_sand_dye.json",
+      "ambiguous_note": null
+    },
+    {
+      "catalog_id": "DYE-007",
+      "temp_id": "dye_007_flesh_dye",
+      "name_ru": "Телесный краситель",
+      "group": "Красители",
+      "parent_model": "minecraft:item/generated",
+      "texture_file": "textures/dye_007_flesh_dye.png",
+      "model_file": "models/dye_007_flesh_dye.json",
+      "ambiguous_note": null
+    },
+    {
+      "catalog_id": "BYP-001",
+      "temp_id": "byp_001_sawdust",
+      "name_ru": "Древесные опилки",
+      "group": "Побочные материалы",
+      "parent_model": "minecraft:item/generated",
+      "texture_file": "textures/byp_001_sawdust.png",
+      "model_file": "models/byp_001_sawdust.json",
+      "ambiguous_note": null
+    },
+    {
+      "catalog_id": "BYP-002",
+      "temp_id": "byp_002_fabric_scraps",
+      "name_ru": "Остатки / обрезки ткани",
+      "group": "Побочные материалы",
+      "parent_model": "minecraft:item/generated",
+      "texture_file": "textures/byp_002_fabric_scraps.png",
+      "model_file": "models/byp_002_fabric_scraps.json",
+      "ambiguous_note": null
+    },
+    {
+      "catalog_id": "BYP-003",
+      "temp_id": "byp_003_leather_scraps",
+      "name_ru": "Кожаные обрезки",
+      "group": "Побочные материалы",
+      "parent_model": "minecraft:item/generated",
+      "texture_file": "textures/byp_003_leather_scraps.png",
+      "model_file": "models/byp_003_leather_scraps.json",
+      "ambiguous_note": null
+    },
+    {
+      "catalog_id": "BYP-004",
+      "temp_id": "byp_004_wood_ash",
+      "name_ru": "Древесная зола",
+      "group": "Побочные материалы",
+      "parent_model": "minecraft:item/generated",
+      "texture_file": "textures/byp_004_wood_ash.png",
+      "model_file": "models/byp_004_wood_ash.json",
+      "ambiguous_note": null
+    },
+    {
+      "catalog_id": "BYP-005",
+      "temp_id": "byp_005_organic_waste",
+      "name_ru": "Пищевые и растительные отходы",
+      "group": "Побочные материалы",
+      "parent_model": "minecraft:item/generated",
+      "texture_file": "textures/byp_005_organic_waste.png",
+      "model_file": "models/byp_005_organic_waste.json",
+      "ambiguous_note": null
+    },
+    {
+      "catalog_id": "BYP-006",
+      "temp_id": "byp_006_spoiled_food",
+      "name_ru": "Испорченные продукты",
+      "group": "Побочные материалы",
+      "parent_model": "minecraft:item/generated",
+      "texture_file": "textures/byp_006_spoiled_food.png",
+      "model_file": "models/byp_006_spoiled_food.json",
+      "ambiguous_note": null
+    },
+    {
+      "catalog_id": "BYP-007",
+      "temp_id": "byp_007_metal_scrap",
+      "name_ru": "Металлический лом",
+      "group": "Побочные материалы",
+      "parent_model": "minecraft:item/generated",
+      "texture_file": "textures/byp_007_metal_scrap.png",
+      "model_file": "models/byp_007_metal_scrap.json",
+      "ambiguous_note": null
+    },
+    {
+      "catalog_id": "BYP-008",
+      "temp_id": "byp_008_broken_pottery",
+      "name_ru": "Сломанная керамическая посуда",
+      "group": "Побочные материалы",
+      "parent_model": "minecraft:item/generated",
+      "texture_file": "textures/byp_008_broken_pottery.png",
+      "model_file": "models/byp_008_broken_pottery.json",
+      "ambiguous_note": null
+    }
+  ]
+}

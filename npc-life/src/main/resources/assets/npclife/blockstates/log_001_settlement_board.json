@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "npclife:block/log_001_settlement_board"
+    },
+    "facing=east": {
+      "model": "npclife:block/log_001_settlement_board",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "npclife:block/log_001_settlement_board",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "npclife:block/log_001_settlement_board",
+      "y": 270
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "npclife:block/dom_008_home_hearth"
+    },
+    "facing=east": {
+      "model": "npclife:block/dom_008_home_hearth",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "npclife:block/dom_008_home_hearth",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "npclife:block/dom_008_home_hearth",
+      "y": 270
+    }
+  }
+}

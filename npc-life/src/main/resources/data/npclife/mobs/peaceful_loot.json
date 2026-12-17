@@ -1,0 +1,71 @@
+{
+  "rules": {
+    "overworld_only": true,
+    "hostile_mobs_enabled": false,
+    "vanilla_villagers_enabled": false,
+    "nether_enabled": false,
+    "end_enabled": false
+  },
+  "peaceful_extra_drops": {
+    "minecraft:cow": [ { "item": "minecraft:bone", "min": 0, "max": 2, "chance": 1.0 } ],
+    "minecraft:mooshroom": [ { "item": "minecraft:bone", "min": 0, "max": 2, "chance": 1.0 } ],
+    "minecraft:pig": [
+      { "item": "minecraft:bone", "min": 0, "max": 1, "chance": 1.0 },
+      { "item": "minecraft:potato", "min": 1, "max": 1, "chance": 0.05 },
+      { "item": "minecraft:rotten_flesh", "min": 0, "max": 2, "chance": 1.0 }
+    ],
+    "minecraft:sheep": [
+      { "item": "minecraft:bone", "min": 0, "max": 1, "chance": 1.0 },
+      { "item": "minecraft:string", "min": 0, "max": 2, "chance": 1.0 }
+    ],
+    "minecraft:rabbit": [ { "item": "minecraft:carrot", "min": 1, "max": 1, "chance": 0.10 } ],
+    "minecraft:goat": [ { "item": "minecraft:bone", "min": 0, "max": 1, "chance": 1.0 } ],
+    "minecraft:llama": [
+      { "item": "minecraft:bone", "min": 0, "max": 1, "chance": 1.0 },
+      { "item": "minecraft:string", "min": 0, "max": 2, "chance": 1.0 }
+    ],
+    "minecraft:horse": [ { "item": "minecraft:bone", "min": 0, "max": 2, "chance": 1.0 } ],
+    "minecraft:donkey": [ { "item": "minecraft:bone", "min": 0, "max": 2, "chance": 1.0 } ],
+    "minecraft:mule": [ { "item": "minecraft:bone", "min": 0, "max": 2, "chance": 1.0 } ],
+    "minecraft:camel": [ { "item": "minecraft:bone", "min": 0, "max": 3, "chance": 1.0 } ],
+    "minecraft:sniffer": [ { "item": "minecraft:bone", "min": 0, "max": 3, "chance": 1.0 } ],
+    "minecraft:armadillo": [ { "item": "minecraft:bone", "min": 0, "max": 1, "chance": 1.0 } ],
+    "minecraft:wolf": [ { "item": "minecraft:bone", "min": 0, "max": 2, "chance": 1.0 } ],
+    "minecraft:cat": [ { "item": "minecraft:string", "min": 0, "max": 1, "chance": 1.0 } ],
+    "minecraft:fox": [ { "item": "minecraft:bone", "min": 0, "max": 1, "chance": 1.0 } ],
+    "minecraft:panda": [ { "item": "minecraft:bone", "min": 0, "max": 2, "chance": 1.0 } ],
+    "minecraft:polar_bear": [ { "item": "minecraft:bone", "min": 0, "max": 2, "chance": 1.0 } ],
+    "minecraft:bat": [
+      { "item": "minecraft:gunpowder", "min": 0, "max": 2, "chance": 1.0 },
+      { "item": "minecraft:phantom_membrane", "min": 0, "max": 1, "chance": 1.0 }
+    ],
+    "minecraft:turtle": [ { "item": "minecraft:nautilus_shell", "min": 1, "max": 1, "chance": 0.05 } ],
+    "minecraft:frog": [
+      { "item": "minecraft:spider_eye", "min": 0, "max": 2, "chance": 1.0 },
+      { "item": "minecraft:slime_ball", "min": 0, "max": 1, "chance": 1.0 }
+    ],
+    "minecraft:tadpole": [ { "item": "minecraft:slime_ball", "min": 0, "max": 1, "chance": 1.0 } ],
+    "minecraft:axolotl": [ { "item": "minecraft:slime_ball", "min": 0, "max": 2, "chance": 1.0 } ],
+    "minecraft:squid": [ { "item": "minecraft:wet_sponge", "min": 1, "max": 1, "chance": 0.05 } ],
+    "minecraft:glow_squid": [
+      { "item": "minecraft:prismarine_crystals", "min": 0, "max": 1, "chance": 1.0 },
+      { "item": "minecraft:glowstone_dust", "min": 0, "max": 2, "chance": 1.0 }
+    ],
+    "minecraft:dolphin": [ { "item": "minecraft:prismarine_shard", "min": 0, "max": 2, "chance": 1.0 } ],
+    "minecraft:pufferfish": [ { "item": "minecraft:prismarine_shard", "min": 0, "max": 1, "chance": 1.0 } ]
+  },
+  "excluded_items": [
+    "minecraft:ender_pearl",
+    "minecraft:trident",
+    "minecraft:breeze_rod",
+    "minecraft:wind_charge",
+    "minecraft:heavy_core",
+    "minecraft:blaze_rod",
+    "minecraft:blaze_powder",
+    "minecraft:magma_cream",
+    "minecraft:ghast_tear",
+    "minecraft:shulker_shell",
+    "minecraft:totem_of_undying",
+    "minecraft:nether_star"
+  ]
+}

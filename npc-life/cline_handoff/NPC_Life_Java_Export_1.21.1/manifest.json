@@ -1,0 +1,1122 @@
+{
+  "target": "Minecraft Java 1.21.1",
+  "namespace": "npclife",
+  "model_count": 32,
+  "texture_file_count": 50,
+  "models": [
+    {
+      "model_id": "stn_001_carpenters_assembly_table",
+      "source": "01_Gemini_27_Assets/01_Workstations/STN-001_carpenters_assembly_table/STN-001_carpenters_assembly_table.bbmodel",
+      "block_model": "assets/npclife/models/block/stn_001_carpenters_assembly_table.json",
+      "item_model": "assets/npclife/models/item/stn_001_carpenters_assembly_table.json",
+      "element_count": 24,
+      "face_count": 144,
+      "rotation_count": 1,
+      "textures": [
+        {
+          "index": 0,
+          "resource": "npclife:block/stn_001_carpenters_assembly_table_tex_0",
+          "file": "assets/npclife/textures/block/stn_001_carpenters_assembly_table_tex_0.png"
+        }
+      ],
+      "bounds": [
+        [
+          0.5,
+          0,
+          0.5
+        ],
+        [
+          16,
+          14.2,
+          15.5
+        ]
+      ],
+      "outside_single_block_bounds": false,
+      "has_alpha_textures": false
+    },
+    {
+      "model_id": "stn_002_sawhorse",
+      "source": "01_Gemini_27_Assets/01_Workstations/STN-002_sawhorse/STN-002_sawhorse.bbmodel",
+      "block_model": "assets/npclife/models/block/stn_002_sawhorse.json",
+      "item_model": "assets/npclife/models/item/stn_002_sawhorse.json",
+      "element_count": 15,
+      "face_count": 90,
+      "rotation_count": 6,
+      "textures": [
+        {
+          "index": 0,
+          "resource": "npclife:block/stn_002_sawhorse_tex_0",
+          "file": "assets/npclife/textures/block/stn_002_sawhorse_tex_0.png"
+        }
+      ],
+      "bounds": [
+        [
+          0.5,
+          0,
+          2.5
+        ],
+        [
+          15.5,
+          14.5,
+          13.5
+        ]
+      ],
+      "outside_single_block_bounds": false,
+      "has_alpha_textures": false
+    },
+    {
+      "model_id": "stn_003_blacksmith_workbench",
+      "source": "01_Gemini_27_Assets/01_Workstations/STN-003_blacksmith_workbench/STN-003_blacksmith_workbench.bbmodel",
+      "block_model": "assets/npclife/models/block/stn_003_blacksmith_workbench.json",
+      "item_model": "assets/npclife/models/item/stn_003_blacksmith_workbench.json",
+      "element_count": 22,
+      "face_count": 132,
+      "rotation_count": 2,
+      "textures": [
+        {
+          "index": 0,
+          "resource": "npclife:block/stn_003_blacksmith_workbench_tex_0",
+          "file": "assets/npclife/textures/block/stn_003_blacksmith_workbench_tex_0.png"
+        }
+      ],
+      "bounds": [
+        [
+          0.5,
+          0,
+          0.5
+        ],
+        [
+          15.5,
+          16,
+          15.5
+        ]
+      ],
+      "outside_single_block_bounds": false,
+      "has_alpha_textures": false
+    },
+    {
+      "model_id": "stn_004_dough_kneading_station",
+      "source": "01_Gemini_27_Assets/01_Workstations/STN-004_dough_kneading_station/STN-004_dough_kneading_station.bbmodel",
+      "block_model": "assets/npclife/models/block/stn_004_dough_kneading_station.json",
+      "item_model": "assets/npclife/models/item/stn_004_dough_kneading_station.json",
+      "element_count": 18,
+      "face_count": 108,
+      "rotation_count": 2,
+      "textures": [
+        {
+          "index": 0,
+          "resource": "npclife:block/stn_004_dough_kneading_station_tex_0",
+          "file": "assets/npclife/textures/block/stn_004_dough_kneading_station_tex_0.png"
+        }
+      ],
+      "bounds": [
+        [
+          1,
+          0,
+          1.5
+        ],
+        [
+          15,
+          16,
+          14.5
+        ]
+      ],
+      "outside_single_block_bounds": false,
+      "has_alpha_textures": false
+    },
+    {
+      "model_id": "stn_005_dough_rolling_table",
+      "source": "01_Gemini_27_Assets/01_Workstations/STN-005_dough_rolling_table/STN-005_dough_rolling_table.bbmodel",
+      "block_model": "assets/npclife/models/block/stn_005_dough_rolling_table.json",
+      "item_model": "assets/npclife/models/item/stn_005_dough_rolling_table.json",
+      "element_count": 16,
+      "face_count": 96,
+      "rotation_count": 3,
+      "textures": [
+        {
+          "index": 0,
+          "resource": "npclife:block/stn_005_dough_rolling_table_tex_0",
+          "file": "assets/npclife/textures/block/stn_005_dough_rolling_table_tex_0.png"
+        }
+      ],
+      "bounds": [
+        [
+          0.5,
+          0,
+          0.5
+        ],
+        [
+          15.5,
+          14.2,
+          15.5
+        ]
+      ],
+      "outside_single_block_bounds": false,
+      "has_alpha_textures": false
+    },
+    {
+      "model_id": "stn_006_pastry_cooling_rack",
+      "source": "01_Gemini_27_Assets/01_Workstations/STN-006_pastry_cooling_rack/STN-006_pastry_cooling_rack.bbmodel",
+      "block_model": "assets/npclife/models/block/stn_006_pastry_cooling_rack.json",
+      "item_model": "assets/npclife/models/item/stn_006_pastry_cooling_rack.json",
+      "element_count": 33,
+      "face_count": 198,
+      "rotation_count": 0,
+      "textures": [
+        {
+          "index": 0,
+          "resource": "npclife:block/stn_006_pastry_cooling_rack_tex_0",
+          "file": "assets/npclife/textures/block/stn_006_pastry_cooling_rack_tex_0.png"
+        }
+      ],
+      "bounds": [
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          15.2,
+          16,
+          14.2
+        ]
+      ],
+      "outside_single_block_bounds": false,
+      "has_alpha_textures": false
+    },
+    {
+      "model_id": "stn_007_chefs_chopping_block",
+      "source": "01_Gemini_27_Assets/01_Workstations/STN-007_chefs_chopping_block/STN-007_chefs_chopping_block.bbmodel",
+      "block_model": "assets/npclife/models/block/stn_007_chefs_chopping_block.json",
+      "item_model": "assets/npclife/models/item/stn_007_chefs_chopping_block.json",
+      "element_count": 18,
+      "face_count": 108,
+      "rotation_count": 2,
+      "textures": [
+        {
+          "index": 0,
+          "resource": "npclife:block/stn_007_chefs_chopping_block_tex_0",
+          "file": "assets/npclife/textures/block/stn_007_chefs_chopping_block_tex_0.png"
+        }
+      ],
+      "bounds": [
+        [
+          0.1,
+          0,
+          0.8
+        ],
+        [
+          15.2,
+          15.6,
+          15.2
+        ]
+      ],
+      "outside_single_block_bounds": false,
+      "has_alpha_textures": false
+    },
+    {
+      "model_id": "stn_008_kitchen_prep_counter",
+      "source": "01_Gemini_27_Assets/01_Workstations/STN-008_kitchen_prep_counter/STN-008_kitchen_prep_counter.bbmodel",
+      "block_model": "assets/npclife/models/block/stn_008_kitchen_prep_counter.json",
+      "item_model": "assets/npclife/models/item/stn_008_kitchen_prep_counter.json",
+      "element_count": 15,
+      "face_count": 90,
+      "rotation_count": 0,
+      "textures": [
+        {
+          "index": 0,
+          "resource": "npclife:block/stn_008_kitchen_prep_counter_tex_0",
+          "file": "assets/npclife/textures/block/stn_008_kitchen_prep_counter_tex_0.png"
+        }
+      ],
+      "bounds": [
+        [
+          0.5,
+          0,
+          0.2
+        ],
+        [
+          15.5,
+          15.5,
+          15.5
+        ]
+      ],
+      "outside_single_block_bounds": false,
+      "has_alpha_textures": false
+    },
+    {
+      "model_id": "stn_009_tailors_cutting_table",
+      "source": "01_Gemini_27_Assets/01_Workstations/STN-009_tailors_cutting_table/STN-009_tailors_cutting_table.bbmodel",
+      "block_model": "assets/npclife/models/block/stn_009_tailors_cutting_table.json",
+      "item_model": "assets/npclife/models/item/stn_009_tailors_cutting_table.json",
+      "element_count": 14,
+      "face_count": 84,
+      "rotation_count": 2,
+      "textures": [
+        {
+          "index": 0,
+          "resource": "npclife:block/stn_009_tailors_cutting_table_tex_0",
+          "file": "assets/npclife/textures/block/stn_009_tailors_cutting_table_tex_0.png"
+        }
+      ],
+      "bounds": [
+        [
+          0.5,
+          0,
+          0.2
+        ],
+        [
+          15.5,
+          13,
+          15.5
+        ]
+      ],
+      "outside_single_block_bounds": false,
+      "has_alpha_textures": false
+    },
+    {
+      "model_id": "stn_010_tailors_mannequin",
+      "source": "01_Gemini_27_Assets/01_Workstations/STN-010_tailors_mannequin/STN-010_tailors_mannequin.bbmodel",
+      "block_model": "assets/npclife/models/block/stn_010_tailors_mannequin.json",
+      "item_model": "assets/npclife/models/item/stn_010_tailors_mannequin.json",
+      "element_count": 15,
+      "face_count": 90,
+      "rotation_count": 3,
+      "textures": [
+        {
+          "index": 0,
+          "resource": "npclife:block/stn_010_tailors_mannequin_tex_0",
+          "file": "assets/npclife/textures/block/stn_010_tailors_mannequin_tex_0.png"
+        }
+      ],
+      "bounds": [
+        [
+          3,
+          0,
+          3
+        ],
+        [
+          13,
+          27.5,
+          12.5
+        ]
+      ],
+      "outside_single_block_bounds": true,
+      "has_alpha_textures": false
+    },
+    {
+      "model_id": "stn_011_clothing_repair_station",
+      "source": "01_Gemini_27_Assets/01_Workstations/STN-011_clothing_repair_station/STN-011_clothing_repair_station.bbmodel",
+      "block_model": "assets/npclife/models/block/stn_011_clothing_repair_station.json",
+      "item_model": "assets/npclife/models/item/stn_011_clothing_repair_station.json",
+      "element_count": 16,
+      "face_count": 96,
+      "rotation_count": 2,
+      "textures": [
+        {
+          "index": 0,
+          "resource": "npclife:block/stn_011_clothing_repair_station_tex_0",
+          "file": "assets/npclife/textures/block/stn_011_clothing_repair_station_tex_0.png"
+        }
+      ],
+      "bounds": [
+        [
+          1,
+          0,
+          1.5
+        ],
+        [
+          15,
+          13.8,
+          15
+        ]
+      ],
+      "outside_single_block_bounds": false,
+      "has_alpha_textures": false
+    },
+    {
+      "model_id": "stn_012_brick_pottery_drying_rack",
+      "source": "01_Gemini_27_Assets/01_Workstations/STN-012_brick_pottery_drying_rack/STN-012_brick_pottery_drying_rack.bbmodel",
+      "block_model": "assets/npclife/models/block/stn_012_brick_pottery_drying_rack.json",
+      "item_model": "assets/npclife/models/item/stn_012_brick_pottery_drying_rack.json",
+      "element_count": 25,
+      "face_count": 150,
+      "rotation_count": 0,
+      "textures": [
+        {
+          "index": 0,
+          "resource": "npclife:block/stn_012_brick_pottery_drying_rack_tex_0",
+          "file": "assets/npclife/textures/block/stn_012_brick_pottery_drying_rack_tex_0.png"
+        }
+      ],
+      "bounds": [
+        [
+          0.8,
+          0,
+          1.3
+        ],
+        [
+          15.2,
+          15.5,
+          14.7
+        ]
+      ],
+      "outside_single_block_bounds": false,
+      "has_alpha_textures": false
+    },
+    {
+      "model_id": "stn_013_lye_filtering_table",
+      "source": "01_Gemini_27_Assets/01_Workstations/STN-013_lye_filtering_table/STN-013_lye_filtering_table.bbmodel",
+      "block_model": "assets/npclife/models/block/stn_013_lye_filtering_table.json",
+      "item_model": "assets/npclife/models/item/stn_013_lye_filtering_table.json",
+      "element_count": 14,
+      "face_count": 84,
+      "rotation_count": 0,
+      "textures": [
+        {
+          "index": 0,
+          "resource": "npclife:block/stn_013_lye_filtering_table_tex_0",
+          "file": "assets/npclife/textures/block/stn_013_lye_filtering_table_tex_0.png"
+        }
+      ],
+      "bounds": [
+        [
+          1.5,
+          0,
+          1.5
+        ],
+        [
+          14.5,
+          15.7,
+          14.5
+        ]
+      ],
+      "outside_single_block_bounds": false,
+      "has_alpha_textures": false
+    },
+    {
+      "model_id": "stn_014_soap_curing_rack",
+      "source": "01_Gemini_27_Assets/01_Workstations/STN-014_soap_curing_rack/STN-014_soap_curing_rack.bbmodel",
+      "block_model": "assets/npclife/models/block/stn_014_soap_curing_rack.json",
+      "item_model": "assets/npclife/models/item/stn_014_soap_curing_rack.json",
+      "element_count": 38,
+      "face_count": 228,
+      "rotation_count": 0,
+      "textures": [
+        {
+          "index": 0,
+          "resource": "npclife:block/stn_014_soap_curing_rack_tex_0",
+          "file": "assets/npclife/textures/block/stn_014_soap_curing_rack_tex_0.png"
+        }
+      ],
+      "bounds": [
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          15,
+          16,
+          14
+        ]
+      ],
+      "outside_single_block_bounds": false,
+      "has_alpha_textures": false
+    },
+    {
+      "model_id": "stn_015_dye_vat",
+      "source": "01_Gemini_27_Assets/01_Workstations/STN-015_dye_vat/STN-015_dye_vat.bbmodel",
+      "block_model": "assets/npclife/models/block/stn_015_dye_vat.json",
+      "item_model": "assets/npclife/models/item/stn_015_dye_vat.json",
+      "element_count": 18,
+      "face_count": 108,
+      "rotation_count": 2,
+      "textures": [
+        {
+          "index": 0,
+          "resource": "npclife:block/stn_015_dye_vat_tex_0",
+          "file": "assets/npclife/textures/block/stn_015_dye_vat_tex_0.png"
+        }
+      ],
+      "bounds": [
+        [
+          2,
+          0,
+          2
+        ],
+        [
+          15.8,
+          14.2,
+          14
+        ]
+      ],
+      "outside_single_block_bounds": false,
+      "has_alpha_textures": false
+    },
+    {
+      "model_id": "str_001_wall_tool_rack",
+      "source": "01_Gemini_27_Assets/02_Storage/STR-001_wall_tool_rack/STR-001_wall_tool_rack.bbmodel",
+      "block_model": "assets/npclife/models/block/str_001_wall_tool_rack.json",
+      "item_model": "assets/npclife/models/item/str_001_wall_tool_rack.json",
+      "element_count": 16,
+      "face_count": 96,
+      "rotation_count": 0,
+      "textures": [
+        {
+          "index": 0,
+          "resource": "npclife:block/str_001_wall_tool_rack_tex_0",
+          "file": "assets/npclife/textures/block/str_001_wall_tool_rack_tex_0.png"
+        }
+      ],
+      "bounds": [
+        [
+          1,
+          2,
+          11
+        ],
+        [
+          15,
+          15.3,
+          15.8
+        ]
+      ],
+      "outside_single_block_bounds": false,
+      "has_alpha_textures": false
+    },
+    {
+      "model_id": "str_002_small_parts_organizer",
+      "source": "01_Gemini_27_Assets/02_Storage/STR-002_small_parts_organizer/STR-002_small_parts_organizer.bbmodel",
+      "block_model": "assets/npclife/models/block/str_002_small_parts_organizer.json",
+      "item_model": "assets/npclife/models/item/str_002_small_parts_organizer.json",
+      "element_count": 30,
+      "face_count": 180,
+      "rotation_count": 0,
+      "textures": [
+        {
+          "index": 0,
+          "resource": "npclife:block/str_002_small_parts_organizer_tex_0",
+          "file": "assets/npclife/textures/block/str_002_small_parts_organizer_tex_0.png"
+        }
+      ],
+      "bounds": [
+        [
+          1,
+          0,
+          0.5
+        ],
+        [
+          15,
+          15,
+          15
+        ]
+      ],
+      "outside_single_block_bounds": false,
+      "has_alpha_textures": false
+    },
+    {
+      "model_id": "str_003_equipment_pattern_cabinet",
+      "source": "01_Gemini_27_Assets/02_Storage/STR-003_equipment_pattern_cabinet/STR-003_equipment_pattern_cabinet.bbmodel",
+      "block_model": "assets/npclife/models/block/str_003_equipment_pattern_cabinet.json",
+      "item_model": "assets/npclife/models/item/str_003_equipment_pattern_cabinet.json",
+      "element_count": 19,
+      "face_count": 114,
+      "rotation_count": 0,
+      "textures": [
+        {
+          "index": 0,
+          "resource": "npclife:block/str_003_equipment_pattern_cabinet_tex_0",
+          "file": "assets/npclife/textures/block/str_003_equipment_pattern_cabinet_tex_0.png"
+        }
+      ],
+      "bounds": [
+        [
+          0.5,
+          0,
+          0.5
+        ],
+        [
+          15.5,
+          28,
+          15.5
+        ]
+      ],
+      "outside_single_block_bounds": true,
+      "has_alpha_textures": false
+    },
+    {
+      "model_id": "str_004_lumber_plank_rack",
+      "source": "01_Gemini_27_Assets/02_Storage/STR-004_lumber_plank_rack/STR-004_lumber_plank_rack.bbmodel",
+      "block_model": "assets/npclife/models/block/str_004_lumber_plank_rack.json",
+      "item_model": "assets/npclife/models/item/str_004_lumber_plank_rack.json",
+      "element_count": 18,
+      "face_count": 108,
+      "rotation_count": 0,
+      "textures": [
+        {
+          "index": 0,
+          "resource": "npclife:block/str_004_lumber_plank_rack_tex_0",
+          "file": "assets/npclife/textures/block/str_004_lumber_plank_rack_tex_0.png"
+        }
+      ],
+      "bounds": [
+        [
+          0.5,
+          0,
+          1.5
+        ],
+        [
+          15.5,
+          15.7,
+          14.5
+        ]
+      ],
+      "outside_single_block_bounds": false,
+      "has_alpha_textures": false
+    },
+    {
+      "model_id": "str_005_metal_ingot_rack",
+      "source": "01_Gemini_27_Assets/02_Storage/STR-005_metal_ingot_rack/STR-005_metal_ingot_rack.bbmodel",
+      "block_model": "assets/npclife/models/block/str_005_metal_ingot_rack.json",
+      "item_model": "assets/npclife/models/item/str_005_metal_ingot_rack.json",
+      "element_count": 19,
+      "face_count": 114,
+      "rotation_count": 0,
+      "textures": [
+        {
+          "index": 0,
+          "resource": "npclife:block/str_005_metal_ingot_rack_tex_0",
+          "file": "assets/npclife/textures/block/str_005_metal_ingot_rack_tex_0.png"
+        }
+      ],
+      "bounds": [
+        [
+          1,
+          0,
+          1.5
+        ],
+        [
+          15,
+          16,
+          14.5
+        ]
+      ],
+      "outside_single_block_bounds": false,
+      "has_alpha_textures": false
+    },
+    {
+      "model_id": "str_006_fabric_fiber_rack",
+      "source": "01_Gemini_27_Assets/02_Storage/STR-006_fabric_fiber_rack/STR-006_fabric_fiber_rack.bbmodel",
+      "block_model": "assets/npclife/models/block/str_006_fabric_fiber_rack.json",
+      "item_model": "assets/npclife/models/item/str_006_fabric_fiber_rack.json",
+      "element_count": 13,
+      "face_count": 78,
+      "rotation_count": 2,
+      "textures": [
+        {
+          "index": 0,
+          "resource": "npclife:block/str_006_fabric_fiber_rack_tex_0",
+          "file": "assets/npclife/textures/block/str_006_fabric_fiber_rack_tex_0.png"
+        }
+      ],
+      "bounds": [
+        [
+          1.2,
+          0,
+          2
+        ],
+        [
+          14.8,
+          16,
+          14
+        ]
+      ],
+      "outside_single_block_bounds": false,
+      "has_alpha_textures": false
+    },
+    {
+      "model_id": "str_007_flour_grain_bin",
+      "source": "01_Gemini_27_Assets/02_Storage/STR-007_flour_grain_bin/STR-007_flour_grain_bin.bbmodel",
+      "block_model": "assets/npclife/models/block/str_007_flour_grain_bin.json",
+      "item_model": "assets/npclife/models/item/str_007_flour_grain_bin.json",
+      "element_count": 11,
+      "face_count": 66,
+      "rotation_count": 4,
+      "textures": [
+        {
+          "index": 0,
+          "resource": "npclife:block/str_007_flour_grain_bin_tex_0",
+          "file": "assets/npclife/textures/block/str_007_flour_grain_bin_tex_0.png"
+        }
+      ],
+      "bounds": [
+        [
+          0,
+          0,
+          1.5
+        ],
+        [
+          16,
+          13.5,
+          14.8
+        ]
+      ],
+      "outside_single_block_bounds": false,
+      "has_alpha_textures": false
+    },
+    {
+      "model_id": "str_008_pastry_dish_shelf",
+      "source": "01_Gemini_27_Assets/02_Storage/STR-008_pastry_dish_shelf/STR-008_pastry_dish_shelf.bbmodel",
+      "block_model": "assets/npclife/models/block/str_008_pastry_dish_shelf.json",
+      "item_model": "assets/npclife/models/item/str_008_pastry_dish_shelf.json",
+      "element_count": 15,
+      "face_count": 90,
+      "rotation_count": 0,
+      "textures": [
+        {
+          "index": 0,
+          "resource": "npclife:block/str_008_pastry_dish_shelf_tex_0",
+          "file": "assets/npclife/textures/block/str_008_pastry_dish_shelf_tex_0.png"
+        }
+      ],
+      "bounds": [
+        [
+          0.8,
+          0,
+          1.8
+        ],
+        [
+          15.2,
+          16,
+          14.8
+        ]
+      ],
+      "outside_single_block_bounds": false,
+      "has_alpha_textures": false
+    },
+    {
+      "model_id": "str_009_construction_materials_crate",
+      "source": "01_Gemini_27_Assets/02_Storage/STR-009_construction_materials_crate/STR-009_construction_materials_crate.bbmodel",
+      "block_model": "assets/npclife/models/block/str_009_construction_materials_crate.json",
+      "item_model": "assets/npclife/models/item/str_009_construction_materials_crate.json",
+      "element_count": 23,
+      "face_count": 138,
+      "rotation_count": 0,
+      "textures": [
+        {
+          "index": 0,
+          "resource": "npclife:block/str_009_construction_materials_crate_tex_0",
+          "file": "assets/npclife/textures/block/str_009_construction_materials_crate_tex_0.png"
+        }
+      ],
+      "bounds": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          15,
+          12,
+          15
+        ]
+      ],
+      "outside_single_block_bounds": false,
+      "has_alpha_textures": false
+    },
+    {
+      "model_id": "new_049_wooden_table",
+      "source": "01_Gemini_27_Assets/03_Furniture/NEW-049_wooden_table/NEW-049_wooden_table.bbmodel",
+      "block_model": "assets/npclife/models/block/new_049_wooden_table.json",
+      "item_model": "assets/npclife/models/item/new_049_wooden_table.json",
+      "element_count": 16,
+      "face_count": 96,
+      "rotation_count": 0,
+      "textures": [
+        {
+          "index": 0,
+          "resource": "npclife:block/new_049_wooden_table_tex_0",
+          "file": "assets/npclife/textures/block/new_049_wooden_table_tex_0.png"
+        }
+      ],
+      "bounds": [
+        [
+          0.5,
+          0,
+          0.3
+        ],
+        [
+          15.5,
+          13.5,
+          15.7
+        ]
+      ],
+      "outside_single_block_bounds": false,
+      "has_alpha_textures": false
+    },
+    {
+      "model_id": "new_050_wooden_chair",
+      "source": "01_Gemini_27_Assets/03_Furniture/NEW-050_wooden_chair/NEW-050_wooden_chair.bbmodel",
+      "block_model": "assets/npclife/models/block/new_050_wooden_chair.json",
+      "item_model": "assets/npclife/models/item/new_050_wooden_chair.json",
+      "element_count": 14,
+      "face_count": 84,
+      "rotation_count": 0,
+      "textures": [
+        {
+          "index": 0,
+          "resource": "npclife:block/new_050_wooden_chair_tex_0",
+          "file": "assets/npclife/textures/block/new_050_wooden_chair_tex_0.png"
+        }
+      ],
+      "bounds": [
+        [
+          2.5,
+          0,
+          2.5
+        ],
+        [
+          13.5,
+          15.8,
+          13.2
+        ]
+      ],
+      "outside_single_block_bounds": false,
+      "has_alpha_textures": false
+    },
+    {
+      "model_id": "new_051_wardrobe",
+      "source": "01_Gemini_27_Assets/03_Furniture/NEW-051_wardrobe/NEW-051_wardrobe.bbmodel",
+      "block_model": "assets/npclife/models/block/new_051_wardrobe.json",
+      "item_model": "assets/npclife/models/item/new_051_wardrobe.json",
+      "element_count": 23,
+      "face_count": 138,
+      "rotation_count": 0,
+      "textures": [
+        {
+          "index": 0,
+          "resource": "npclife:block/new_051_wardrobe_tex_0",
+          "file": "assets/npclife/textures/block/new_051_wardrobe_tex_0.png"
+        }
+      ],
+      "bounds": [
+        [
+          0.2,
+          0,
+          0.6
+        ],
+        [
+          15.8,
+          30,
+          15.6
+        ]
+      ],
+      "outside_single_block_bounds": true,
+      "has_alpha_textures": false
+    },
+    {
+      "model_id": "shower_empty",
+      "source": "02_Sanitary_Models/approved_states/shower/shower_empty.bbmodel",
+      "block_model": "assets/npclife/models/block/shower_empty.json",
+      "item_model": "assets/npclife/models/item/shower_empty.json",
+      "element_count": 2,
+      "face_count": 12,
+      "rotation_count": 0,
+      "textures": [
+        {
+          "index": 0,
+          "resource": "npclife:block/shower_empty_tex_0",
+          "file": "assets/npclife/textures/block/shower_empty_tex_0.png"
+        },
+        {
+          "index": 1,
+          "resource": "npclife:block/shower_empty_tex_1",
+          "file": "assets/npclife/textures/block/shower_empty_tex_1.png"
+        },
+        {
+          "index": 5,
+          "resource": "npclife:block/shower_empty_tex_5",
+          "file": "assets/npclife/textures/block/shower_empty_tex_5.png"
+        },
+        {
+          "index": 6,
+          "resource": "npclife:block/shower_empty_tex_6",
+          "file": "assets/npclife/textures/block/shower_empty_tex_6.png"
+        }
+      ],
+      "bounds": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          16,
+          19,
+          16
+        ]
+      ],
+      "outside_single_block_bounds": true,
+      "has_alpha_textures": true
+    },
+    {
+      "model_id": "shower_filled",
+      "source": "02_Sanitary_Models/approved_states/shower/shower_filled.bbmodel",
+      "block_model": "assets/npclife/models/block/shower_filled.json",
+      "item_model": "assets/npclife/models/item/shower_filled.json",
+      "element_count": 12,
+      "face_count": 22,
+      "rotation_count": 0,
+      "textures": [
+        {
+          "index": 0,
+          "resource": "npclife:block/shower_filled_tex_0",
+          "file": "assets/npclife/textures/block/shower_filled_tex_0.png"
+        },
+        {
+          "index": 1,
+          "resource": "npclife:block/shower_filled_tex_1",
+          "file": "assets/npclife/textures/block/shower_filled_tex_1.png"
+        },
+        {
+          "index": 5,
+          "resource": "npclife:block/shower_filled_tex_5",
+          "file": "assets/npclife/textures/block/shower_filled_tex_5.png"
+        },
+        {
+          "index": 6,
+          "resource": "npclife:block/shower_filled_tex_6",
+          "file": "assets/npclife/textures/block/shower_filled_tex_6.png"
+        },
+        {
+          "index": 7,
+          "resource": "npclife:block/shower_filled_tex_7",
+          "file": "assets/npclife/textures/block/shower_filled_tex_7.png"
+        }
+      ],
+      "bounds": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          16,
+          19,
+          16
+        ]
+      ],
+      "outside_single_block_bounds": true,
+      "has_alpha_textures": true
+    },
+    {
+      "model_id": "toilet_empty",
+      "source": "02_Sanitary_Models/approved_states/toilet/toilet_empty.bbmodel",
+      "block_model": "assets/npclife/models/block/toilet_empty.json",
+      "item_model": "assets/npclife/models/item/toilet_empty.json",
+      "element_count": 5,
+      "face_count": 30,
+      "rotation_count": 0,
+      "textures": [
+        {
+          "index": 0,
+          "resource": "npclife:block/toilet_empty_tex_0",
+          "file": "assets/npclife/textures/block/toilet_empty_tex_0.png"
+        },
+        {
+          "index": 1,
+          "resource": "npclife:block/toilet_empty_tex_1",
+          "file": "assets/npclife/textures/block/toilet_empty_tex_1.png"
+        },
+        {
+          "index": 5,
+          "resource": "npclife:block/toilet_empty_tex_5",
+          "file": "assets/npclife/textures/block/toilet_empty_tex_5.png"
+        },
+        {
+          "index": 6,
+          "resource": "npclife:block/toilet_empty_tex_6",
+          "file": "assets/npclife/textures/block/toilet_empty_tex_6.png"
+        }
+      ],
+      "bounds": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          16,
+          15,
+          16
+        ]
+      ],
+      "outside_single_block_bounds": false,
+      "has_alpha_textures": true
+    },
+    {
+      "model_id": "toilet_full",
+      "source": "02_Sanitary_Models/approved_states/toilet/toilet_full.bbmodel",
+      "block_model": "assets/npclife/models/block/toilet_full.json",
+      "item_model": "assets/npclife/models/item/toilet_full.json",
+      "element_count": 15,
+      "face_count": 40,
+      "rotation_count": 0,
+      "textures": [
+        {
+          "index": 0,
+          "resource": "npclife:block/toilet_full_tex_0",
+          "file": "assets/npclife/textures/block/toilet_full_tex_0.png"
+        },
+        {
+          "index": 1,
+          "resource": "npclife:block/toilet_full_tex_1",
+          "file": "assets/npclife/textures/block/toilet_full_tex_1.png"
+        },
+        {
+          "index": 5,
+          "resource": "npclife:block/toilet_full_tex_5",
+          "file": "assets/npclife/textures/block/toilet_full_tex_5.png"
+        },
+        {
+          "index": 6,
+          "resource": "npclife:block/toilet_full_tex_6",
+          "file": "assets/npclife/textures/block/toilet_full_tex_6.png"
+        },
+        {
+          "index": 7,
+          "resource": "npclife:block/toilet_full_tex_7",
+          "file": "assets/npclife/textures/block/toilet_full_tex_7.png"
+        }
+      ],
+      "bounds": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          16,
+          15,
+          16
+        ]
+      ],
+      "outside_single_block_bounds": false,
+      "has_alpha_textures": true
+    },
+    {
+      "model_id": "toilet_half_full",
+      "source": "02_Sanitary_Models/approved_states/toilet/toilet_half_full.bbmodel",
+      "block_model": "assets/npclife/models/block/toilet_half_full.json",
+      "item_model": "assets/npclife/models/item/toilet_half_full.json",
+      "element_count": 15,
+      "face_count": 40,
+      "rotation_count": 0,
+      "textures": [
+        {
+          "index": 0,
+          "resource": "npclife:block/toilet_half_full_tex_0",
+          "file": "assets/npclife/textures/block/toilet_half_full_tex_0.png"
+        },
+        {
+          "index": 1,
+          "resource": "npclife:block/toilet_half_full_tex_1",
+          "file": "assets/npclife/textures/block/toilet_half_full_tex_1.png"
+        },
+        {
+          "index": 5,
+          "resource": "npclife:block/toilet_half_full_tex_5",
+          "file": "assets/npclife/textures/block/toilet_half_full_tex_5.png"
+        },
+        {
+          "index": 6,
+          "resource": "npclife:block/toilet_half_full_tex_6",
+          "file": "assets/npclife/textures/block/toilet_half_full_tex_6.png"
+        },
+        {
+          "index": 7,
+          "resource": "npclife:block/toilet_half_full_tex_7",
+          "file": "assets/npclife/textures/block/toilet_half_full_tex_7.png"
+        }
+      ],
+      "bounds": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          16,
+          15,
+          16
+        ]
+      ],
+      "outside_single_block_bounds": false,
+      "has_alpha_textures": true
+    }
+  ],
+  "oversize_models": [
+    {
+      "model": "stn_010_tailors_mannequin",
+      "bounds": [
+        3,
+        0,
+        3,
+        13,
+        27.5,
+        12.5
+      ]
+    },
+    {
+      "model": "str_003_equipment_pattern_cabinet",
+      "bounds": [
+        0.5,
+        0,
+        0.5,
+        15.5,
+        28,
+        15.5
+      ]
+    },
+    {
+      "model": "new_051_wardrobe",
+      "bounds": [
+        0.2,
+        0,
+        0.6,
+        15.8,
+        30,
+        15.6
+      ]
+    },
+    {
+      "model": "shower_empty",
+      "bounds": [
+        0,
+        0,
+        0,
+        16,
+        19,
+        16
+      ]
+    },
+    {
+      "model": "shower_filled",
+      "bounds": [
+        0,
+        0,
+        0,
+        16,
+        19,
+        16
+      ]
+    }
+  ],
+  "transparent_models": [
+    "shower_empty",
+    "shower_filled",
+    "toilet_empty",
+    "toilet_full",
+    "toilet_half_full"
+  ]
+}

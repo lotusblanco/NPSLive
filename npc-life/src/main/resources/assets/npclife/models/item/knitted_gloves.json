@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "npclife:item/acc_015_knitted_gloves"
+  }
+}

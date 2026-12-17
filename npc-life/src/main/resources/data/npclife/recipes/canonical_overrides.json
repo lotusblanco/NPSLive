@@ -1,0 +1,91 @@
+{
+  "bootstrap_2x2_allowed_recipes": [
+    "NEW-001",
+    "MOD-001",
+    "MOD-003",
+    "NEW-020-EARLY",
+    "MOD-005"
+  ],
+  "approved_recipe_additions_and_overrides": [
+    {
+      "id": "NEW-020-EARLY",
+      "name": "Штифты (ранний вариант)",
+      "station": "NPC_INVENTORY_2X2",
+      "ingredients": ["minecraft:stick:1", "minecraft:flint:1"],
+      "output": "npclife:wooden_pin:2",
+      "producers": ["CARPENTER"]
+    },
+    {
+      "id": "MOD-005",
+      "name": "Верстак (2x2)",
+      "station": "NPC_INVENTORY_2X2",
+      "ingredients": ["#minecraft:planks:2", "npclife:wooden_pin:2"],
+      "output": "minecraft:crafting_table:1",
+      "producers": ["CARPENTER"]
+    },
+    {
+      "id": "NEW-022-EARLY",
+      "name": "Тонкие доски (ранний вариант)",
+      "station": "WORKBENCH",
+      "tool": "FLINT_OR_FLINT_KNIFE",
+      "ingredients": ["#minecraft:planks:1"],
+      "output": "npclife:thin_planks:1",
+      "producers": ["CARPENTER"]
+    },
+    {
+      "id": "NEW-026-EARLY",
+      "name": "Деревянные крепления (ранний вариант)",
+      "station": "WORKBENCH",
+      "tool": "FLINT_OR_FLINT_KNIFE",
+      "ingredients": ["npclife:thin_planks:2", "npclife:wooden_pin:2"],
+      "output": "npclife:wooden_fasteners:2",
+      "producers": ["CARPENTER"]
+    },
+    {
+      "id": "MOD-BOWL",
+      "name": "Миска",
+      "station": "WORKBENCH",
+      "tool": "NEW-005",
+      "tool_consumed": false,
+      "ingredients": ["#minecraft:planks:1"],
+      "output": "minecraft:bowl:2",
+      "producers": ["CARPENTER"]
+    },
+    {
+      "id": "NEW-052",
+      "name": "Туалет (деревянный ящик)",
+      "station": "WORKBENCH",
+      "tool": "NEW-002",
+      "producers": ["CARPENTER"]
+    },
+    {
+      "id": "VAN-065",
+      "name": "Книга и перо",
+      "station": "WORKBENCH",
+      "producers": ["SOAPMAKER"]
+    },
+    {
+      "id": "VAN-067",
+      "name": "Сахар",
+      "station": "WORKBENCH",
+      "producers": ["BAKER", "COOK"]
+    },
+    {
+      "id": "VAN-070",
+      "name": "Костная мука",
+      "station": "WORKBENCH",
+      "producers": ["BAKER", "SOAPMAKER", "COOK"]
+    }
+  ],
+  "removed_recipes": [
+    "VAN-004",
+    "VAN-012",
+    "VAN-018",
+    "VAN-022",
+    "VAN-024",
+    "VAN-073",
+    "VAN-074",
+    "VAN-075"
+  ],
+  "overworld_wood_types_count": 9
+}

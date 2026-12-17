@@ -1,0 +1,26 @@
+# Gradle & IDE
+.gradle/
+build/
+out/
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+
+# Minecraft / Fabric runtime
+run/
+logs/
+crash-reports/
+*.log
+
+# User secrets and local LLM config (NEVER commit API keys!)
+config/npclife-llm.json
+config/*secret*
+.env
+*.local.json
+
+# OS
+.DS_Store
+Thumbs.db

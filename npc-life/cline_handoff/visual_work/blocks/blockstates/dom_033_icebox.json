@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "npclife:block/dom_033_icebox"
+    },
+    "facing=east": {
+      "model": "npclife:block/dom_033_icebox",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "npclife:block/dom_033_icebox",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "npclife:block/dom_033_icebox",
+      "y": 270
+    }
+  }
+}

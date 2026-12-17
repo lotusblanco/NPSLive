@@ -1,0 +1,17 @@
+{
+  "required": true,
+  "package": "com.npclife.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "com.npclife.mixin.PlayerEntityMixin",
+    "com.npclife.mixin.PlayerScreenHandlerMixin",
+    "com.npclife.mixin.BlockMixin",
+    "com.npclife.mixin.SlotAccessorMixin"
+  ],
+  "client": [
+    "com.npclife.client.mixin.InventoryScreenMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

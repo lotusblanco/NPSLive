@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "npclife:item/tool_015_frying_pan"
+  }
+}

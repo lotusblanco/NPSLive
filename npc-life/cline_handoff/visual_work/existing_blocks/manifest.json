@@ -1,0 +1,991 @@
+{
+  "project": "NPC Life (Minecraft 1.21.1 / Fabric)",
+  "category": "existing_blocks",
+  "source_archive": "NPC_Life_Java_Export_1.21.1.zip",
+  "total_blocks": 29,
+  "total_block_models": 32,
+  "total_textures": 50,
+  "blocks": [
+    {
+      "catalog_id": "NEW-049",
+      "block_id": "new_049_wooden_table",
+      "source": "NPC_Life_Java_Export_1.21.1.zip",
+      "blockstate": "blockstates/new_049_wooden_table.json",
+      "block_models": [
+        "models/block/new_049_wooden_table.json"
+      ],
+      "item_model": "models/item/new_049_wooden_table.json",
+      "textures": [
+        "textures/block/new_049_wooden_table_tex_0.png"
+      ],
+      "variants": [
+        ""
+      ],
+      "has_facing": false,
+      "needs_cutout": false,
+      "outside_single_block_bounds": false,
+      "bounds": [
+        [
+          0.5,
+          0,
+          0.3
+        ],
+        [
+          15.5,
+          13.5,
+          15.7
+        ]
+      ]
+    },
+    {
+      "catalog_id": "NEW-050",
+      "block_id": "new_050_wooden_chair",
+      "source": "NPC_Life_Java_Export_1.21.1.zip",
+      "blockstate": "blockstates/new_050_wooden_chair.json",
+      "block_models": [
+        "models/block/new_050_wooden_chair.json"
+      ],
+      "item_model": "models/item/new_050_wooden_chair.json",
+      "textures": [
+        "textures/block/new_050_wooden_chair_tex_0.png"
+      ],
+      "variants": [
+        ""
+      ],
+      "has_facing": false,
+      "needs_cutout": false,
+      "outside_single_block_bounds": false,
+      "bounds": [
+        [
+          2.5,
+          0,
+          2.5
+        ],
+        [
+          13.5,
+          15.8,
+          13.2
+        ]
+      ]
+    },
+    {
+      "catalog_id": "NEW-051",
+      "block_id": "new_051_wardrobe",
+      "source": "NPC_Life_Java_Export_1.21.1.zip",
+      "blockstate": "blockstates/new_051_wardrobe.json",
+      "block_models": [
+        "models/block/new_051_wardrobe.json"
+      ],
+      "item_model": "models/item/new_051_wardrobe.json",
+      "textures": [
+        "textures/block/new_051_wardrobe_tex_0.png"
+      ],
+      "variants": [
+        ""
+      ],
+      "has_facing": false,
+      "needs_cutout": false,
+      "outside_single_block_bounds": true,
+      "bounds": [
+        [
+          0.2,
+          0,
+          0.6
+        ],
+        [
+          15.8,
+          30,
+          15.6
+        ]
+      ]
+    },
+    {
+      "catalog_id": "SHOWER",
+      "block_id": "shower",
+      "source": "NPC_Life_Java_Export_1.21.1.zip",
+      "blockstate": "blockstates/shower.json",
+      "block_models": [
+        "models/block/shower_empty.json",
+        "models/block/shower_filled.json"
+      ],
+      "item_model": "models/item/shower.json",
+      "textures": [
+        "textures/block/shower_empty_tex_0.png",
+        "textures/block/shower_empty_tex_1.png",
+        "textures/block/shower_empty_tex_5.png",
+        "textures/block/shower_empty_tex_6.png",
+        "textures/block/shower_filled_tex_0.png",
+        "textures/block/shower_filled_tex_1.png",
+        "textures/block/shower_filled_tex_5.png",
+        "textures/block/shower_filled_tex_6.png",
+        "textures/block/shower_filled_tex_7.png"
+      ],
+      "variants": [
+        "filled=false",
+        "filled=true"
+      ],
+      "has_facing": false,
+      "needs_cutout": true,
+      "outside_single_block_bounds": true,
+      "bounds": [
+        {
+          "model_id": "shower_empty",
+          "bounds": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              16,
+              19,
+              16
+            ]
+          ]
+        },
+        {
+          "model_id": "shower_filled",
+          "bounds": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              16,
+              19,
+              16
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "catalog_id": "STN-001",
+      "block_id": "stn_001_carpenters_assembly_table",
+      "source": "NPC_Life_Java_Export_1.21.1.zip",
+      "blockstate": "blockstates/stn_001_carpenters_assembly_table.json",
+      "block_models": [
+        "models/block/stn_001_carpenters_assembly_table.json"
+      ],
+      "item_model": "models/item/stn_001_carpenters_assembly_table.json",
+      "textures": [
+        "textures/block/stn_001_carpenters_assembly_table_tex_0.png"
+      ],
+      "variants": [
+        ""
+      ],
+      "has_facing": false,
+      "needs_cutout": false,
+      "outside_single_block_bounds": false,
+      "bounds": [
+        [
+          0.5,
+          0,
+          0.5
+        ],
+        [
+          16,
+          14.2,
+          15.5
+        ]
+      ]
+    },
+    {
+      "catalog_id": "STN-002",
+      "block_id": "stn_002_sawhorse",
+      "source": "NPC_Life_Java_Export_1.21.1.zip",
+      "blockstate": "blockstates/stn_002_sawhorse.json",
+      "block_models": [
+        "models/block/stn_002_sawhorse.json"
+      ],
+      "item_model": "models/item/stn_002_sawhorse.json",
+      "textures": [
+        "textures/block/stn_002_sawhorse_tex_0.png"
+      ],
+      "variants": [
+        ""
+      ],
+      "has_facing": false,
+      "needs_cutout": false,
+      "outside_single_block_bounds": false,
+      "bounds": [
+        [
+          0.5,
+          0,
+          2.5
+        ],
+        [
+          15.5,
+          14.5,
+          13.5
+        ]
+      ]
+    },
+    {
+      "catalog_id": "STN-003",
+      "block_id": "stn_003_blacksmith_workbench",
+      "source": "NPC_Life_Java_Export_1.21.1.zip",
+      "blockstate": "blockstates/stn_003_blacksmith_workbench.json",
+      "block_models": [
+        "models/block/stn_003_blacksmith_workbench.json"
+      ],
+      "item_model": "models/item/stn_003_blacksmith_workbench.json",
+      "textures": [
+        "textures/block/stn_003_blacksmith_workbench_tex_0.png"
+      ],
+      "variants": [
+        ""
+      ],
+      "has_facing": false,
+      "needs_cutout": false,
+      "outside_single_block_bounds": false,
+      "bounds": [
+        [
+          0.5,
+          0,
+          0.5
+        ],
+        [
+          15.5,
+          16,
+          15.5
+        ]
+      ]
+    },
+    {
+      "catalog_id": "STN-004",
+      "block_id": "stn_004_dough_kneading_station",
+      "source": "NPC_Life_Java_Export_1.21.1.zip",
+      "blockstate": "blockstates/stn_004_dough_kneading_station.json",
+      "block_models": [
+        "models/block/stn_004_dough_kneading_station.json"
+      ],
+      "item_model": "models/item/stn_004_dough_kneading_station.json",
+      "textures": [
+        "textures/block/stn_004_dough_kneading_station_tex_0.png"
+      ],
+      "variants": [
+        ""
+      ],
+      "has_facing": false,
+      "needs_cutout": false,
+      "outside_single_block_bounds": false,
+      "bounds": [
+        [
+          1,
+          0,
+          1.5
+        ],
+        [
+          15,
+          16,
+          14.5
+        ]
+      ]
+    },
+    {
+      "catalog_id": "STN-005",
+      "block_id": "stn_005_dough_rolling_table",
+      "source": "NPC_Life_Java_Export_1.21.1.zip",
+      "blockstate": "blockstates/stn_005_dough_rolling_table.json",
+      "block_models": [
+        "models/block/stn_005_dough_rolling_table.json"
+      ],
+      "item_model": "models/item/stn_005_dough_rolling_table.json",
+      "textures": [
+        "textures/block/stn_005_dough_rolling_table_tex_0.png"
+      ],
+      "variants": [
+        ""
+      ],
+      "has_facing": false,
+      "needs_cutout": false,
+      "outside_single_block_bounds": false,
+      "bounds": [
+        [
+          0.5,
+          0,
+          0.5
+        ],
+        [
+          15.5,
+          14.2,
+          15.5
+        ]
+      ]
+    },
+    {
+      "catalog_id": "STN-006",
+      "block_id": "stn_006_pastry_cooling_rack",
+      "source": "NPC_Life_Java_Export_1.21.1.zip",
+      "blockstate": "blockstates/stn_006_pastry_cooling_rack.json",
+      "block_models": [
+        "models/block/stn_006_pastry_cooling_rack.json"
+      ],
+      "item_model": "models/item/stn_006_pastry_cooling_rack.json",
+      "textures": [
+        "textures/block/stn_006_pastry_cooling_rack_tex_0.png"
+      ],
+      "variants": [
+        ""
+      ],
+      "has_facing": false,
+      "needs_cutout": false,
+      "outside_single_block_bounds": false,
+      "bounds": [
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          15.2,
+          16,
+          14.2
+        ]
+      ]
+    },
+    {
+      "catalog_id": "STN-007",
+      "block_id": "stn_007_chefs_chopping_block",
+      "source": "NPC_Life_Java_Export_1.21.1.zip",
+      "blockstate": "blockstates/stn_007_chefs_chopping_block.json",
+      "block_models": [
+        "models/block/stn_007_chefs_chopping_block.json"
+      ],
+      "item_model": "models/item/stn_007_chefs_chopping_block.json",
+      "textures": [
+        "textures/block/stn_007_chefs_chopping_block_tex_0.png"
+      ],
+      "variants": [
+        ""
+      ],
+      "has_facing": false,
+      "needs_cutout": false,
+      "outside_single_block_bounds": false,
+      "bounds": [
+        [
+          0.1,
+          0,
+          0.8
+        ],
+        [
+          15.2,
+          15.6,
+          15.2
+        ]
+      ]
+    },
+    {
+      "catalog_id": "STN-008",
+      "block_id": "stn_008_kitchen_prep_counter",
+      "source": "NPC_Life_Java_Export_1.21.1.zip",
+      "blockstate": "blockstates/stn_008_kitchen_prep_counter.json",
+      "block_models": [
+        "models/block/stn_008_kitchen_prep_counter.json"
+      ],
+      "item_model": "models/item/stn_008_kitchen_prep_counter.json",
+      "textures": [
+        "textures/block/stn_008_kitchen_prep_counter_tex_0.png"
+      ],
+      "variants": [
+        ""
+      ],
+      "has_facing": false,
+      "needs_cutout": false,
+      "outside_single_block_bounds": false,
+      "bounds": [
+        [
+          0.5,
+          0,
+          0.2
+        ],
+        [
+          15.5,
+          15.5,
+          15.5
+        ]
+      ]
+    },
+    {
+      "catalog_id": "STN-009",
+      "block_id": "stn_009_tailors_cutting_table",
+      "source": "NPC_Life_Java_Export_1.21.1.zip",
+      "blockstate": "blockstates/stn_009_tailors_cutting_table.json",
+      "block_models": [
+        "models/block/stn_009_tailors_cutting_table.json"
+      ],
+      "item_model": "models/item/stn_009_tailors_cutting_table.json",
+      "textures": [
+        "textures/block/stn_009_tailors_cutting_table_tex_0.png"
+      ],
+      "variants": [
+        ""
+      ],
+      "has_facing": false,
+      "needs_cutout": false,
+      "outside_single_block_bounds": false,
+      "bounds": [
+        [
+          0.5,
+          0,
+          0.2
+        ],
+        [
+          15.5,
+          13,
+          15.5
+        ]
+      ]
+    },
+    {
+      "catalog_id": "STN-010",
+      "block_id": "stn_010_tailors_mannequin",
+      "source": "NPC_Life_Java_Export_1.21.1.zip",
+      "blockstate": "blockstates/stn_010_tailors_mannequin.json",
+      "block_models": [
+        "models/block/stn_010_tailors_mannequin.json"
+      ],
+      "item_model": "models/item/stn_010_tailors_mannequin.json",
+      "textures": [
+        "textures/block/stn_010_tailors_mannequin_tex_0.png"
+      ],
+      "variants": [
+        ""
+      ],
+      "has_facing": false,
+      "needs_cutout": false,
+      "outside_single_block_bounds": true,
+      "bounds": [
+        [
+          3,
+          0,
+          3
+        ],
+        [
+          13,
+          27.5,
+          12.5
+        ]
+      ]
+    },
+    {
+      "catalog_id": "STN-011",
+      "block_id": "stn_011_clothing_repair_station",
+      "source": "NPC_Life_Java_Export_1.21.1.zip",
+      "blockstate": "blockstates/stn_011_clothing_repair_station.json",
+      "block_models": [
+        "models/block/stn_011_clothing_repair_station.json"
+      ],
+      "item_model": "models/item/stn_011_clothing_repair_station.json",
+      "textures": [
+        "textures/block/stn_011_clothing_repair_station_tex_0.png"
+      ],
+      "variants": [
+        ""
+      ],
+      "has_facing": false,
+      "needs_cutout": false,
+      "outside_single_block_bounds": false,
+      "bounds": [
+        [
+          1,
+          0,
+          1.5
+        ],
+        [
+          15,
+          13.8,
+          15
+        ]
+      ]
+    },
+    {
+      "catalog_id": "STN-012",
+      "block_id": "stn_012_brick_pottery_drying_rack",
+      "source": "NPC_Life_Java_Export_1.21.1.zip",
+      "blockstate": "blockstates/stn_012_brick_pottery_drying_rack.json",
+      "block_models": [
+        "models/block/stn_012_brick_pottery_drying_rack.json"
+      ],
+      "item_model": "models/item/stn_012_brick_pottery_drying_rack.json",
+      "textures": [
+        "textures/block/stn_012_brick_pottery_drying_rack_tex_0.png"
+      ],
+      "variants": [
+        ""
+      ],
+      "has_facing": false,
+      "needs_cutout": false,
+      "outside_single_block_bounds": false,
+      "bounds": [
+        [
+          0.8,
+          0,
+          1.3
+        ],
+        [
+          15.2,
+          15.5,
+          14.7
+        ]
+      ]
+    },
+    {
+      "catalog_id": "STN-013",
+      "block_id": "stn_013_lye_filtering_table",
+      "source": "NPC_Life_Java_Export_1.21.1.zip",
+      "blockstate": "blockstates/stn_013_lye_filtering_table.json",
+      "block_models": [
+        "models/block/stn_013_lye_filtering_table.json"
+      ],
+      "item_model": "models/item/stn_013_lye_filtering_table.json",
+      "textures": [
+        "textures/block/stn_013_lye_filtering_table_tex_0.png"
+      ],
+      "variants": [
+        ""
+      ],
+      "has_facing": false,
+      "needs_cutout": false,
+      "outside_single_block_bounds": false,
+      "bounds": [
+        [
+          1.5,
+          0,
+          1.5
+        ],
+        [
+          14.5,
+          15.7,
+          14.5
+        ]
+      ]
+    },
+    {
+      "catalog_id": "STN-014",
+      "block_id": "stn_014_soap_curing_rack",
+      "source": "NPC_Life_Java_Export_1.21.1.zip",
+      "blockstate": "blockstates/stn_014_soap_curing_rack.json",
+      "block_models": [
+        "models/block/stn_014_soap_curing_rack.json"
+      ],
+      "item_model": "models/item/stn_014_soap_curing_rack.json",
+      "textures": [
+        "textures/block/stn_014_soap_curing_rack_tex_0.png"
+      ],
+      "variants": [
+        ""
+      ],
+      "has_facing": false,
+      "needs_cutout": false,
+      "outside_single_block_bounds": false,
+      "bounds": [
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          15,
+          16,
+          14
+        ]
+      ]
+    },
+    {
+      "catalog_id": "STN-015",
+      "block_id": "stn_015_dye_vat",
+      "source": "NPC_Life_Java_Export_1.21.1.zip",
+      "blockstate": "blockstates/stn_015_dye_vat.json",
+      "block_models": [
+        "models/block/stn_015_dye_vat.json"
+      ],
+      "item_model": "models/item/stn_015_dye_vat.json",
+      "textures": [
+        "textures/block/stn_015_dye_vat_tex_0.png"
+      ],
+      "variants": [
+        ""
+      ],
+      "has_facing": false,
+      "needs_cutout": false,
+      "outside_single_block_bounds": false,
+      "bounds": [
+        [
+          2,
+          0,
+          2
+        ],
+        [
+          15.8,
+          14.2,
+          14
+        ]
+      ]
+    },
+    {
+      "catalog_id": "STR-001",
+      "block_id": "str_001_wall_tool_rack",
+      "source": "NPC_Life_Java_Export_1.21.1.zip",
+      "blockstate": "blockstates/str_001_wall_tool_rack.json",
+      "block_models": [
+        "models/block/str_001_wall_tool_rack.json"
+      ],
+      "item_model": "models/item/str_001_wall_tool_rack.json",
+      "textures": [
+        "textures/block/str_001_wall_tool_rack_tex_0.png"
+      ],
+      "variants": [
+        ""
+      ],
+      "has_facing": false,
+      "needs_cutout": false,
+      "outside_single_block_bounds": false,
+      "bounds": [
+        [
+          1,
+          2,
+          11
+        ],
+        [
+          15,
+          15.3,
+          15.8
+        ]
+      ]
+    },
+    {
+      "catalog_id": "STR-002",
+      "block_id": "str_002_small_parts_organizer",
+      "source": "NPC_Life_Java_Export_1.21.1.zip",
+      "blockstate": "blockstates/str_002_small_parts_organizer.json",
+      "block_models": [
+        "models/block/str_002_small_parts_organizer.json"
+      ],
+      "item_model": "models/item/str_002_small_parts_organizer.json",
+      "textures": [
+        "textures/block/str_002_small_parts_organizer_tex_0.png"
+      ],
+      "variants": [
+        ""
+      ],
+      "has_facing": false,
+      "needs_cutout": false,
+      "outside_single_block_bounds": false,
+      "bounds": [
+        [
+          1,
+          0,
+          0.5
+        ],
+        [
+          15,
+          15,
+          15
+        ]
+      ]
+    },
+    {
+      "catalog_id": "STR-003",
+      "block_id": "str_003_equipment_pattern_cabinet",
+      "source": "NPC_Life_Java_Export_1.21.1.zip",
+      "blockstate": "blockstates/str_003_equipment_pattern_cabinet.json",
+      "block_models": [
+        "models/block/str_003_equipment_pattern_cabinet.json"
+      ],
+      "item_model": "models/item/str_003_equipment_pattern_cabinet.json",
+      "textures": [
+        "textures/block/str_003_equipment_pattern_cabinet_tex_0.png"
+      ],
+      "variants": [
+        ""
+      ],
+      "has_facing": false,
+      "needs_cutout": false,
+      "outside_single_block_bounds": true,
+      "bounds": [
+        [
+          0.5,
+          0,
+          0.5
+        ],
+        [
+          15.5,
+          28,
+          15.5
+        ]
+      ]
+    },
+    {
+      "catalog_id": "STR-004",
+      "block_id": "str_004_lumber_plank_rack",
+      "source": "NPC_Life_Java_Export_1.21.1.zip",
+      "blockstate": "blockstates/str_004_lumber_plank_rack.json",
+      "block_models": [
+        "models/block/str_004_lumber_plank_rack.json"
+      ],
+      "item_model": "models/item/str_004_lumber_plank_rack.json",
+      "textures": [
+        "textures/block/str_004_lumber_plank_rack_tex_0.png"
+      ],
+      "variants": [
+        ""
+      ],
+      "has_facing": false,
+      "needs_cutout": false,
+      "outside_single_block_bounds": false,
+      "bounds": [
+        [
+          0.5,
+          0,
+          1.5
+        ],
+        [
+          15.5,
+          15.7,
+          14.5
+        ]
+      ]
+    },
+    {
+      "catalog_id": "STR-005",
+      "block_id": "str_005_metal_ingot_rack",
+      "source": "NPC_Life_Java_Export_1.21.1.zip",
+      "blockstate": "blockstates/str_005_metal_ingot_rack.json",
+      "block_models": [
+        "models/block/str_005_metal_ingot_rack.json"
+      ],
+      "item_model": "models/item/str_005_metal_ingot_rack.json",
+      "textures": [
+        "textures/block/str_005_metal_ingot_rack_tex_0.png"
+      ],
+      "variants": [
+        ""
+      ],
+      "has_facing": false,
+      "needs_cutout": false,
+      "outside_single_block_bounds": false,
+      "bounds": [
+        [
+          1,
+          0,
+          1.5
+        ],
+        [
+          15,
+          16,
+          14.5
+        ]
+      ]
+    },
+    {
+      "catalog_id": "STR-006",
+      "block_id": "str_006_fabric_fiber_rack",
+      "source": "NPC_Life_Java_Export_1.21.1.zip",
+      "blockstate": "blockstates/str_006_fabric_fiber_rack.json",
+      "block_models": [
+        "models/block/str_006_fabric_fiber_rack.json"
+      ],
+      "item_model": "models/item/str_006_fabric_fiber_rack.json",
+      "textures": [
+        "textures/block/str_006_fabric_fiber_rack_tex_0.png"
+      ],
+      "variants": [
+        ""
+      ],
+      "has_facing": false,
+      "needs_cutout": false,
+      "outside_single_block_bounds": false,
+      "bounds": [
+        [
+          1.2,
+          0,
+          2
+        ],
+        [
+          14.8,
+          16,
+          14
+        ]
+      ]
+    },
+    {
+      "catalog_id": "STR-007",
+      "block_id": "str_007_flour_grain_bin",
+      "source": "NPC_Life_Java_Export_1.21.1.zip",
+      "blockstate": "blockstates/str_007_flour_grain_bin.json",
+      "block_models": [
+        "models/block/str_007_flour_grain_bin.json"
+      ],
+      "item_model": "models/item/str_007_flour_grain_bin.json",
+      "textures": [
+        "textures/block/str_007_flour_grain_bin_tex_0.png"
+      ],
+      "variants": [
+        ""
+      ],
+      "has_facing": false,
+      "needs_cutout": false,
+      "outside_single_block_bounds": false,
+      "bounds": [
+        [
+          0,
+          0,
+          1.5
+        ],
+        [
+          16,
+          13.5,
+          14.8
+        ]
+      ]
+    },
+    {
+      "catalog_id": "STR-008",
+      "block_id": "str_008_pastry_dish_shelf",
+      "source": "NPC_Life_Java_Export_1.21.1.zip",
+      "blockstate": "blockstates/str_008_pastry_dish_shelf.json",
+      "block_models": [
+        "models/block/str_008_pastry_dish_shelf.json"
+      ],
+      "item_model": "models/item/str_008_pastry_dish_shelf.json",
+      "textures": [
+        "textures/block/str_008_pastry_dish_shelf_tex_0.png"
+      ],
+      "variants": [
+        ""
+      ],
+      "has_facing": false,
+      "needs_cutout": false,
+      "outside_single_block_bounds": false,
+      "bounds": [
+        [
+          0.8,
+          0,
+          1.8
+        ],
+        [
+          15.2,
+          16,
+          14.8
+        ]
+      ]
+    },
+    {
+      "catalog_id": "STR-009",
+      "block_id": "str_009_construction_materials_crate",
+      "source": "NPC_Life_Java_Export_1.21.1.zip",
+      "blockstate": "blockstates/str_009_construction_materials_crate.json",
+      "block_models": [
+        "models/block/str_009_construction_materials_crate.json"
+      ],
+      "item_model": "models/item/str_009_construction_materials_crate.json",
+      "textures": [
+        "textures/block/str_009_construction_materials_crate_tex_0.png"
+      ],
+      "variants": [
+        ""
+      ],
+      "has_facing": false,
+      "needs_cutout": false,
+      "outside_single_block_bounds": false,
+      "bounds": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          15,
+          12,
+          15
+        ]
+      ]
+    },
+    {
+      "catalog_id": "TOILET",
+      "block_id": "toilet",
+      "source": "NPC_Life_Java_Export_1.21.1.zip",
+      "blockstate": "blockstates/toilet.json",
+      "block_models": [
+        "models/block/toilet_empty.json",
+        "models/block/toilet_half_full.json",
+        "models/block/toilet_full.json"
+      ],
+      "item_model": "models/item/toilet.json",
+      "textures": [
+        "textures/block/toilet_empty_tex_0.png",
+        "textures/block/toilet_empty_tex_1.png",
+        "textures/block/toilet_empty_tex_5.png",
+        "textures/block/toilet_empty_tex_6.png",
+        "textures/block/toilet_half_full_tex_0.png",
+        "textures/block/toilet_half_full_tex_1.png",
+        "textures/block/toilet_half_full_tex_5.png",
+        "textures/block/toilet_half_full_tex_6.png",
+        "textures/block/toilet_half_full_tex_7.png",
+        "textures/block/toilet_full_tex_0.png",
+        "textures/block/toilet_full_tex_1.png",
+        "textures/block/toilet_full_tex_5.png",
+        "textures/block/toilet_full_tex_6.png",
+        "textures/block/toilet_full_tex_7.png"
+      ],
+      "variants": [
+        "fill=0",
+        "fill=1",
+        "fill=2"
+      ],
+      "has_facing": false,
+      "needs_cutout": true,
+      "outside_single_block_bounds": false,
+      "bounds": [
+        {
+          "model_id": "toilet_empty",
+          "bounds": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              16,
+              15,
+              16
+            ]
+          ]
+        },
+        {
+          "model_id": "toilet_half_full",
+          "bounds": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              16,
+              15,
+              16
+            ]
+          ]
+        },
+        {
+          "model_id": "toilet_full",
+          "bounds": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              16,
+              15,
+              16
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

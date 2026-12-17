@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "npclife:block/dom_017_drying_rack"
+    },
+    "facing=east": {
+      "model": "npclife:block/dom_017_drying_rack",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "npclife:block/dom_017_drying_rack",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "npclife:block/dom_017_drying_rack",
+      "y": 270
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "npclife:item/byp_005_organic_waste"
+  }
+}

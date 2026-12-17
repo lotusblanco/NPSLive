@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "fill=0": {
+      "model": "npclife:block/toilet_empty"
+    },
+    "fill=1": {
+      "model": "npclife:block/toilet_half_full"
+    },
+    "fill=2": {
+      "model": "npclife:block/toilet_full"
+    }
+  }
+}

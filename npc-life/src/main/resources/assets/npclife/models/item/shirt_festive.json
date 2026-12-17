@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "npclife:item/clo_003_festive_shirt"
+  }
+}

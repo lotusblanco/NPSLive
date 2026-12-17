@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "npclife:block/dom_032_beverage_keg"
+    },
+    "facing=east": {
+      "model": "npclife:block/dom_032_beverage_keg",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "npclife:block/dom_032_beverage_keg",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "npclife:block/dom_032_beverage_keg",
+      "y": 270
+    }
+  }
+}
